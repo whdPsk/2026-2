@@ -1,21 +1,74 @@
-<div class="predict"><b>◈ 학습 목표.</b> 16.1 · 16.2 · 16.3의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
-
-<h4>기말 <span class="en">약 45분</span></h4>
-
-<p>불안정은 작은 섭동이 평형을 벗어나며 성장하는 현상이다. Rayleigh–Taylor(RT)는 무거운 유체가 중력 방향으로 가벼운 유체 위에 놓일 때 위치에너지를 낮추는 혼합이 성장한다. 유효 가속도가 있는 접촉면에서도 ‘어느 쪽이 위인가’를 유효중력 방향으로 판단해야 한다.</p><p>Kelvin–Helmholtz(KH)는 접촉면의 전단 유동에서 에너지를 얻는다. 인터페이스 변형에 따른 압력 차이가 변형을 더 키운다. 이상적 비압축성 불연속면에서는 짧은 파장이 빠르지만 실제 유한 두께·점성·자기장·표면장력이 작은 척도 성장을 제한할 수 있다.</p><p>대류는 연속 성층 매질의 부력 불안정이다. 일정 조성 이상기체에서 엔트로피가 위로 갈수록 증가하면 안정하다. 불안정 여부는 온도가 위로 감소한다는 사실만으로 결정되지 않는다. 주변의 온도 기울기를 단열 기울기와 비교해야 한다.</p>
-
-<div class="callout"><b class="head">강의·교재 강조점.</b> 교재 선행 학습노트. 후속 강의·HW 강조점 미반영.</div>
-
-<div class="formula"><div class="ftitle">암기 — Rayleigh–Taylor·Kelvin–Helmholtz·대류</div><p><b>RT 성장률</b></p>\[ \sigma^2=A gk,\quad A={\rho_h-\rho_l\over\rho_h+\rho_l} \]<p class="note">무거운 유체가 위에 있을 때 A>0이며 변위∝e^{σt}. <i>조건: 비압축성·비점성·반무한 평면, 표면장력 없음</i></p><p><b>순수 KH 성장률</b></p>\[ \sigma=k|U_1-U_2|{\sqrt{\rho_1\rho_2}\over\rho_1+\rho_2} \]<p class="note">평균 이동속도와 성장률을 구별한다. <i>조건: 중력·자기장·표면장력 없는 비압축성 두 유체</i></p><p><b>대류의 판정</b></p>\[ N^2<0\quad\Longleftrightarrow\quad {d\ln T\over d\ln P}>{\gamma-1\over\gamma} \]<p class="note">압력은 위로 감소하는 정역학 배경. <i>조건: 일정 조성·이상기체·단열 변위</i></p></div>
-
-<h4>체크포인트</h4>
-
-<div class="qz" data-q="u29-1"><div class="qq">RT와 KH의 에너지원은 같은가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>RT는 중력 위치에너지, KH는 전단 운동에너지에서 성장을 얻는다.</p></div></div>
-
-
-<div class="qz" data-q="u29-2"><div class="qq">위로 갈수록 온도가 낮으면 반드시 대류하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 주변 기울기가 단열 기울기보다 가파른지 비교해야 한다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.383–393 · 상태: 교재 선행 · 교재387쪽 RT 경계조건 부분 대조 / 나머지 절 전수 대조 전</p>
-
-<div class="warn"><b>11/17 강의의 경계조건·성장 부호</b><p>강의안의 시간 의존성은 \(e^{i\omega t}\)이므로 \(\operatorname{Im}\omega&lt;0\)가 성장한다. \(e^{-i\omega t}\)를 쓰면 부호가 반대다. KH에서 경계면 변위 연속은 \(v/(\omega+kU)\)의 연속이며, 배경 속도가 0인 RT의 속도 연속 조건을 그대로 복사하면 안 된다. [[DA1117.2, DA1117.6]]</p></div>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 16.1–16.3. 평형→선형화→영역별 해→경계조건→분산관계의 순서로 RT·KH를 유도하고, 단열 변위로 대류를 판정한다.</div>
+<div class="callout"><b>자료 기준.</b> Lecture20 PDF pp.2–10, Lecture21 pp.1–2와 기존 11/17 강의 기록 반영. 11/19 대류는 강의안 기준이다.</div>
+<h4>성장 부호를 먼저 고정한다</h4>
+<p>평형이라고 해서 안정한 것은 아니다. 배경을 정하고 작은 섭동만 남긴 다음 경계조건에 맞는 모드를 찾아 성장률을 계산한다. 이 강의는 \(e^{i(\omega t+kx)}\)를 쓰므로 \(\omega=\omega_r+i\omega_i\)에서 진폭은 \(e^{-\omega_i t}\)이고 <b>Imω&lt;0이 성장</b>이다. e-folding 시간은 \(1/|\omega_i|\). 실수 k에 대한 시간 성장 문제와 실수 ω·복소 k의 공간 감쇠 문제는 구별한다. [[A20.2, A20.p02b, DA1117.2]]</p>
+<h4>Rayleigh–Taylor: 움직이는 밀도 경계</h4>
+<p>z=0 위·아래에 밀도 \(\rho_u,\rho_l\)인 비압축성·비점성 유체가 정지해 있고 중력은 \(-g\hat z\)라고 하자. 무거운 크림이 가벼운 액체 위에서 손가락처럼 내려오는 사진은 위치에너지를 낮추는 혼합의 예다. 섭동 속도를 \((u,v)\)라 쓰며 여기서 v는 수직 성분이다. [[A20.p03a, A20.3]]</p>
+<p>비압축성은 유체 덩어리를 따라 \(D\rho/Dt=0\)이라는 뜻이다. 경계가 움직이면 고정된 위치의 밀도는 변하므로 \(\delta\rho=0\)을 모든 곳에 적용하면 안 된다. 경계에서 떨어진 각 균일 영역에서는 δρ=0이지만, 경계의 밀도 기울기는 남겨야 한다. [[A20.p03b, DA1117.3]]</p>
+<div class="derive"><div class="dtitle">네 선형 방정식에서 수직 속도 ODE까지</div>
+\[iku+v'=0,\qquad i\omega\delta\rho+v\rho'=0,\]
+\[i\omega\rho u=-ik\delta P,\qquad
+i\omega\rho v=-\delta P'-g\delta\rho.\]
+<p>프라임은 z 미분이다. 첫째 식에서 \(u=iv'/k\), 셋째에서 \(\delta P=-i\omega\rho v'/k^2\), 둘째에서 \(\delta\rho=iv\rho'/\omega\)를 얻어 마지막 식에 넣으면</p>
+\[\frac{d}{dz}\left(\rho\frac{dv}{dz}\right)
+-k^2\left(\rho+\frac{g\rho'}{\omega^2}\right)v=0.\]
+<p>배경이 z에 의존하므로 z 방향까지 무조건 평면파로 바꾸지 않는다. 각 균일 층에서는 \(v''-k^2v=0\). k&gt;0으로 잡고 무한대에서 발산하지 않는 해를 고르면 \(v_l=Ae^{kz}\), \(v_u=Be^{-kz}\)이다. [[A20.p04a, A20.p04b, A20.p05a]]</p></div>
+<div class="derive"><div class="dtitle">계면 경계조건으로 분산관계</div>
+<p>경계면 변위 η는 양쪽에서 같고 배경이 정지했으므로 \(v=i\omega\eta\)도 연속이다. 따라서 A=B. ODE를 경계 양쪽 아주 얇은 구간에 적분하면, \([f]=f_u-f_l\)에 대해</p>
+\[[\rho v']=\frac{k^2g}{\omega^2}[\rho]v(0).\]
+<p>영역별 해를 대입하면 \(-k(\rho_u+\rho_l)A=k^2g(\rho_u-\rho_l)A/\omega^2\). 곧</p>
+\[\boxed{\omega^2=-gk\frac{\rho_u-\rho_l}{\rho_u+\rho_l}},\qquad
+\sigma=\sqrt{Agk},\quad A=\frac{\rho_u-\rho_l}{\rho_u+\rho_l}\quad(\rho_u&gt;\rho_l).\]
+<p>같은 결과를 이동한 경계에서의 Lagrangian 압력 연속으로도 얻는다. 위가 무거우면 허수 주파수, 아래가 무거우면 중력 복원 진동이다. 이 이상 모형에서 짧은 파장일수록 빨리 자라지만 실제로는 표면장력·점성·자기장·유한 경계 두께가 작은 척도에서 중요해질 수 있다. [[A20.p05b, DA1117.4]]</p></div>
+<h4>초신성 잔해에 적용할 때의 ‘위’</h4>
+<p>초신성 분출물과 쓸린 성간기체 사이에는 접촉면이 있고 그 양쪽에 전진·후진 충격이 생긴다. 감속 팽창하는 접촉면의 계에서는 유효중력이 바깥쪽을 향한다. 밀도 배열을 이 유효중력에 대해 판단해야 하며, 단순히 중심 쪽을 항상 아래라고 외우면 안 된다. 불안정한 밀도 배열에서는 RT 손가락이 자라 경계를 섞는다. PPT는 Crab·Tycho 잔해와 수치 모형의 필라멘트/주름을 적용 사례로 비교한다. 모든 관측 필라멘트의 원인이 RT 하나라는 뜻은 아니다. [[A20.4, A20.p06a, A20.p06b, A20.p07a, DA1117.5]]</p>
+<h4>Kelvin–Helmholtz: 전단이 공급하는 에너지</h4>
+<p>중력 없이 같은 밀도 ρ의 두 층이 x 방향으로 서로 다른 속도 U₁,U₂로 흐르는 강의 모형을 생각한다. 구름의 말린 파도, 목성·토성 대기 경계처럼 접촉면에 전단이 있을 때 발생하는 불안정이다. 배경 유동 \(U(z)\hat x\)를 선형화하면 대류항뿐 아니라 수직 변위가 다른 배경속도로 옮기는 \(vU'\)도 생긴다. [[A20.5, A20.p07b, A20.p08a]]</p>
+\[iku+v'=0,\qquad i\rho(\omega+kU)u+\rho U'v=-ik\delta P,\qquad
+i\rho(\omega+kU)v=-\delta P'.\]
+\[\frac{d}{dz}\left\{\rho(\omega+kU)v'-\rho kU'v\right\}
+-k^2\rho(\omega+kU)v=0.\]
+<p>이동하는 계면을 따라 \((\partial_t+U\partial_x)\eta=v\)이므로 \(v=i(\omega+kU)\eta\). <b>연속인 것은 v 자체가 아니라 \(v/(\omega+kU)\)</b>다. RT의 v 연속을 그대로 복사하면 성장률을 잃는다. [[A20.p08b, A20.p09a, DA1117.6]]</p>
+<div class="derive"><div class="dtitle">영역별 감쇠해와 압력 연결</div>
+<p>각 층 내부에서는 U′=0이므로 \(v_1=C(\omega+kU_1)e^{-kz}\), \(v_2=C(\omega+kU_2)e^{kz}\). 계면 변위 연속을 이미 만족하도록 쓴 것이다. 압력 연속, 또는 적분한 운동량식의 점프 조건에서</p>
+\[\rho_1(\omega+kU_1)^2+\rho_2(\omega+kU_2)^2=0.\]
+<p>강의의 같은 밀도 경우에는</p>
+\[\omega^2+k(U_1+U_2)\omega+\frac{k^2}{2}(U_1^2+U_2^2)=0,\qquad
+\boxed{\omega=-\frac{k(U_1+U_2)}2\pm i\frac{k|U_1-U_2|}{2}}.\]
+<p>실수부는 평균 흐름과 함께 이동하는 위상을, 허수부는 성장·감쇠를 나타낸다. 상대속도가 0이 아니면 이 이상 모형에서는 성장 가지가 있고 짧은 파장이 더 빠르다. 밀도가 다르되 중력이 없으면 일반화된 성장률은 \(\sigma=k|U_1-U_2|\sqrt{\rho_1\rho_2}/(\rho_1+\rho_2)\). 밀도차와 중력을 동시에 넣는 RT+KH 문제는 이 두 한계를 검산점으로 삼는다. [[A20.p09b, DA1117.7]]</p></div>
+<p>같은 밀도·같은 부피 두 층의 운동에너지 합은 \(K=\rho(U_1^2+U_2^2)/2\). 운동량을 보존하며 평균속도 \(\bar U=(U_1+U_2)/2\)로 섞인 뒤에는 \(\bar K=\rho\bar U^2\)이므로 \(\Delta K=\rho(U_1-U_2)^2/4\ge0\). 이 전단 운동에너지가 계면 변형과 혼합의 에너지원이다. 이 식은 두 층 각각의 같은 기준 부피를 합산한 정의다. 천체 제트의 나선형 변형, 코로나 질량 방출 경계, 오리온 분자운의 물결도 PPT의 적용 예다. [[A20.p10a, A20.p10b]]</p>
+<h4>대류: 단열 기체 덩어리와 주변을 비교</h4>
+<p>이제 밀도가 불연속인 두 층 대신 연속 성층 대기를 보자. z₀의 작은 덩어리를 Δz만큼 올리되 주변과 압력은 빠르게 같아지고, 열교환은 느려 단열 \(P_b\propto\rho_b^\gamma\)이라고 가정한다. ‘느린 변위’는 음향 압력 조정보다 느리다는 뜻이며 열적으로도 평형이라는 뜻은 아니다. 조성은 일정하다. [[A21.1, A21.p01a]]</p>
+\[\frac{\rho_b(z_0+\Delta z)-\rho_0}{\rho_0}
+=\frac1\gamma\frac{d\ln P}{dz}\Delta z,\qquad
+\frac{\rho(z_0+\Delta z)-\rho_0}{\rho_0}
+=\left(\frac{d\ln P}{dz}-\frac{d\ln T}{dz}\right)\Delta z.\]
+<p>올라간 덩어리가 주변보다 가벼우면 더 올라간다. 따라서 불안정 조건은</p>
+\[\frac{d\ln T}{dz}&lt;\left(1-\frac1\gamma\right)\frac{d\ln P}{dz},\qquad
+\nabla\equiv\frac{d\ln T}{d\ln P}&gt;\frac{\gamma-1}{\gamma}.\]
+<p>두 번째 식을 만들 때 \(d\ln P/dz&lt;0\)로 나누므로 부등호가 뒤집힌다. 온도가 위로 감소한다는 사실만으로 대류를 판정할 수 없다. [[A21.p01b]]</p>
+<div class="formula"><div class="ftitle">부력 진동수와 엔트로피 판정</div>
+\[\ddot{\Delta z}+N^2\Delta z=0,\qquad
+N^2=g\left[\frac{d\ln T}{dz}-\frac{\gamma-1}{\gamma}\frac{d\ln P}{dz}\right]
+=\frac{g}{\gamma c_V}\frac{ds}{dz}.\]
+<p>N²&gt;0이면 부력 진동, N²&lt;0이면 성장률 \(\sqrt{-N^2}\)의 대류다. \(\boldsymbol g=-g\hat z\)로 쓰면 불안정 조건은 \(\boldsymbol g\cdot\nabla s&gt;0\). 내부중력파 \(\omega^2=N^2k_x^2/(k_x^2+k_z^2)\)와 같은 부력 계수다. [[A21.p02a]]</p></div>
+::qz u29-1
+RT와 KH의 에너지원은 같은가?
+::a
+RT는 중력/유효중력에서 밀도 배열의 위치에너지, KH는 상대 흐름의 전단 운동에너지에서 성장 에너지를 얻는다.
+::end
+::qz u29-2
+위로 갈수록 온도가 낮으면 반드시 대류하는가?
+::a
+아니다. 단열 기울기와 비교해야 한다. 일정 조성에서 위로 엔트로피가 증가하면 안정하다.
+::end
+::qz u29-3
+KH에서 U₁≠U₂인데 계면의 수직 속도를 같게 놓으면 왜 잘못인가?
+::a
+양쪽 유체는 같은 굽은 계면을 서로 다른 수평 속도로 지난다. 물질미분이 달라 \(v_j=i(\omega+kU_j)\eta\)이므로 공통 변위 η를 맞춰야 한다.
+::end
+::qz u29-4
+γ=5/3이고 \(d\ln T/d\ln P=0.3\)인 일정 조성 대기는 안정한가?
+::a
+단열값은 2/5=0.4다. 0.3&lt;0.4이므로 N²&gt;0으로 대류에 안정하다. 온도 자체가 감소해도 단열 팽창으로 올라간 덩어리가 주변보다 차고 무거워져 돌아온다.
+::end

@@ -1,17 +1,103 @@
-<div class="predict"><b>◈ 학습 목표.</b> 14.1 · 14.2 · 14.3의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
+<div class="predict"><b>◈ 학습 목표.</b> 작은 교란을 선형화해 분산관계를 얻고, 음파·엔트로피·소용돌이 모드를 구별한다. 성층 기체의 네 선형식을 연결해 압력파와 부력파가 한 분산관계의 서로 다른 가지라는 것을 설명한다.</div>
+<h4>무엇이 전파되고 무엇이 진동하는가?</h4>
+<p>파동은 국소 교란과 에너지를 옮기지만 매질의 입자가 파봉과 같은 속도로 멀리 이동하는 것은 아니다. 음파에서는 압력이, 내부중력파에서는 부력이 복원력을 제공한다. 엔트로피 교란은 배경 흐름에 실려 가며 이 의미에서의 복원파와 다르다. PPT의 종파 그림은 입자 진동과 전파가 나란한 경우를, 물 표면 그림은 표면 모양의 전파와 입자 운동이 다름을 보여 준다. 아래의 내부중력파는 자유 표면파와 구별한다. [[A18.1,A18.p1b]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">풀이 순서</span>선형 안정성 분석의 네 단계</div>
+<ol><li>배경 평형과 경계조건을 정한다.</li><li>각 물리량을 배경+작은 섭동으로 쓰고 섭동끼리의 곱을 버린다.</li><li>균일한 방향·시간에 Fourier 모드를 넣어 미분을 대수식으로 바꾼다.</li><li>자명하지 않은 진폭이 존재하는 조건에서 ω(k)를 얻고 안정성·편극·전파를 읽는다.</li></ol>
+<p>선형화는 배경 밀도를 0으로 두는 근사가 아니다. 진폭이 커져 충격파가 되면 비선형 효과가 필요하다. [[A18.p2a]]</p></div>
 
-<h4>기말 <span class="en">약 45분</span></h4>
+<h4>균일·정지 배경의 음파</h4>
+<p>자체중력과 냉각을 무시하고 \(\rho_0,P_0\)는 일정, \(\mathbf v_0=0\)으로 둔다. \(\rho=\rho_0+\rho_1\), \(P=P_0+P_1\), \(\mathbf v=\mathbf v_1\)이며 \(|\rho_1|\ll\rho_0\), \(|P_1|\ll P_0\), \(|\mathbf v_1|\ll a\)다. 단열 섭동의 상태관계를 1차까지 전개하면</p>
+\[P_0+P_1=K(\rho_0+\rho_1)^\gamma\simeq P_0\left(1+\gamma\frac{\rho_1}{\rho_0}\right),\quad
+P_1=a^2\rho_1,\quad a^2=\frac{\gamma P_0}{\rho_0}=\frac{\gamma k_BT_0}{\mu m_H}.\]
+<p>중성 수소 μ≈1, γ=5/3, T=100 K이면 a≈1.17 km/s라서 PPT의 약 1 km/s 척도와 맞는다. 등온 음속 \(c_T\)와 단열 음속 a는 \(a=\sqrt\gamma c_T\)로 구분한다. [[A18.p2b]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>연속방정식 + 운동량방정식</div>
+\[\partial_t\rho_1=-\rho_0\nabla\cdot\mathbf v_1,\qquad
+\partial_t\mathbf v_1=-\frac{a^2}{\rho_0}\nabla\rho_1.\]
+<p>첫 식을 시간미분하고 둘째 식의 발산을 넣으면</p>
+\[\partial_t^2\rho_1=a^2\nabla^2\rho_1.\]
+<p>1차원의 일반해는 \(f(x-at)+g(x+at)\)로, 처음 모양을 유지한 채 양방향으로 이동한다. 압축이 압력 차를 만들고 이웃 물질을 가속해 다음 압축을 만든다. [[A18.p3a]]</p></div>
+<div class="derive"><div class="dtitle"><span class="tag">분산관계</span>Fourier 진폭의 자명하지 않은 해</div>
+<p>PPT와 같이 \(e^{i\omega t-i\mathbf k\cdot\mathbf x}\)를 택하면 \(\partial_t\to i\omega\), \(\nabla\to-i\mathbf k\).</p>
+\[\omega\rho_1=\rho_0\mathbf k\cdot\mathbf v_1,\qquad
+\omega\mathbf v_1=\frac{a^2\rho_1}{\rho_0}\mathbf k.\]
+<p>두 번째 식을 k에 내적하고 첫 식에 넣으면</p>
+\[\omega^2=a^2k^2.\]
+<p>\(\omega^2&gt;0\)이므로 이 이상화한 모드에는 지수 성장이 없고, \(\mathbf v_1\parallel\mathbf k\)인 종파다. 단열 음파는 엔트로피 섭동이 0이다. 배경에 가열·냉각·자체중력 등이 있으면 다른 안정성 조건을 얻을 수 있다. [[A18.p3b,DA1110.1]]</p></div>
 
-<p>음파의 복원력은 압력이다. 국소 압축이 압력 증가를 만들고, 압력구배가 이웃 기체를 밀어 압축이 전파된다. 선형화는 섭동끼리의 곱을 버리는 근사이지 배경의 밀도를 0으로 두는 것이 아니다. 균일·정지 배경에서 음파 속도는 섭동이 따르는 열역학 과정으로 결정된다.</p><p>파동벡터 방향의 종파 속도 섭동과 밀도 섭동이 결합한다. 이상적인 비점성 균일 매질에는 음파 외에 압력 섭동이 없는 엔트로피 모드와 횡방향 소용돌이 모드도 있다. 따라서 하나의 음파 분산관계가 모든 가능한 섭동을 표현하는 것은 아니다.</p><p>배경이 속도 U로 움직이면 매질에서 측정하는 주파수는 ω−k·U이다. 파동은 매질에 대해 ±cₛ로, 실험실에 대해 U±cₛ로 이동한다. 초음속 흐름에서는 두 음향 특성 모두 하류를 향할 수 있어 상류와의 인과적 소통이 제한된다.</p><p>성층 매질에서는 압력뿐 아니라 부력이 복원력이 된다. 위로 옮긴 유체요소가 주위보다 무거우면 되돌아오며, 반대로 가벼우면 계속 올라가 대류 불안정이 된다. 아래 식의 중력파 분산관계는 짧은 파장·저주파·국소 근사이며 성층 원반의 모든 경계 모드를 대체하지 않는다.</p>
+<h4>위상속도와 군속도를 그림으로 읽기</h4>
+<p>위상속도는 일정한 위상, 예컨대 한 파봉의 이동속도이고 군속도는 좁은 파수 범위로 만든 포락선의 이동속도다. 1차원에서 가까운 두 파를 더하면</p>
+\[q_1+q_2=2q_a\cos(\Delta\omega t-\Delta kx)\cos(\omega t-kx).\]
+<p>여기서 \(\omega=(\omega_1+\omega_2)/2,\ \Delta\omega=(\omega_1-\omega_2)/2\)이며 k도 같은 방식으로 평균과 차이의 절반을 정의한다. 빠른 진동은 \(\omega/k\)로, 느린 포락선은 \(\Delta\omega/\Delta k\to d\omega/dk\)로 움직인다. PPT의 P와 G를 표시한 그림은 파봉과 묶음이 서로 달라질 수 있음을 보여 준다.</p>
+\[\mathbf c_p=\frac\omega k\hat{\mathbf k},\qquad
+\mathbf c_g=\nabla_{\mathbf k}\omega.\]
+<p>정지 균일 기체의 비분산 음파에서는 둘 다 \(\pm a\hat{\mathbf k}\)다. 일반적인 비등방·분산 매질에서는 방향도 다를 수 있다. [[A18.2,A18.p4a]]</p>
 
-<div class="callout"><b class="head">강의안 대조.</b> Lecture 18 · 음파·엔트로피/소용돌이 모드·부력파 [[A18.1]]</div>
+<h4>움직이는 균일 배경: 음파와 이류 모드</h4>
+<p>배경 속도 \(\mathbf v_0\)가 일정하면 물질미분은 \(\partial_t+\mathbf v_0\cdot\nabla\). 엔트로피 섭동을 처음부터 버리지 않고 \(s=c_V\ln(P/\rho^\gamma)+\mathrm{const}\)를 선형화하면</p>
+\[\frac{s_1}{c_V}=\frac{P_1}{P_0}-\gamma\frac{\rho_1}{\rho_0},\qquad
+P_1=a^2\rho_1+\frac{P_0}{c_V}s_1.\]
+<p>따라서 일반 교란에서 \(P_1=a^2\rho_1\)를 미리 강제하면 엔트로피 가지를 놓친다. [[A18.p4b]]</p>
+<div class="formula"><div class="ftitle">공운동 진동수와 세 선형식</div>
+\[\omega_D=\omega-\mathbf k\cdot\mathbf v_0,\qquad
+\omega_D\rho_1=\rho_0\mathbf k\cdot\mathbf v_1,\quad
+\omega_D\mathbf v_1=\frac{\mathbf k}{\rho_0}P_1,\quad
+\omega_Ds_1=0.\]
+<p>ωD는 기체와 함께 움직이는 관찰자의 진동수다. 세 번째 식을 두 경우로 나누어야 한다. [[A18.p5a]]</p></div>
+<p><b>① \(\omega_D\ne0\): 음파.</b> \(s_1=0\)이므로 \(\omega_D^2=a^2k^2\), 즉 \(\omega=\mathbf k\cdot\mathbf v_0\pm ak\)다.</p>
+\[\mathbf c_p=(\mathbf v_0\cdot\hat{\mathbf k}\pm a)\hat{\mathbf k},\qquad
+\mathbf c_g=\mathbf v_0\pm a\hat{\mathbf k}.\]
+<p>한 방향의 위상은 k에 수직인 면의 이동이고, 에너지 묶음에는 배경 흐름의 횡성분도 더해진다. PPT의 \(v_0=a/2\) 그림에서는 파면이 흐름에 의해 한쪽으로 운반된다. 1차원에서 U=2a이면 두 특성 U±a는 a,3a로 모두 하류다. [[A18.p5b]]</p>
+<p><b>② \(\omega_D=0\): 엔트로피·소용돌이 가지.</b> \(k\ne0\)에 대해 \(P_1=0\), \(\mathbf k\cdot\mathbf v_1=0\), \(a^2\rho_1=-(P_0/c_V)s_1\). 순수 엔트로피 모드는 \(\rho_1\ne0,\mathbf v_1=0\), 순수 와류 모드는 횡방향 \(\mathbf v_1\ne0\)와 \(\mathbf k\times\mathbf v_1\ne0\)를 갖는다. 두 종류를 함께 섞을 수도 있다. 이들은 \(\omega=\mathbf k\cdot\mathbf v_0\)로 배경에 실려가며, 기체에 상대적인 복원 진동은 없다. 충격파 경계의 교란 분석에서도 이 구분이 중요하다. [[A18.p6a,DA1110.2]]</p>
 
-<div class="formula"><div class="ftitle">암기 — 음파·이동 매질·성층 기체의 파동</div><p><b>음파와 이류</b></p>\[ (\omega-\mathbf k\cdot\mathbf U)^2=c_s^2k^2,\quad c_s^2=(\partial P/\partial\rho)_s \]<p class="note">균일 흐름의 비상대론적 Doppler 이동. <i>조건: 선형·비점성·단열·균일 배경</i></p><p><b>Brunt–Väisälä 주파수</b></p>\[ N^2=g\left({1\over\gamma}{d\ln P\over dz}-{d\ln\rho\over dz}\right) \]<p class="note">z는 위쪽, g는 아래쪽 중력의 양의 크기. N²>0이면 부력 안정. <i>조건: 정역학 배경·이상기체·단열 유체요소</i></p><p><b>국소 내부중력파</b></p>\[ \omega^2\simeq N^2{k_h^2\over k_h^2+k_z^2} \]<p class="note">위상과 에너지 전파 방향이 일반적으로 평행하지 않다. <i>조건: 비회전·안정 성층, 국소 Boussinesq 근사</i></p></div>
+<h4>성층 배경: 위로 옮긴 기체는 돌아오는가?</h4>
+<p>z는 위쪽, 중력은 \(-g\hat{\mathbf z}\)이고 g는 양수 상수다. 배경은 \(P'_0=-g\rho_0\)의 정역학 평형이지만 아직 등온·단열 중 어느 상태관계인지 정하지 않는다. 교란만 단열이라고 가정하며 \(\mathbf v_1=u\hat{\mathbf x}+w\hat{\mathbf z}\)로 쓴다(PPT의 수직 속도 v를 w로 바꿔 전체 벡터와 구별).</p>
+<div class="derive"><div class="dtitle"><span class="tag">선형화</span>배경 구배가 남는 네 식</div>
+\[\partial_t\rho_1=-\rho_0(\partial_xu+\partial_zw)-w\rho'_0,\]
+\[\partial_tu=-\frac1{\rho_0}\partial_xP_1,\qquad
+\partial_tw=-\frac1{\rho_0}\partial_zP_1-\frac{g\rho_1}{\rho_0},\]
+\[\partial_t\left(\frac{P_1}{P_0}-\gamma\frac{\rho_1}{\rho_0}\right)
++w\frac d{dz}\ln\left(\frac{P_0}{\rho_0^\gamma}\right)=0.\]
+<p>마지막 식은 요소 자체는 단열이지만 배경 엔트로피가 다른 곳으로 이동하면 고정점 엔트로피 교란이 생긴다는 뜻이다. 단열 교란이라는 이유로 \(P_1=a^2\rho_1\)를 성층 매질에서도 그대로 쓰면 이 효과를 지운다. [[A18.3,A18.p6b,DA1110.3]]</p></div>
+<div class="formula"><div class="ftitle">Brunt–Väisälä 진동수</div>
+\[N^2=g\left(\frac1\gamma\frac{d\ln P_0}{dz}-\frac{d\ln\rho_0}{dz}\right)
+=\frac g\gamma\frac d{dz}\ln\left(\frac{P_0}{\rho_0^\gamma}\right).\]
+<p>위로 δz만큼 옮긴 요소가 주위 압력에 맞추며 단열적으로 팽창하면 그 밀도 변화율은 \((1/\gamma)d\ln P_0/dz\). 실제 주변의 \(d\ln\rho_0/dz\)와 비교한 초과 밀도 때문에 가속도는 \(-N^2\delta z\)다. N²&gt;0이면 복원·부력 안정, N²&lt;0이면 대류 성장 가능, N²=0이면 이 효과에 대해 중립이다. [[A18.p7a,DA1110.3]]</p></div>
 
-<div class="derive"><div class="dtitle">Lecture 18 · 분산관계의 두 갈래</div>
-<p>균일한 배경 흐름에서는 \(\omega_D=\omega-\mathbf k\cdot\mathbf v_0\)로 쓴다. \(\omega_D\ne0\)인 음파는 \(\omega_D^2=a^2 k^2\), \(\mathbf v_1\parallel\mathbf k\)를 만족한다. \(\omega_D=0\)에서는 압력 교란이 사라지고, 밀도·엔트로피 교란이나 \(\mathbf k\cdot\mathbf v_1=0\)인 소용돌이 교란이 흐름에 실려 간다. [[A18.1, A18.2]]</p>
-<p>연직 성층에선 \(N^2=g[(1/\gamma)d\ln P_0/dz-d\ln\rho_0/dz]\)로 부력 안정성을 확인한다. 짧은 파장 음향 한계는 \(\omega^2\simeq a^2k^2\), 저주파·국소 부력 한계는 \(\omega^2\simeq N^2k_x^2/(k_x^2+k_z^2)\)이다. 후자에서 위상은 \(\mathbf k\) 방향으로 가지만 군속도는 \(\nabla_{\mathbf k}\omega\) 방향으로 간다. [[A18.3]]</p></div>
+<h4>일반 성층의 수직 고유함수 방정식</h4>
+<p>x와 t에만 Fourier 형태 \(q_1(z)e^{i\omega t-ik_xx}\)를 넣는다. z는 배경이 변하므로 처음부터 일정 파수를 가정하지 않는다. 위 식은</p>
+\[i\omega\rho_1=ik_x\rho_0u-(\rho_0w)',\quad
+\omega\rho_0u=k_xP_1,\quad
+i\omega\rho_0w=-P'_1-g\rho_1,\]
+\[i\omega\left(\frac{P_1}{P_0}-\gamma\frac{\rho_1}{\rho_0}\right)
++w\left[\ln(P_0/\rho_0^\gamma)\right]'=0.\]
+<p>미지수는 ρ1,u,w,P1 네 개다. P1을 수평 운동량식에서, ρ1과 w를 연속·엔트로피식에서 제거하면 수평 속도 u의 2차 방정식을 얻는다. \(a^2=\gamma P_0/\rho_0\), \(D=N^2-\omega^2\)라 정의하면 PPT의 식은</p>
+\[\frac1{\rho_0}\frac d{dz}\left(\frac{\rho_0}{D}\frac{du}{dz}\right)
++\left[\frac{\omega^2}{a^2D}-\frac d{dz}\left(\frac{N^2}{gD}\right)+\frac{k_x^2}{\omega^2}\right]u=0.\]
+<p>적절한 상·하부 경계조건을 함께 풀어 허용 ω(kx)를 정한다. D=0 또는 ω=0에서는 나누어 없앤 식의 특수한계를 원래 네 식에서 따로 확인해야 한다. 이 일반식이 빠지면 성층 문제를 단순 음파 공식만으로 이해하게 된다. [[A18.p7a,DA1110.3]]</p>
 
+<h4>등온층에서는 두 파동 가지가 한 식에 나타난다</h4>
+<p>배경을 \(P_0=P_{00}e^{-z/H}\), \(\rho_0=P_0/(gH)\)인 등온 대기로 정한다. 배경은 등온이지만 섭동은 여전히 단열이다.</p>
+\[a^2=\gamma gH,\qquad N^2=\frac{(\gamma-1)g}{\gamma H}=\frac{(\gamma-1)a^2}{\gamma^2H^2}.\]
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>수직 진폭의 e^(z/2H)를 놓치지 않기</div>
+<p>이제 a,N,D가 일정하므로 일반식에 D를 곱하면</p>
+\[u''-\frac1H u'+\left(\frac{\omega^2}{a^2}+\frac{k_x^2D}{\omega^2}\right)u=0.\]
+<p>\(u=e^{z/(2H)}e^{-ik_zz}\)를 넣으면 앞의 두 미분항은 \(-(k_z^2+1/(4H^2))u\). 따라서</p>
+\[\boxed{\omega^4-a^2\left(k^2+\frac1{4H^2}\right)\omega^2+a^2k_x^2N^2=0},\qquad k^2=k_x^2+k_z^2.\]
+<p>밀도가 위로 갈수록 줄어들어 속도 진폭의 정규화가 \(\rho_0^{-1/2}\)로 커진다. 일정진폭 \(e^{-ik_zz}\)만 쓰면 음향 차단항 \(1/(4H^2)\)를 놓친다. [[A18.p7b,DA1110.4]]</p></div>
+<div class="formula"><div class="ftitle">p-mode와 g-mode의 두 근</div>
+\[A=a^2\left(k^2+\frac1{4H^2}\right),\qquad
+\omega_\pm^2=\frac12\left[A\pm\sqrt{A^2-4a^2k_x^2N^2}\right].\]
+<p>고주파 +가지는 압력이 복원하는 p-mode, 저주파 −가지는 부력이 복원하는 g-mode다. PPT 그림에서는 높은 가지가 짧은 파장에서 \(a^2k^2\)로 접근하고, 낮은 가지는 부력 척도 아래에 놓인다. \(k_x=0\)에서는 음향 가지 \(\omega^2=a^2(k_z^2+1/(4H^2))\)와 0주파수 가지가 분리된다. [[A18.p8a]]</p></div>
+<div class="prof"><b>11/10 질의응답: 수직으로만 움직이면?</b> \(k_x=0\)에서는 \(\omega^2=a^2(k_z^2+1/(4H^2))\)의 음향 가지가 남고, 진동하는 g-mode 가지는 없다. 부력파가 옆으로도 물질을 움직여 질량 보존을 맞추는 구조를 보려면 적어도 x–z 두 방향이 필요하다. y방향은 대칭 때문에 독립적으로 더 도입할 필요가 없는 설정이다. 이 질문은 단순한 “중력이 있으니 모든 수직 파동은 중력파”라는 해석을 막아 준다. [[DA1110.5]]</div>
+<p>짧은 파장 \(kH\gg1\)에서 음향 가지는 \(\omega^2\simeq a^2k^2\). 저주파·국소 가지에서는 4차항을 최고 음향항에 비해 작다고 보고 \(\omega^2\simeq N^2k_x^2/k^2\)를 얻는다. PPT가 따로 취한 \(k_xH\ll1\ll k_zH\)에서는 \(k\simeq|k_z|\)이므로 \(\omega^2\simeq N^2k_x^2/k_z^2\)로 더 단순해진다. 서로 다른 근사 단계를 구별한다. [[A18.p8a]]</p>
+
+<h4>내부중력파: 파봉과 에너지가 직교하는 이유</h4>
+<p>국소 저주파 극한에서 양의 N, \(k_x&gt;0\) 가지를 택해 \(\omega=Nk_x/k\)라 쓰면</p>
+\[\mathbf c_p=\frac{Nk_x}{k^3}(k_x,k_z),\qquad
+\mathbf c_g=\left(\frac{\partial\omega}{\partial k_x},\frac{\partial\omega}{\partial k_z}\right)
+=\frac N{k^3}(k_z^2,-k_xk_z),\qquad \mathbf c_p\cdot\mathbf c_g=0.\]
+<p>PPT의 더 강한 \(|k_x|\ll|k_z|\) 근사에서는 \(\omega\simeq\pm Nk_x/k_z\), \(\mathbf c_g\simeq\pm N(k_z,-k_x)/k_z^2\)로 같은 직교성을 확인한다. 그림에서 위상선에 수직인 k 방향과 에너지 전파 방향이 다르다. 거의 비압축성인 이 극한에는 \(\mathbf k\cdot\mathbf v_1\simeq0\)이라 요소 진동이 파수에 수직이다. 완전한 압축성 성층파 전체가 정확한 횡파라고 일반화하지 않는다. 별 내부에서 부력파가 에너지를 운반하며, N²의 부호는 대류와도 연결된다. [[A18.p8b,DA1110.4]]</p>
+<div class="apply"><b>계산 연습 · 방향에 따른 진동수.</b> N=0.01 s⁻¹이고 국소 부력파에서 kx=kz이면 \(\omega=N/\sqrt2=0.007071\) s⁻¹, 주기 \(2\pi/\omega=889\) s≈14.8분이다. 같은 방향으로 k의 크기만 두 배로 하면 이 근사의 주파수는 그대로이고 위상·군속도 크기는 반으로 줄어든다. 주파수가 파장의 크기보다 파수의 방향에 의존하는 특징이다. [[A18.p8b]]</div>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u26-1"><div class="qq">음속에는 항상 γ가 들어가는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 빠른 냉각으로 등온 섭동이면 cT²=P/ρ, 단열이면 cₛ²=γP/ρ이다.</p></div></div>
@@ -20,4 +106,20 @@
 <div class="qz" data-q="u26-2"><div class="qq">초음속 유동에서 소리가 상류로 갈 수 있는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>1차원 흐름의 실험실 기준 U>cₛ이면 U−cₛ도 양수이므로 상류 방향 음파도 하류로 운반된다.</p></div></div>
 
 
-<p class="note">출처: 교재 p.331–343 · 상태: 강의안 및 교재 복습 · 교재333쪽 선형 연속·운동량 방정식 직접 확인 / 성층 전체 해는 개요</p>
+
+::qz u26-3
+배경이 등온이면 섭동 음속도 반드시 등온 음속인가?
+::a
+아니다. 배경의 열구조와 섭동의 열교환 과정을 따로 정해야 한다. Lecture18의 등온층 배경에서도 빠른 섭동은 단열로 가정해 a²=γP0/ρ0를 사용한다.
+::end
+::qz u26-4
+ωD=0이라는 것은 실험실에서 모든 교란이 정지했다는 뜻인가?
+::a
+아니다. 기체와 함께 움직이는 좌표계에서 정지했다는 뜻이다. 실험실에서는 ω=k·v0로 배경 유동에 실려간다. 압력복원 음파와 엔트로피·소용돌이의 수동이류를 구분한다.
+::end
+::qz u26-5
+안정 성층 내부중력파에서 위상속도가 향하는 방향으로 에너지도 진행하는가?
+::a
+일반적으로 아니다. 국소 저주파 비압축성 극한에서 ω²=N²kx²/k²이며 이를 미분한 군속도는 위상속도와 직교한다. 완전한 압축성 분산관계와 경계조건이 필요한 경우는 이 근사를 벗어난다.
+::end
+<p class="note">자료 범위: Lecture18 PDF 전 8쪽, 교재 대응 p.331–343. 수직 일반 고유함수식·등온층의 4차 분산관계·각 극한을 함께 정리했다. 표지의 2025 Fall 표기는 자료 안에 남은 학기 표기이며 PDF 날짜는 2026-11-10이다.</p>

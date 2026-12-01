@@ -1,3 +1,4 @@
+<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> U32의 loaded string에서 구슬 수 \(n\to\infty\), 간격 \(d\to0\)으로 보내되 선밀도 \(\rho=m/d\)는 고정한다. \(j\)번째 구슬의 진폭 \(\sin\frac{jr\pi}{n+1}\)은 무엇이 될까? 모드 수는? 초기 모양 \(q(x,0)\)에서 모드 진폭을 뽑는 이산 사인 변환은 어떤 적분으로 바뀔까? 그리고 기타 줄의 한가운데를 뜯으면 어떤 배음이 빠질지 예측해 보라.</div>
 
 <h4>13.1–13.2 연속 줄: loaded string의 극한 <span class="en">continuous string as a limiting case</span></h4>
@@ -7,7 +8,7 @@
 <li>\(n\to\infty\), \(d\to0\), \((n+1)d=L\), \(m/d=\rho\) 고정. \(jd\to x\):
 \[ \frac{jr\pi}{n+1}=\frac{r\pi(jd)}{(n+1)d}\to\frac{r\pi x}{L} . \]</li>
 <li>\[ q(x,t)=\sum_{r=1}^\infty\eta_r(t)\sin\frac{r\pi x}{L}=\sum_r\beta_re^{i\omega_rt}\sin\frac{r\pi x}{L} . \]
-모드가 무한히 많고, 초기조건도 두 개의 연속 함수 \(q(x,0)\), \(\dot q(x,0)\)라 무한히 많은 상수를 정할 수 있다.</li>
+실제 변위는 위 복소식의 실수부다. 모드가 무한히 많고, 초기조건도 두 개의 연속 함수 \(q(x,0)\), \(\dot q(x,0)\)라 무한히 많은 상수를 정할 수 있다.</li>
 <li>진동수: \(\omega_r=2\sqrt{\frac\tau{md}}\sin\frac{r\pi d}{2L}\to2\sqrt{\frac{\tau}{md}}\frac{r\pi d}{2L}\):
 \[ \boxed{\ \omega_r=\frac{r\pi}{L}\sqrt{\frac\tau\rho}\ } \]
 등간격(배음 \(\omega_r=r\omega_1\)) — 악기 음색의 기반.</li>
@@ -27,13 +28,15 @@
 <li>\(\mu_r=0\) (\(r\) 짝수), \(\pm\frac{8h}{r^2\pi^2}\) (홀수):
 \[ q(x,t)=\frac{8h}{\pi^2}\left[\sin\frac{\pi x}L\cos\omega_1t-\frac19\sin\frac{3\pi x}L\cos\omega_3t+\frac1{25}\sin\frac{5\pi x}L\cos\omega_5t-\cdots\right]. \]</li>
 <li><b>짝수 배음이 없다</b> — 짝수 모드는 가운데가 마디라 가운데를 뜯어서는 들뜨지 않는다. 일반적으로 뜯은 점에 마디가 있는 배음은 모두 빠진다(기타에서 브리지 가까이 뜯으면 음색이 밝아지는 이유).</li>
-<li>에너지 \(\propto\omega_r^2\mu_r^2\propto1/r^2\) (U34): 기본음 : 3배음 : 5배음 = \(1:\frac19:\frac1{25}\) → 3배음은 약 19 dB, 5배음은 28 dB 아래.</li>
+<li>에너지 \(\propto\omega_r^2\mu_r^2\propto1/r^2\) (U34): 기본음 : 3배음 : 5배음 = \(1:\frac19:\frac1{25}\) → 모드 에너지비의 dB 값은 10log₁₀을 사용하여 3배음은 약 9.54 dB, 5배음은 약 13.98 dB 아래다. 변위 진폭비에 20log₁₀을 쓰면 각각 19.08·27.96 dB 아래지만, 그것은 에너지비와 다른 양이다.</li>
 </ol></div>
 
 <div class="formula"><div class="ftitle">암기 — 양끝 고정 연속 줄</div>
 \[ q=\sum_r\sin\frac{r\pi x}L(\mu_r\cos\omega_rt-\nu_r\sin\omega_rt),\quad \omega_r=\frac{r\pi}L\sqrt{\tau/\rho},\quad \mu_r=\frac2L\int_0^Lq_0\sin\frac{r\pi x}L\dd x \]
 <p class="note">가운데 뜯기: \(\mu_r=\frac{8h}{r^2\pi^2}\sin\frac{r\pi}2\) — 홀수 배음만.</p></div>
 
+<p class="note">11/30 강의안 p.1–2에서 이산 좌표→변위장, 연속 극한, 초기 변위·속도의 사인 투영, 고유진동수 식13.4–13.8을 재확인했다. 길이 L이 유한하고 양끝이 고정되면 공간 x는 연속이어도 모드 번호 r은 여전히 이산 정수다. 횡파는 변위가 진행 방향에 수직, 종파는 평행이라는 도입도 포함한다. [[M1130.p1a, M1130.p1c, M1130.p2a]]</p>
+<p class="note">이 PDF의 Example 13.1은 교재 예제 번호만 지시한다. 위 삼각형 초기조건 풀이는 기존 학습노트의 구체 예이며, 이 PDF에 문제 원문이 모두 실렸다는 뜻은 아니다. [[M1130.p2b]]</p>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u33-1"><div class="qq">(시험형) Example 13.1의 \(\mu_r\)을 적분으로 계산하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>대칭(\(x\to L-x\))을 쓰면 두 적분은 \(\sin\frac{r\pi}2\)에 비례하는 같은 값 — \(\int_0^{L/2}x\sin kx\,\dd x=\left[\frac{\sin kx}{k^2}-\frac{x\cos kx}{k}\right]_0^{L/2}\) (\(k=r\pi/L\)). 두 적분의 \(\cos\) 항은 상쇄, \(\sin\) 항 합은 \(\frac{2\sin(r\pi/2)}{k^2}\). \(\mu_r=\frac{4h}{L^2}\cdot\frac{2L^2}{r^2\pi^2}\sin\frac{r\pi}2\) ✓.</p></div></div>

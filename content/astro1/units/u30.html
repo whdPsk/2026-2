@@ -1,19 +1,56 @@
-<div class="predict"><b>◈ 학습 목표.</b> 16.4의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
-
-<h4>기말 <span class="en">약 45분</span></h4>
-
-<p>열적 평형은 가열과 냉각의 순간적 상쇄다. 온도를 조금 바꿨을 때 순냉각이 그 변화를 되돌리는지 증폭하는지는 별개의 질문이다. 같은 냉각함수라도 압력이 일정한 섭동과 밀도가 일정한 섭동은 다른 경로를 따라가므로 안정 조건이 다르다.</p><p>여기서 L(ρ,T)는 단위질량당 순냉각률이며 양수는 에너지 손실이다. 음파가 냉각보다 빨리 압력을 평탄화하면 등압 근사를 쓸 수 있다. 온도가 내려갈 때 밀도가 올라가면서 두 입자 냉각이 강해지는 되먹임이 응축을 만들 수 있다.</p><p>열전도는 이웃의 온도를 평탄화하므로 충분히 작은 파장을 안정화한다. Field 길이는 전도와 냉각을 비교한 척도이며 정확한 임계 파장은 냉각함수의 미분과 전도계수에 달려 있다. 큰 영역에는 등압 근사가 실패할 수도 있어 단일 부호 조건을 모든 파장에 적용하면 안 된다.</p>
-
-<div class="callout"><b class="head">강의·교재 강조점.</b> 교재 선행 학습노트. 후속 강의·HW 강조점 미반영.</div>
-
-<div class="formula"><div class="ftitle">암기 — 열적 평형과 열불안정</div><p><b>등압 평형 섭동</b></p>\[ \sigma=-{1\over c_P}\left({\partial\mathcal L\over\partial T}\right)_P,\quad c_P={\gamma\over\gamma-1}{k_B\over\mu m_H} \]<p class="note">순냉각의 온도 미분이 음수이면 작은 온도 저하가 더 큰 냉각을 만든다. <i>조건: L=0인 배경, 단위질량당 L, 일정 조성·등압</i></p><p><b>밀도 섭동 형태</b></p>\[ \sigma={\gamma-1\over\gamma}{\rho\over P}\left(\rho\mathcal L_\rho-T\mathcal L_T\right) \]<p class="note">등압에서 δT/T=−δρ/ρ를 사용한 같은 판정. <i>조건: 평형 배경·음파 조정이 충분히 빠름</i></p><p><b>전도 척도</b></p>\[ \lambda_F\sim\left({\kappa_{cond}T\over n^2\Lambda}\right)^{1/2} \]<p class="note">열전도와 냉각의 차수 비교. 2π나 냉각 기울기 계수는 생략. <i>조건: 전도율 κcond, 부피당 냉각 n²Λ인 모형</i></p></div>
-
-<h4>체크포인트</h4>
-
-<div class="qz" data-q="u30-1"><div class="qq">냉각 중이면 언제나 열불안정인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 배경의 냉각과 섭동의 상대적 성장은 다르다. 순냉각 함수의 적절한 미분이 필요하다.</p></div></div>
-
-
-<div class="qz" data-q="u30-2"><div class="qq">L의 단위를 바꿔도 같은 미분식을 그대로 쓰는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>단위질량당인지 부피당인지에 따라 밀도 인자가 달라지므로 정의부터 맞춰야 한다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.394–398 · 상태: 교재 선행 · 교재396쪽 등압 밀도 섭동 성장식 직접 확인</p>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 16.4. 순냉각률의 정의를 고정하고 등압 열불안정 성장률을 유도한다. 냉각함수와 압력–밀도 평형 곡선으로 두 안정상의 형성을 설명한다.</div>
+<div class="callout"><b>자료 기준.</b> Lecture21 PDF pp.2–5의 식·냉각곡선·F/G/H 평형 그림을 대조했다. 강의안 날짜는 11/19이며 실제 속기 없는 부분을 녹음 확인으로 표시하지 않는다.</div>
+<h4>열적 평형과 열적 안정은 별개다</h4>
+<p>가열과 냉각이 같아 \(\mathcal L(\rho_0,T_0)=0\)이어도, 작은 온도 변화 뒤에 열교환이 그 변화를 되돌리는지 더 키우는지는 따로 검사해야 한다. \(\mathcal L\)은 <b>단위 질량당 순냉각률</b>, 양수는 에너지 손실이다. 부피당으로 쓰면</p>
+\[\rho\mathcal L=n^2\Lambda(T)-n\Gamma,\qquad \rho=\mu m_Hn,\]
+\[\frac1{\gamma-1}\frac{DP}{Dt}
+-\frac{\gamma}{\gamma-1}\frac{P}{\rho}\frac{D\rho}{Dt}=-\rho\mathcal L.\]
+<p>Λ는 두 입자 냉각계수, Γ는 이 모형의 입자당 가열률이다. 같은 기호라도 단위 질량당 L과 부피당 ρL을 뒤섞으면 성장률의 밀도 인자가 틀린다. 열불안정은 차갑고 따뜻한 성간기체가 공존하는 두 상 모형과 연결된다. [[A21.2, A21.p02b]]</p>
+<h4>어느 경로로 섭동하는가: 등압 조건</h4>
+<p>소리 횡단 시간이 열적 진화 시간보다 짧으면 압력이 먼저 평탄해져 등압 근사가 가능하다. 작은 온도 저하가 순냉각을 늘리면 더 식고, 같은 압력을 유지하기 위해 밀도가 더 올라가 응축이 증폭된다. 따라서 열평형에서의 등압 불안정 조건은 \((\partial\mathcal L/\partial T)_P&lt;0\)다. [[A21.p03b]]</p>
+\[\left(\frac{\partial\rho}{\partial T}\right)_P=-\frac\rho T,\qquad
+\left(\frac{\partial\mathcal L}{\partial T}\right)_P
+=\mathcal L_T-\frac\rho T\mathcal L_\rho,\]
+\[\boxed{T\mathcal L_T-\rho\mathcal L_\rho&lt;0}.\]
+<p>밀도 일정인 섭동에는 \((\partial\mathcal L/\partial T)_\rho\)가 관련되므로 이 조건을 그대로 옮길 수 없다. 배경 자체가 식고 있다는 것과 평형 주위의 상대 섭동이 커진다는 것도 다르다.</p>
+<div class="derive"><div class="dtitle">에너지식의 선형화로 성장률 얻기</div>
+<p>\(P=P_0\), \(\rho=\rho_0+\rho_1\), \(T=T_0+T_1\)이면 \(T_1/T_0=-\rho_1/\rho_0\). 평형에서는 L₀=0이므로 우변은 \(-\rho_0(\mathcal L_\rho\rho_1+\mathcal L_TT_1)\). 따라서</p>
+\[-\frac{\gamma}{\gamma-1}\frac{P_0}{\rho_0}\partial_t\rho_1
+=-\rho_0\left(\mathcal L_\rho-\frac{T_0}{\rho_0}\mathcal L_T\right)\rho_1.\]
+<p>\(\rho_1\propto e^{\sigma t}\)를 넣으면</p>
+\[\boxed{\sigma=\frac{\gamma-1}{\gamma}\frac{\rho_0}{P_0}
+(\rho_0\mathcal L_\rho-T_0\mathcal L_T)
+=-\frac1{c_P}\left(\frac{\partial\mathcal L}{\partial T}\right)_P},\qquad
+c_P=\frac{\gamma}{\gamma-1}\frac{k_B}{\mu m_H}.\]
+<p>σ&gt;0이 성장, σ&lt;0이 회복이다. 여기서는 \(e^{\sigma t}\)를 쓰므로 다른 단원의 \(e^{i\omega t}\) 부호와 혼동하지 않는다. [[A21.p04a]]</p></div>
+<h4>냉각곡선의 기울기 1이 경계인 이유</h4>
+<p>Γ와 μ가 일정하고 Λ가 T에만 의존하는 강의 모형에서는 \(\mathcal L=(n\Lambda-\Gamma)/(\mu m_H)\). 미분을 직접 하면</p>
+\[\mathcal L_T=\frac{n}{\mu m_H}\frac{d\Lambda}{dT},\qquad
+\mathcal L_\rho=\frac{\Lambda}{(\mu m_H)^2},\]
+\[T\mathcal L_T-\rho\mathcal L_\rho
+=\frac{n\Lambda}{\mu m_H}\left(\frac{d\ln\Lambda}{d\ln T}-1\right).\]
+<div class="formula"><div class="ftitle">강의 냉각 모형의 등압 성장률</div>
+\[\sigma=\frac1{t_{\rm cool}}\left(1-\frac{d\ln\Lambda}{d\ln T}\right),\qquad
+t_{\rm cool}=\frac{\gamma}{\gamma-1}\frac{P}{n^2\Lambda}.\]
+<p class="note">\(d\ln\Lambda/d\ln T&lt;1\)이면 불안정. 이 냉각시간은 엔탈피/냉각률 척도이며, 평형에서 0인 <b>순냉각</b> n²Λ−nΓ로 나누지 않는다. Γ가 밀도·온도에 의존하면 미분 항이 추가된다. [[A21.p04b]]</p></div>
+<p>PPT의 냉각곡선은 단일 멱법칙이 아니다. 낮은 온도에서는 이온화 분율에 따라 전자 충돌 냉각이 달라지고, 중간 온도에서는 여러 원소의 선 냉각 봉우리가 나타나며, 높은 온도에서는 제동복사 기여가 중요해진다. 금속 함량을 바꾸면 봉우리의 높이도 달라진다. 그러므로 그래프에서 냉각률이 ‘양수냐’가 아니라 해당 평형 온도에서의 로그 기울기를 읽어야 한다. 슬라이드에 겹쳐 그린 원소별 기여와 금속함량별 곡선은 같은 Λ를 모든 기체에 적용할 수 없음을 보여 준다. [[A21.p03a]]</p>
+<h4>P–n 곡선에서 F·G·H의 운명</h4>
+<p>\(\mathcal L=0\)인 S자 평형 곡선에 같은 압력의 수평선을 그리면 저밀도 F, 중간밀도 G, 고밀도 H와 만날 수 있다. F는 따뜻한 저밀도 안정상, H는 차가운 고밀도 안정상, G는 중간 불안정상이다. 등압에서 \((\partial\mathcal L/\partial n)_P&gt;0\)이면 밀도 증가→순냉각 증가→추가 압축이 되어 G에서 멀어진다. 밀도가 조금 낮아진 G는 가열되며 F 쪽으로, 조금 높아진 G는 냉각되며 H 쪽으로 간다. F와 H에서는 같은 섭동이 되돌아온다. [[A21.3, A21.p05a]]</p>
+<p>이 도표는 온도가 하나로 정해지는 대신 같은 압력에 두 안정상이 공존할 수 있음을 설명한다. PPT가 제시한 Field(1965) 및 Field·Goldsmith·Habing(1969) 자료는 열불안정과 성간기체 두 상 해석의 배경 문헌이다. 문헌의 전체 모형을 슬라이드에 없는 수치까지 확인한 것으로 간주하지 않는다. [[A21.p05b]]</p>
+<h4>적용 한계와 열전도</h4>
+<p>열전도는 작은 영역의 온도 차를 지워 짧은 파장을 안정화한다. 전도와 냉각의 차수 비교로 \(\lambda_F\sim[\kappa_{\rm cond}T/(n^2\Lambda)]^{1/2}\)를 쓸 수 있지만 정확한 임계 파장은 냉각 미분과 2π 계수에 달려 있다. 반대로 매우 큰 영역에서는 음향 조정이 느려 등압 가정 자체가 실패할 수 있다. 따라서 위 등압 성장률은 모든 파장의 완전한 분산관계가 아니다.</p>
+::qz u30-1
+냉각 중이면 언제나 열불안정인가?
+::a
+아니다. 평형에서 작은 섭동을 따라 순냉각률이 어떻게 변하는지 미분해야 한다. 배경의 냉각과 상대 섭동의 성장은 다른 질문이다.
+::end
+::qz u30-2
+L의 단위를 바꿔도 같은 미분식을 그대로 쓰는가?
+::a
+아니다. 본문의 L은 단위 질량당 순냉각률이다. 부피당으로 바꾸면 ρL을 미분해야 하고 밀도 인자가 달라진다.
+::end
+::qz u30-3
+평형 근처 Λ∝Tᵅ라면 α=2와 α=1/2의 등압 섭동은 어떻게 다른가?
+::a
+일정 Γ 모형에서 σ=(1−α)/t_cool이다. α=2는 −1/t_cool로 안정, α=1/2는 +1/(2t_cool)로 불안정하고 e-folding 시간은 2t_cool이다.
+::end

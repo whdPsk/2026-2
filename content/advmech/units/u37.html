@@ -1,3 +1,4 @@
+<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> loaded string의 \(\omega=2\sqrt{\tau/md}\,|\sin(kd/2)|\)는 \(k\)가 커지면 최대 \(2\sqrt{\tau/md}\)에서 포화된다. 그렇다면 이 최대 진동수보다 빠르게 한쪽 끝 구슬을 흔들면 어떻게 될까 — 파동이 전달될까, 아니면 흔드는 곳 근처에만 머물까? 에너지 손실이 없는 계인데 "감쇠"가 생길 수 있을까?</div>
 
 <h4>13.8 위상속도, 분산, 감쇠 <span class="en">phase velocity, dispersion, attenuation</span></h4>
@@ -6,7 +7,7 @@
 <ol>
 <li>진행파 \(\Psi=Ae^{i(\omega t-kx)}\). 위상 \(\phi=\omega t-kx\)가 일정한 점을 따라가는 속도: \(\dd\phi=0\) → 
 \[ V=\frac{\dd x}{\dd t}=\frac\omega k . \]
-무한히 긴 단색파에서만 엄밀히 정의된다.</li>
+단일 조화 성분의 일정한 위상을 추적하는 정의다. 파속의 여러 성분은 각각 다른 위상속도를 가질 수 있다.</li>
 <li>loaded string: 모드 \(r\)에서 \(\lambda_r=2L/r\), \(\frac{r\pi}{2(n+1)}=\frac{kd}2\) → \(n,L\)이 사라진 <b>분산관계</b>
 \[ \omega(k)=2\sqrt{\frac\tau{md}}\left|\sin\frac{kd}2\right| \]
 (무한히 긴 loaded string에도 적용).</li>
@@ -20,7 +21,7 @@
 \[ \omega=2\sqrt{\frac\tau{md}}\left(\sin\frac{\kappa d}2\cosh\frac{\beta d}2-i\cos\frac{\kappa d}2\sinh\frac{\beta d}2\right). \]</li>
 <li>\(\omega\) 실수 → 허수부 0 → \(\cos\frac{\kappa d}2=0\) (\(\beta\ne0\)) → \(\kappa=\pi/d\), \(\sin=1\):
 \[ \omega=\omega_c\cosh\frac{\beta d}2\quad(\omega&gt;\omega_c). \]</li>
-<li>\(\Psi=Ae^{-\beta x}e^{i(\omega t-\kappa x)}\) — 거리에 따라 <b>지수 감쇠</b>. \(\omega\le\omega_c\): 통과대역(passing band), \(\omega&gt;\omega_c\): 감쇠. 인접 구슬이 정반대 위상(\(\kappa d=\pi\))으로 흔들리며 진폭이 줄어든다.</li>
+<li>\(\Psi=Ae^{-\beta x}e^{i(\omega t-\kappa x)}\) — 거리에 따라 <b>지수 감쇠</b>. \(0&lt;\omega&lt;\omega_c\): 통과대역(passing band), \(\omega&gt;\omega_c\): 감쇠. 인접 구슬이 정반대 위상(\(\kappa d=\pi\))으로 흔들리며 진폭이 줄어든다.</li>
 <li><b>에너지 손실 없는 감쇠</b>: 정상 상태에서 구동력이 구동점 속도와 90° 어긋나 평균 일률 \(\langle Fv\rangle=0\) — 에너지가 들어가지 않을 뿐 소산되지 않는다(도파관 차단, 광학 결정의 밴드갭, 소멸파와 같은 현상).</li>
 <li>복소 \(k\)이면 위상속도는 \(V=\omega/\mathrm{Re}\,k\) — 정의의 근본은 "위상 일정"이지 \(\omega/k\)가 아니다. 공간 감쇠(\(\omega\) 실수, \(k\) 복소)는 진행파, 시간 감쇠(\(\omega\) 복소, \(k\) 실수)는 정상파에 중요.</li>
 </ol></div>
@@ -28,6 +29,10 @@
 <div class="formula"><div class="ftitle">암기 — 분산과 차단</div>
 \[ V=\frac\omega k,\quad \omega(k)=2\sqrt{\frac\tau{md}}\left|\sin\frac{kd}2\right|,\quad \omega_c=2\sqrt{\frac\tau{md}},\quad \omega&gt;\omega_c:\ k=\frac\pi d-i\beta,\ \cosh\frac{\beta d}2=\frac\omega{\omega_c} \]</div>
 
+<h4>11/30 강의안의 조건·그림 읽기</h4>
+<p>연속 줄은 이상적인 경우 \(\omega=vk\)여서 비분산성이지만, loaded string은 파장이 구슬 간격과 비슷해지면 이산 구조를 느끼므로 분산된다. 양의 진행 가지 \(0&lt;k&lt;\pi/d\)에서 위상속도를 비교하며 장파장 \(kd\ll1\)에서는 연속 줄로 접근한다. [[M1130.p9b, M1130.p10a]]</p>
+<p>유한 고정 끝 줄의 최대 파수는 \(k_n=n\pi/[(n+1)d]&lt;\pi/d\)다. 따라서 정확히 \(\pi/d\)에서의 \(\omega_c\)는 무한/매우 긴 줄의 밴드 경계이며, 유한 n의 가장 높은 고유진동수는 그보다 작다. 복소 파수를 대입할 때는 실수 k에 대한 절댓값 표현을 그대로 연장하지 않고, 양의 진동수 가지의 해석적 식 \(\omega=\omega_c\sin(kd/2)\)를 사용한다. [[M1130.p10b]]</p>
+<p>PDF p.11 그림에서 차단 전에는 실수 파수 κ가 증가하고, 차단 이후 κ는 π/d에 머물며 β가 증가한다. 진폭의 감소 길이는 \(1/\beta\), 구슬 위치에서는 \(q_j=A(-1)^j e^{-\beta jd}\cos\omega t\)여서 이웃 구슬은 반대 위상이다. 이상적인 반무한 계의 순수 감쇠해는 평균 에너지 유속이 0이다. 공간 감쇠 자체가 마찰에 의한 소산의 증거는 아니다. 밴드 경계 \(\omega=\omega_c\)도 군속도가 0이므로 일반적인 전달 대역의 내부와 구별한다. [[M1130.p11a, M1130.p11b]]</p>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u37-1"><div class="qq">(시험형) 차단 진동수 위에서 \(k=\kappa-i\beta\)로 두어 \(\kappa=\pi/d\)와 \(\cosh(\beta d/2)=\omega/\omega_c\)를 유도하라. 왜 \(k=\kappa+i\beta\)로 쓰지 않는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2. \(\sin(a-ib)=\sin a\cosh b-i\cos a\sinh b\). \(+i\beta\)(\(\beta&gt;0\))면 \(e^{+\beta x}\) — 구동점에서 멀어질수록 무한히 커지는 비물리적 해.</p></div></div>

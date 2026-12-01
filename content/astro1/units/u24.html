@@ -1,17 +1,116 @@
-<div class="predict"><b>◈ 학습 목표.</b> 13.1 · 13.2 · 13.3의 핵심 개념과 적용 조건을 설명하고 대표 계산을 수행한다.</div>
+<div class="predict"><b>◈ 학습 목표.</b> 같은 등온 기체라도 중력의 원천과 기하에 따라 밀도 분포가 달라지는 이유를 설명하고, Lane–Emden 해에서 별의 반경·질량·중심압력을 구한다. 외압으로 잘린 등온구의 평형과 안정성도 구별한다.</div>
+<h4>정적·정상·순압의 서로 다른 조건</h4>
+<p><b>정적(static)</b>은 기체가 흐르지 않아 \(\mathbf v=0\)인 상태, <b>정상(steady)</b>은 고정점의 물리량이 시간에 따라 변하지 않아 \(\partial_t=0\)인 상태다. 정상 유동에서도 \((\mathbf v\cdot\nabla)\mathbf v\)는 남는다. 정역학 평형은 압력과 중력이 균형을 이루는 특별한 경우다. [[A15.4,A15.p9a,A16.1,A16.p2a]]</p>
+\[\frac{\nabla P}{\rho}+\nabla\Phi=0\quad\hbox{(정역학)},\qquad
+\nabla\cdot(\rho\mathbf v)=0,\quad (\mathbf v\cdot\nabla)\mathbf v=-\frac{\nabla P}{\rho}-\nabla\Phi\quad\hbox{(정상)}.\]
+<p><b>순압(barotropic)</b>은 \(P=P(\rho)\) 하나로 압력을 정하는 상태다. 일정 온도의 \(P\propto\rho\), 일정 엔트로피의 \(P\propto\rho^\gamma\), 비상대론적·상대론적 전자축퇴의 \(P\propto\rho^{5/3},\rho^{4/3}\)가 예다. 일반적인 \(P(\rho,T)\)와 다르다. 폴리트로프 지수는 평형 구조의 관계이고, 작은 섭동이 따르는 단열지수와 자동으로 같지는 않다. [[A15.p9b,A16.p2b]]</p>
 
-<h4>기말 <span class="en">약 45분</span></h4>
+<h4>등온 원반: 외부중력과 자체중력</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>외부 퍼텐셜이 주어졌을 때</div>
+<p>\(P=c_T^2\rho\), \(c_T^2=k_BT/(\mu m_H)\)를 정역학식에 넣으면 \(c_T^2d\ln\rho/dz=-d\Phi/dz\). 기준점과의 퍼텐셜 차를 적분하면</p>
+\[\rho(z)=\rho_0\exp\!\left[-\frac{\Phi(z)-\Phi(0)}{c_T^2}\right].\]
+<p>일정한 아래쪽 중력 \(g\)에는 \(\Phi=gz\)이므로 \(\rho=\rho_0e^{-z/H}\), \(H=c_T^2/g\). 온도가 높으면 두꺼워지고, g 또는 μ가 크면 얇아진다. 양쪽 중력이 원반 중앙으로 향하는 대칭 모형이라면 z 대신 |z|를 쓴다. [[A15.p10a,A16.p3a]]</p></div>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>기체가 자신의 중력을 만들 때</div>
+<p>평면대칭 Poisson 식 \(\Phi''=4\pi G\rho\)와 위 식을 합치면 \(c_T^2(\ln\rho)''=-4\pi G\rho\). 중앙에서 \(\rho(0)=\rho_0\), \(\rho'(0)=0\)을 만족하는 해는</p>
+\[\rho(z)=\rho_0\operatorname{sech}^2(z/H),\qquad H=\frac{c_T}{\sqrt{2\pi G\rho_0}}.\]
+<p>실제로 \((\ln\rho)''=-2\operatorname{sech}^2(z/H)/H^2\)를 대입하면 계수가 일치한다. 면밀도는</p>
+\[\Sigma=\int_{-\infty}^{\infty}\rho\,dz=2\rho_0H,\qquad H=\frac{c_T^2}{\pi G\Sigma}.\]
+<p>\(G=4.3009\times10^{-3}\) pc (km/s)²/M☉, \(c_T=7\) km/s, \(\Sigma=13\) M☉/pc²이면 H=278.96 pc, 즉 PPT의 약 280 pc와 일치한다. [[A15.p10b,A16.p3b]]</p></div>
+<div class="intuit"><b>등온인데 분포가 왜 다른가?</b> 밀도는 \(e^{-\Delta\Phi/c_T^2}\)이므로 퍼텐셜의 모양을 따라간다. 일정 g는 지수형, \(g_z=\Omega^2z\)인 중심질량 지배 얇은 원반은 Gaussian \(\rho=\rho_0e^{-z^2/(2H^2)},H=c_T/\Omega\), 자체중력 평면층은 sech²형이다. Gaussian은 같은 식을 다른 외부 퍼텐셜에 적용한 보충 예시다. [[A16.p3a,A16.p3b]]</div>
 
-<p>정역학평형에서는압력구배가중력을상쇄한다. 중력이아래쪽이면위로갈수록압력이감소해야한다. 평형식만으로밀도분포가정해지지는않고, 등온또는폴리트로프같은상태관계와중력의원천을정해야한다.</p><p>일정중력의등온대기는지수분포지만, 중심질량이만드는얇은원반의수직중력은z에비례하여Gaussian분포가된다. 기체자체중력이중요한등온층은sech²분포를갖는다. 모양의차이는‘모두등온’이어도중력모형이다르기때문이다.</p><p>구대칭자체중력에서는평형식과질량누적식을함께풀어야한다. P=Kρ¹⁺¹ᐟⁿ인폴리트로프를무차원화하면Lane–Emden방정식이된다. 중심밀도는규모를정하고, n은정규화된모양을결정한다. 단열과정의γ와평형의폴리트로프지수는물리적으로다른역할일수있다.</p><p>등온기체구는무한히뻗는해를그대로실제구름에적용하면총질량문제가생긴다. 외부압력으로잘라내고안정성을검토해야한다. 뒤의Bonnor–Ebert/비리얼단원과연결하자.</p>
+<div class="prof"><b>11/3 수업의 원반 두께 비교.</b> 위 자체중력 모형의 약 280 pc에 비해 관측 두께로 약 180 pc를 비교했다. 이때 7 km/s는 열운동만의 음속이 아니라 난류 등 비열적 운동까지 포함하는 유효 지지 속도 척도로 해석한다. 별과 암흑물질의 외부중력까지 더하면 같은 기체층을 더 강하게 눌러 얇게 만든다. 정적 평형에서 평균 유속이 0인 이 비교를 점성의 효과로 설명하면 안 된다. Σ와 온도 또는 유효 속도 척도가 주어졌다면 sech²라는 모양만 쓰는 것으로 끝내지 말고 \(H=c_T^2/(\pi G\Sigma)\), \(\rho_0=\Sigma/(2H)\)까지 정해야 한다. [[DA1103.1]]</div>
+<h4>구대칭 중력: 내부 질량과 외부 껍질</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>Poisson 식을 두 번 적분하기</div>
+\[\frac1{r^2}\frac d{dr}\left(r^2\frac{d\Phi}{dr}\right)=4\pi G\rho,\qquad M_r=4\pi\int_0^r\rho(r')r'^2dr'.\]
+<p>중심에서 특이한 점질량이 없으면 \(r^2\Phi'\to0\)이므로 \(\Phi'=GM_r/r^2\). 유한 총질량을 가정하고 \(\Phi(\infty)=0\)으로 잡으면</p>
+\[\Phi(r)=-G\int_r^\infty\frac{M_{r'}}{r'^2}dr'
+=-\frac{GM_r}{r}-4\pi G\int_r^\infty\rho(r')r'\,dr'.\]
+<p>첫 항은 내부 질량, 둘째는 바깥 껍질의 퍼텐셜이다. 구껍질은 내부에서 중력장에는 기여하지 않지만 퍼텐셜의 값에는 기여한다. 이 경계조건을 무한질량 등온구에 그대로 적용하면 안 된다. [[A16.2,A16.p4a,A16.p4b,DA1103.2]]</p></div>
+<div class="formula"><div class="ftitle">구대칭 정역학 구조식</div>
+\[\frac{dP}{dr}=-\frac{GM_r\rho}{r^2},\qquad\frac{dM_r}{dr}=4\pi r^2\rho.\]
+<p>모든 r에 표면 총질량 M을 넣지 않는다. 비회전·비자화·구대칭이라는 조건과 상태방정식이 필요하다. [[A16.p4a,A16.p5a]]</p></div>
 
-<div class="callout"><b class="head">강의안 대조.</b> Lecture 16 · 정역학 평형과 폴리트로프 [[A16.1]]</div>
+<h4>폴리트로프와 Lane–Emden 방정식</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>천체마다 다른 척도를 제거하기</div>
+<ol><li>상태관계 \(P=K\rho^{1+1/n}\)를 두고 정역학식의 \(dP/\rho\)를 Poisson 식에 넣는다.</li><li>\(\rho=\rho_c\theta^n\), \(r=\alpha\xi\)로 바꾸면 \(dP/\rho=(n+1)K\rho_c^{1/n}d\theta\).</li><li>\(\alpha^2=(n+1)K\rho_c^{1/n-1}/(4\pi G)\)를 택해 계수를 없앤다.</li></ol>
+\[\frac1{\xi^2}\frac d{d\xi}\left(\xi^2\theta'\right)=-\theta^n,\qquad \theta(0)=1,\quad\theta'(0)=0.\]
+<p>처음으로 θ=0이 되는 ξ를 \(\xi_b\)라 하면 \(R=\alpha\xi_b\)다. 중심 근처는 \(\theta=1-\xi^2/6+O(\xi^4)\)이므로 수치적분을 중심 특이한 표기 없이 시작할 수 있다. [[A16.p5a,DA1103.3]]</p></div>
+<table><thead><tr><th>지수 n</th><th>해 θ(ξ)</th><th>첫 영점과 물리적 해석</th></tr></thead><tbody>
+<tr><td>0</td><td>\(1-\xi^2/6\)</td><td>\(\xi_b=\sqrt6\); 일정 밀도인 비압축성 극한</td></tr>
+<tr><td>1</td><td>\(\sin\xi/\xi\)</td><td>\(\xi_b=\pi\); 유한 반경</td></tr>
+<tr><td>5</td><td>\((1+\xi^2/3)^{-1/2}\)</td><td>영점은 무한대; 무한 반경이지만 유한 총질량인 특수해</td></tr>
+</tbody></table>
+<p>정칙한 \(0\le n&lt;5\) 해는 유한 표면을 갖는다. PPT 그림은 n이 커질 때 바깥 꼬리가 길어지는 차이를 보여 준다. n=1.5는 비상대론적 전자축퇴 백색왜성 및 단열적으로 완전대류하는 별 모형, n=3은 상대론적 축퇴 백색왜성과 연결된다. n=5가 모든 의미에서 “무의미”한 것은 아니지만 유한 반경의 고립 별 표면 모형과는 다르다. [[A16.3,A16.p5b]]</p>
 
-<div class="formula"><div class="ftitle">암기 — 정역학 평형·원반·기체구</div><p><b>구대칭 정역학</b></p>\[ {dP\over dr}=-{GM(r)\rho\over r^2},\quad {dM\over dr}=4\pi r^2\rho \]<p class="note">M(r)는r안에있는질량이다. 표면총질량을모든r에넣지말것. <i>조건: 구대칭·비회전·비자화</i></p><p><b>등온 수직분포</b></p>\[ \rho(z)=\rho_0e^{-z/H},\ H=c_T^2/g;\qquad\rho(z)=\rho_0e^{-z^2/(2H^2)},\ H=c_T/\Omega \]<p class="note">첫식은일정g, 둘째는g_z=Ω²z. <i>조건: 첫식z≥0; 둘째는중심질량지배얇은원반</i></p><p><b>Lane–Emden</b></p>\[ \rho=\rho_c\theta^n,\ r=a\xi,\quad {1\over\xi^2}{d\over d\xi}\left(\xi^2{d\theta\over d\xi}\right)=-\theta^n,\quad a^2={(n+1)K\rho_c^{1/n-1}\over4\pi G} \]<p class="note">중심조건θ(0)=1, θ′(0)=0. θ가0이되는지점이표면. <i>조건: P=Kρ¹⁺¹ᐟⁿ인정역학구</i></p></div>
+<h4>해 하나에서 반경·질량·중심압력을 구하기</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>밀도 적분을 표면 기울기로 바꾸기</div>
+\[M=4\pi\alpha^3\rho_c\int_0^{\xi_b}\xi^2\theta^n d\xi
+=4\pi\alpha^3\rho_c(-\xi_b^2\theta'_b).\]
+<p>Lane–Emden 식 때문에 적분값은 \(-[\xi^2\theta']_0^{\xi_b}\)다. 따라서</p>
+\[R\propto K^{1/2}\rho_c^{(1-n)/(2n)},\qquad
+M\propto K^{3/2}\rho_c^{(3-n)/(2n)}.\]
+\[G R^{(3-n)/n}M^{(n-1)/n}=\frac K{N_n},\qquad
+N_n=\frac{(4\pi)^{1/n}}{n+1}(-\theta'_b)^{(1-n)/n}\xi_b^{-(n+1)/n}.\]
+<p>n=0에는 위 n으로 나눈 관계를 직접 쓰지 않고 균일밀도 해를 따로 사용한다. [[A16.p6a]]</p></div>
+<div class="formula"><div class="ftitle">중심 집중도와 중심압력</div>
+\[\frac{\rho_c}{\bar\rho}=-\frac{\xi_b}{3\theta'_b},\qquad
+P_c=q_n\frac{GM^2}{R^4},\qquad q_n=\frac1{4\pi(n+1)(\theta'_b)^2}.\]
+<p>같은 M,R이라도 밀도가 중앙에 얼마나 집중되어 있는지에 따라 필요한 중심압력이 달라진다. [[A16.p6b]]</p></div>
+<table><thead><tr><th>n</th><th>ξb</th><th>ρc/ρ̄</th><th>Nn</th><th>qn</th></tr></thead><tbody>
+<tr><td>0</td><td>2.4494</td><td>1.0000</td><td>—</td><td>0.1194</td></tr>
+<tr><td>1</td><td>3.1416</td><td>3.2899</td><td>0.6366</td><td>0.3927</td></tr>
+<tr><td>1.5</td><td>3.6538</td><td>5.9907</td><td>0.4242</td><td>0.7701</td></tr>
+<tr><td>2</td><td>4.3529</td><td>11.4025</td><td>0.3648</td><td>1.6382</td></tr>
+<tr><td>3</td><td>6.8969</td><td>54.1825</td><td>0.3639</td><td>11.0501</td></tr>
+<tr><td>4</td><td>14.972</td><td>622.4079</td><td>0.4772</td><td>247.558</td></tr>
+</tbody></table><p class="note">Lecture16 PDF 6쪽 표의 반올림 계수. 예컨대 n=1에서는 θ′(π)=−1/π를 넣어 ρc/ρ̄=π²/3, q1=π/8을 직접 검산할 수 있다. [[A16.p6b]]</p>
 
-<div class="derive"><div class="dtitle">Lecture 16–17 · 등온 기체의 세 평형</div>
-<p>\(P=c_s^2\rho\)를 대입한다. 일정 외부 중력이 원반 쪽을 향하면 \(\rho(z)=\rho_0e^{-|z|/H}\), \(H=c_s^2/g\)이다. 평면 대칭 자체중력이 지배하면 \(\rho(z)=\rho_0\,\mathrm{sech}^2(z/H)\), \(H=c_s/\sqrt{2\pi G\rho_0}\)이다. 두 경우 모두 \(H\)의 정의를 밀도식과 함께 표시한다. [[A15.4, A16.1]]</p>
-<p>구대칭에선 \(d\Phi/dr=GM(r)/r^2\). 특이 등온구는 \(\rho=c_s^2/(2\pi Gr^2)\)여서 \(M(r)=2c_s^2r/G\)이다. 중심밀도가 유한한 구는 중심에서 밀도 미분을 0으로 두고, 외부 압력으로 자르면 Bonnor–Ebert 구가 된다. 주어진 온도와 외부압력에서 임계 무차원 반경은 약 6.5이며, 더 큰 무차원 반경 쪽에서 불안정하다. [[A16.2, A16.4, A17.1]]</p></div>
+<h4>Chandrasekhar 질량 한계</h4>
+<p>n=1.5에서는 \(RM^{1/3}=K/(0.4242G)\). 같은 조성의 비상대론적 백색왜성은 질량이 클수록 작아진다. n=3에서는 \(\rho_c\)의 질량 지수가 0이 되어</p>
+\[M=\left(\frac K{0.3639G}\right)^{3/2}.\]
+<p>이때 K는 상대론적 전자축퇴압력의 상수다. 전자 하나당 평균 질량을 \(\mu_em_H\)라 하면</p>
+\[P_e=K\rho^{4/3},\qquad K=\frac18\left(\frac3\pi\right)^{1/3}\frac{hc}{(\mu_em_H)^{4/3}}
+\simeq\frac{1.231\times10^{15}}{\mu_e^{4/3}}\quad\hbox{(cgs)},\]
+\[\frac{M_{Ch}}{M_\odot}=\frac{5.76}{\mu_e^2}=1.44\left(\frac2{\mu_e}\right)^2.\]
+<p>μe는 압력 입자 전체의 평균분자량 μ와 다르다. 탄소·산소처럼 전자 하나당 핵자 수가 약 2이면 μe≈2여서 약 1.44 M☉이다. 이는 냉각된 이상적인 전자축퇴 지지 모형의 한계이며 n=3의 모든 별이 정확히 이 질량이라는 뜻은 아니다. [[A16.p7a,DA1103.4,DA1103.5]]</p>
+<div class="trap"><b>11/3 속기 기호 교정: μ와 μe.</b> 자동전사에서 수소의 μe가 0.5처럼 읽히는 대목은 입자 전체와 전자를 섞으면 생기는 오류다. 완전전리 H는 양성자+전자 때문에 <b>μ=0.5, μe=1</b>; 완전전리 He는 핵 1개+전자 2개 때문에 <b>μ=4/3, μe=2</b>다. C/O의 μe도 약 2이다. 전자축퇴압력과 Chandrasekhar 식에는 μe를 사용한다. [[DA1103.5]]</div>
 
+<h4>중력 퍼텐셜에너지: 왜 −GM²/R에 계수가 붙는가?</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>껍질을 쌓고 정역학식으로 바꾸기</div>
+<p>이미 쌓인 내부 질량 Mr에 껍질 dMr를 붙이는 에너지를 합친다.</p>
+\[W=-\int_0^M\frac{GM_r}{r}\,dM_r.\]
+<p>부분적분하고 \(dP/\rho=-GM_rdr/r^2\)를 쓰면 \(W=-GM^2/(2R)+(1/2)\int M_r\,dP/\rho\). 폴리트로프에서 \(dP/\rho=(n+1)d(P/\rho)\)이며, 표면 압력이 0인 유한반경 모형에서는 경계항이 사라져</p>
+\[W=-\frac{GM^2}{2R}-2\pi(n+1)\int_0^RPr^2dr.\]
+<p>다시 \(r^2dr=d(r^3)/3\)로 부분적분하고 정역학식을 대입하면</p>
+\[W=-\frac{GM^2}{2R}+\frac{n+1}{6}W
+\quad\Longrightarrow\quad W=-\frac3{5-n}\frac{GM^2}{R}.\]
+<p>밀도 분포가 더 집중되면 같은 M,R에서도 결합에너지의 크기가 커진다. 외압 경계항이 있는 BE 구에 이 식을 무조건 쓰지 않는다. [[A16.4,A16.p7b,A16.p8a,A17.1,A17.p1a,A17.p1b]]</p></div>
+<div class="trap"><b>강의안 오식 정정.</b> Lecture16 PDF 8쪽과 Lecture17 PDF 1쪽 맨 아래 n=0 특수식의 계수·기호는 일반식과 맞지 않게 인쇄되어 있다. 균일구는 \(M_r=M(r/R)^3\)를 직접 적분해도 <b>\(W=-3GM^2/(5R)\)</b>가 된다. 이 값을 사용한다. [[A16.p8a,A17.p1b]]</div>
+
+<h4>특이 등온구와 중심이 매끄러운 등온구</h4>
+<p>\(P=c_T^2\rho\)인 구의 정역학식과 Poisson 식은</p>
+\[\frac1{r^2}\frac d{dr}\left(r^2\frac{d\ln\rho}{dr}\right)=-\frac{4\pi G}{c_T^2}\rho.\]
+<p>\(\rho=A/r^2\)를 대입하면 좌변은 \(-2/r^2\)이므로 \(A=c_T^2/(2\pi G)\). 따라서 특이 등온구(SIS)는</p>
+\[\rho_{SIS}=\frac{c_T^2}{2\pi Gr^2},\qquad M_r=\frac{2c_T^2}G r.\]
+<p>중앙에서 밀도가 발산하므로 실제 중심 모형에는 부적절하지만 붕괴구름·은하 헤일로의 외곽 형태를 이해하는 데 쓴다. 보충 적용으로 \(v_c^2=GM_r/r=2c_T^2\)여서 평평한 회전곡선 척도가 나온다. [[A16.p9a,A17.p2b]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">정칙해</span>유한한 중심밀도를 주기</div>
+\[r=\frac{c_T}{\sqrt{4\pi G\rho_c}}\xi,\qquad \rho=\rho_ce^{-\psi(\xi)},\qquad
+\frac1{\xi^2}(\xi^2\psi')'=e^{-\psi},\quad \psi(0)=\psi'(0)=0.\]
+\[M(\xi)=\frac{c_T^3}{G^{3/2}\rho_c^{1/2}}m(\xi),\qquad
+m(\xi)=\frac1{\sqrt{4\pi}}\int_0^\xi \xi'^2e^{-\psi(\xi')}d\xi'=\frac{\xi^2\psi'}{\sqrt{4\pi}}.\]
+<p>그림의 중앙 코어에서는 밀도가 거의 일정하고 바깥쪽은 SIS의 r⁻² 꼬리에 접근한다. 원본의 “무한대에서도 non-vanishing density”는 그대로 해석하면 부정확하다. 밀도는 0으로 가지만 <b>유한한 반경에서 0이 되지 않고 총질량은 발산</b>한다. 현실의 구름은 외부 매질과의 경계가 필요하다. [[A16.p9b,A17.p3a]]</p></div>
+
+<h4>외압이 정하는 Bonnor–Ebert 안정성</h4>
+<p>반경 R에서 \(P(R)=P_{ext}\)로 잘라낸 등온구를 생각한다. \(\xi_0=R\sqrt{4\pi G\rho_c}/c_T\)이고 \(\psi_0=\psi(\xi_0)\)라 하면</p>
+\[\rho_c=\frac{c_T^6}{G^3M^2}m(\xi_0)^2,\qquad
+P_{ext}=\frac{c_T^8}{G^3M^2}m(\xi_0)^2e^{-\psi_0},\qquad
+R=\frac{GM}{c_T^2}\frac1{\xi_0\psi'_0}.\]
+<p>PPT의 외압–반경 그림은 M과 T를 고정하고 구름을 압축하는 순서를 보여 준다. 큰 반경 A에서 출발한 안정 가지는 B의 최대 지탱 외압에서 끝나고, 더 집중된 C 쪽은 불안정하다. 임계값은 강의안 반올림으로 \(\xi_0\simeq6.47\), \(\psi_0\simeq2.65\), \(\psi'_0\simeq0.38\), \(m\simeq4.44\)다. 중심/표면 밀도비는 \(e^{2.65}\simeq14.15\). [[A16.p10a,A17.p3b]]</p>
+<div class="formula"><div class="ftitle">Bonnor–Ebert 임계 질량과 반경</div>
+\[M_{BE}\simeq1.18\frac{c_T^4}{G^{3/2}P_{ext}^{1/2}},\qquad
+R_{BE}\simeq0.41\frac{GM_{BE}}{c_T^2}\simeq0.49\frac{c_T^2}{\sqrt{GP_{ext}}}.\]
+<p>고정 T,Pext에서 이 최대질량을 넘는 기체는 해당 등온 정역학 지지로 안정하게 버티지 못한다. “R이 작으면 무조건 불안정”이라고 외우지 말고 고정 M,T의 압축 경로 또는 무차원 반경 ξ0를 기준으로 안정 가지를 판정한다. [[A16.p10a,A17.p3b]]</p></div>
+<div class="apply"><b>비례관계 연습.</b> 조성이 같을 때 \(c_T^2\propto T\)이므로 \(M_{BE}\propto T^2P_{ext}^{-1/2}\). 온도가 2배면 임계질량 4배, 외압이 4배면 임계질량 1/2배다. n=1.5 백색왜성의 질량을 8배 늘리는 이상화 비교에서는 \(R\propto M^{-1/3}\)여서 반경은 1/2배다. 서로 다른 지지 메커니즘의 비례관계를 섞지 않는다.</div>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u24-1"><div class="qq">등온이면밀도는항상지수적으로감소하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>중력모형에따라다르다. 일정g인지, z에비례하는지, 자체중력인지확인해야한다.</p></div></div>
@@ -20,4 +119,20 @@
 <div class="qz" data-q="u24-2"><div class="qq">평형이라는사실은안정성까지보장하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 작은섭동이성장하는지별도로검사해야한다.</p></div></div>
 
 
-<p class="note">출처: 교재 p.306–316 · 상태: 강의안 및 교재 복습 · 교재312쪽 폴리트로프 중심압력·무차원계수 직접 확인; 절 전수 대조 전</p>
+
+::qz u24-3
+구껍질이 내부 중력장에 기여하지 않으므로 내부 퍼텐셜에도 기여하지 않는가?
+::a
+아니다. 껍질 내부의 퍼텐셜은 일정하지만 0일 필요는 없다. 힘은 퍼텐셜의 구배이므로 일정한 퍼텐셜 기여가 힘에는 나타나지 않는다.
+::end
+::qz u24-4
+n=3에서 백색왜성 질량이 중심밀도와 무관해지는 것을 식의 지수로 설명하라.
+::a
+M∝K^(3/2)ρc^((3−n)/(2n))이므로 n=3이면 중심밀도 지수가 0이다. 상대론적 전자축퇴 K를 조성으로 정하면 질량 척도도 정해진다. 반경은 여전히 ρc^(−1/3)에 비례한다.
+::end
+::qz u24-5
+유한 중심밀도 등온구에서 중심 특이성을 없앴으니 총질량 문제도 해결되었는가?
+::a
+아니다. 바깥쪽 r⁻² 밀도 꼬리 때문에 M(r)∝r가 계속 증가한다. 외압 경계 등으로 유한 반경을 정하고 안정성을 검사해야 한다.
+::end
+<p class="note">자료 범위: Lecture15 PDF 9–10쪽, Lecture16 전 10쪽, Lecture17 PDF 1–3쪽. 교재 대응 p.306–316. 표·그림의 의미와 슬라이드 수식을 함께 대조했다.</p>

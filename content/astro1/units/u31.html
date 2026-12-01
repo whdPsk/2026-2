@@ -1,21 +1,56 @@
-<div class="predict"><b>◈ 학습 목표.</b> 17.1의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
-
-<h4>기말 <span class="en">약 45분</span></h4>
-
-<p>압력은 밀도 집중을 펴려 하고 중력은 더 집중시킨다. 작은 파장에서는 압력구배가 강해 음파가 되지만 큰 파장에서는 중력이 우세해 섭동이 성장한다. Jeans 길이는 이 경쟁의 경계이지 모든 구름에 같은 밀도·온도를 넣으면 정확한 붕괴 여부가 나오는 보편적 크기는 아니다.</p><p>무한 균일한 정적 자기중력 배경에는 평형 설정의 문제가 있다. 표준 Jeans 분석은 배경 중력을 제거하고 섭동 중력만 유지하는 이상화(Jeans swindle)를 사용한다. 실제 유한 구름은 외부 압력·경계·회전·자기장 등을 함께 고려해야 한다.</p><p>임계보다 큰 파장에서는 진동 주파수가 허수가 된다. 성장시간은 대략 중력의 동역학적 시간 1/√(Gρ)이며 밀도가 높을수록 짧다. Jeans 질량의 숫자 계수는 어떤 반지름에 해당하는 질량으로 정의하느냐에 의존하므로 정의를 함께 적어야 한다.</p>
-
-<div class="callout"><b class="head">강의·교재 강조점.</b> 교재 선행 학습노트. 후속 강의·HW 강조점 미반영.</div>
-
-<div class="formula"><div class="ftitle">암기 — Jeans 중력 불안정</div><p><b>Jeans 분산관계</b></p>\[ \omega^2=c_s^2k^2-4\pi G\rho_0 \]<p class="note">압력항은 k², 중력항은 이 모형에서 k에 무관. <i>조건: 균일·비회전·비자화, 선형 섭동</i></p><p><b>길이와 질량</b></p>\[ \lambda_J=c_s\sqrt{\pi\over G\rho_0},\quad M_J={4\pi\over3}\rho_0(\lambda_J/2)^3 \]<p class="note">반지름 λJ/2인 구의 질량으로 정의. <i>조건: 같은 음속·밀도 정의를 사용</i></p><p><b>압력 없는 구의 자유낙하</b></p>\[ t_{ff}=\sqrt{3\pi\over32G\rho_0} \]<p class="note">Jeans 선형 성장시간의 정확한 동일식은 아님. <i>조건: 처음 정지한 균일·압력 없는 구의 붕괴</i></p></div>
-
-<h4>체크포인트</h4>
-
-<div class="qz" data-q="u31-1"><div class="qq">온도를 올리면 Jeans 질량은 어떻게 되는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>조성과 밀도가 같다면 cₛ∝√T, MJ∝T^(3/2)이므로 증가한다.</p></div></div>
-
-
-<div class="qz" data-q="u31-2"><div class="qq">모든 자체중력 구름은 즉시 붕괴하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>압력·회전·자기장·경계조건과 크기에 따라 안정할 수 있다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.399–400 · 상태: 교재 선행 · 교재400쪽 선형화·Poisson 결합 직접 확인</p>
-
-<div class="warn"><b>11/19 강의안의 Jeans 질량 정의</b><p>위 본문의 구형 정의는 \(M_J=(\pi/6)\rho_0\lambda_J^3\)이다. Lecture21은 \(M_J=\rho_0\lambda_J^3\)를 쓴다. 길이·밀도가 같아도 정의에 따라 계수가 다르므로 시험에서는 강의안의 정의를 따르고 가정을 적는다. [[A21.5]]</p></div>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 17.1. 연속·Euler·Poisson 방정식을 선형화해 Jeans 분산관계를 유도하고, 강의안의 Jeans 질량 정의와 구형 정의를 구별한다.</div>
+<div class="callout"><b>자료 기준.</b> Lecture21 PDF pp.6–8의 모든 물리 식과 그래프를 대조했다. 강의안 날짜는 11/19다.</div>
+<h4>압력과 자체중력의 경쟁</h4>
+<p>조금 조밀해진 곳은 중력이 더 강해져 주변 물질을 끌어 모으지만, 높아진 압력은 집중을 퍼뜨리려 한다. 어떤 길이에서 어느 효과가 이기는지를 묻는 것이 Jeans 분석이다. 회전·자기장·경계가 없는 무한 균일 기체를 \(\rho_0,P_0\) 일정, \(\boldsymbol v_0=0\)으로 놓는다. 일정 γ의 단열 상태식 \(P=K\rho^\gamma\)를 사용한다. [[A21.4, A21.p06b]]</p>
+\[\partial_t\rho+\nabla\cdot(\rho\boldsymbol v)=0,\qquad
+\partial_t\boldsymbol v+\boldsymbol v\cdot\nabla\boldsymbol v=-\frac{\nabla P}{\rho}-\nabla\Phi,\]
+\[\nabla^2\Phi=4\pi G\rho,\qquad P=K\rho^\gamma.\]
+<h4>Jeans swindle은 어떤 가정을 숨기는가</h4>
+<p>정지하고 압력이 균일한 배경은 Euler 식에서 \(\nabla\Phi_0=0\)을 요구한다. 그러면 \(\nabla^2\Phi_0=0\)인데 Poisson 식은 \(4\pi G\rho_0\ne0\)을 요구한다. 이 모순 때문에 표준 유도는 배경 중력을 제거하고 섭동이 만드는 중력만 유지한다. 이를 Jeans swindle이라 한다. 실제 유한 구름의 평형을 정확히 푼 결과는 아니며, 경계·외부 압력·회전 등이 있는 계에 그대로 임계값을 옮기지 않는다. [[A21.p07a]]</p>
+<div class="derive"><div class="dtitle">네 선형 방정식에서 밀도 파동식</div>
+<p>\(\rho=\rho_0+\rho_1\), \(P=P_0+P_1\), \(\boldsymbol v=\boldsymbol v_1\), \(\Phi=\Phi_0+\Phi_1\)를 넣고 1차항만 남긴다.</p>
+\[\partial_t\rho_1=-\rho_0\nabla\cdot\boldsymbol v_1,\qquad
+\partial_t\boldsymbol v_1=-\frac1{\rho_0}\nabla P_1-\nabla\Phi_1,\]
+\[\nabla^2\Phi_1=4\pi G\rho_1,\qquad P_1=a^2\rho_1,\quad a^2=\gamma P_0/\rho_0.\]
+<p>첫 식을 시간 미분하고 둘째 식의 발산과 Poisson 식을 넣으면</p>
+\[\partial_t^2\rho_1=a^2\nabla^2\rho_1+4\pi G\rho_0\rho_1.\]
+<p>압력은 공간 기울기의 곡률에, 중력은 밀도 섭동 자체에 비례한다. [[A21.p07b]]</p></div>
+<div class="derive"><div class="dtitle">Fourier 모드로 같은 결과 검산</div>
+<p>\(e^{i(\omega t+\boldsymbol k\cdot\boldsymbol x)}\)를 넣으면</p>
+\[\omega\rho_1=-\rho_0\boldsymbol k\cdot\boldsymbol v_1,\qquad
+\omega\boldsymbol v_1=-\boldsymbol k\left(\frac{a^2\rho_1}{\rho_0}+\Phi_1\right),\qquad
+-k^2\Phi_1=4\pi G\rho_1.\]
+<p>중력–음향 모드는 \(\boldsymbol v_1\parallel\boldsymbol k\)인 종파다. 운동량식에 k를 내적하고 다른 두 식을 대입하면</p>
+\[\boxed{\omega^2=a^2k^2-4\pi G\rho_0}.\]
+<p>ω²–k 그래프는 k=0에서 \(-4\pi G\rho_0\)로 시작해 위로 휘는 포물선이다. 큰 k(짧은 파장)는 압력이 이겨 진동하고, 작은 k(긴 파장)는 성장·감쇠 두 가지 허수 주파수 해를 갖는다. 성장 가지는 강의의 시간 부호에서 Imω&lt;0이다. [[A21.p08a]]</p></div>
+<div class="formula"><div class="ftitle">Jeans 파수·길이·성장시간</div>
+\[k_J=\frac{\sqrt{4\pi G\rho_0}}a,\qquad
+\lambda_J=\frac{2\pi}{k_J}=a\sqrt{\frac\pi{G\rho_0}},\]
+\[\sigma=\sqrt{4\pi G\rho_0-a^2k^2}\quad(k&lt;k_J),\qquad
+t_{\rm grow}=\sigma^{-1}.\]
+<p>임계 파장에 바로 가까우면 성장시간은 길어지고, 매우 긴 파장에서는 \((4\pi G\rho_0)^{-1/2}\)에 접근한다. 정지한 균일·무압력 구의 \(t_{\rm ff}=\sqrt{3\pi/(32G\rho_0)}\)와 차수는 같지만 같은 유도의 동일한 시간은 아니다.</p></div>
+<h4>질량 정의의 계수를 혼동하지 않는다</h4>
+<p>Lecture21은 한 변 λJ인 부피에 해당하는 \(M_J=\rho_0\lambda_J^3\)를 사용한다. 따라서 시험 답안에서는 먼저 강의 정의를 적는다. [[A21.5, A21.p08b]]</p>
+\[M_{J,\rm lecture}=\left(\frac\pi G\right)^{3/2}\frac{a^3}{\rho_0^{1/2}}.\]
+<p>흔히 쓰는 반지름 λJ/2 구의 질량은 \(M_{J,\rm sphere}=(4\pi/3)\rho_0(\lambda_J/2)^3=(\pi/6)M_{J,\rm lecture}\)다. 물리적 경쟁은 같고 정의된 부피의 모양만 달라 숫자 계수가 달라진다. 일정 조성에서 \(M_J\propto T^{3/2}\rho_0^{-1/2}\): 가열은 붕괴를 어렵게, 압축은 임계 질량을 작게 만든다.</p>
+<p>에너지로도 크기를 짚을 수 있다. 크기 L, 질량 M의 구름에 대해 \(|E_G|\sim GM^2/L\), \(E_T\sim a^2M\), \(L\sim(M/\rho_0)^{1/3}\)이면 \(|E_G|/E_T\sim GM^{2/3}\rho_0^{1/3}/a^2\), 즉 Jeans 질량 대비 질량의 2/3승 척도다. PPT의 에너지 비교는 형상·γ·π 계수를 생략한 차수 추정이며, 위의 파동분석 임계값과 정확한 계수까지 같다는 등식으로 읽지 않는다.</p>
+::qz u31-1
+온도를 올리면 Jeans 질량은 어떻게 되는가?
+::a
+밀도와 조성이 같다면 a∝√T이고 Mⱼ∝T^(3/2)이므로 증가한다.
+::end
+::qz u31-2
+모든 자체중력 구름은 즉시 붕괴하는가?
+::a
+아니다. 크기와 압력 지지, 회전·자기장·경계에 따라 달라진다. Jeans 모형에서도 λ&lt;λⱼ는 진동하며, λ가 임계 바로 위이면 선형 성장도 느리다.
+::end
+::qz u31-3
+λ=2λⱼ이면 성장률은 얼마인가?
+::a
+\(k=k_J/2\)이므로 \(\sigma^2=4\pi G\rho_0(1-1/4)=3\pi G\rho_0\). 성장시간은 \((3\pi G\rho_0)^{-1/2}\)다.
+::end
+::qz u31-4
+밀도를 16배, 온도를 4배로 바꾸면 λⱼ와 Mⱼ는?
+::a
+음속은 2배이므로 λⱼ는 2/4=1/2배, Mⱼ는 2³/4=2배다. 밀도만 보아 임계 질량을 판단하지 않는다.
+::end

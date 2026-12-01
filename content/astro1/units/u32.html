@@ -1,21 +1,95 @@
-<div class="predict"><b>◈ 학습 목표.</b> 17.2 · 17.3의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
-
-<h4>기말 <span class="en">약 45분</span></h4>
-
-<p>얇은 원반의 자체중력은 3차원 균일 매질과 다르다. 표면밀도 섭동의 중력항은 |k|에 비례한다. 짧은 파장은 압력이, 긴 파장은 회전에 따른 epicycle 복원력이 안정화하므로 중간 파장대에서 불안정이 나타날 수 있다.</p><p>Toomre Q는 압력·회전의 안정화와 자체중력을 한 비율로 묶는다. 기체의 얇은 원반에서 Q≥1은 국소 축대칭 선형 섭동에 대한 안정 조건이다. 이것을 비축대칭 모드·두꺼운 원반·별과 기체가 섞인 은하의 모든 안정성을 보장하는 숫자로 확대하면 안 된다.</p><p>차등회전은 비축대칭 섭동의 방사방향 파수를 시간에 따라 바꾼다. leading 패턴이 trailing 패턴으로 넘어가는 동안 자체중력과 전단이 결합해 일시적인 스윙 증폭을 만들 수 있다. 정상 모드의 지수 성장과 일시 증폭은 구분해야 한다. 이 절은 개요이며 교재의 전체 시간의존 해·증폭곡선은 추가 대조 대상이다.</p>
-
-<div class="callout"><b class="head">강의·교재 강조점.</b> 11/24·26 실제 강의와 Lecture22 반영.</div>
-
-<div class="formula"><div class="ftitle">암기 — 회전 원반·Toomre Q·스윙 증폭</div><p><b>기체 원반 분산관계</b></p>\[ \omega^2=\kappa^2+c_s^2k^2-2\pi G\Sigma_0|k| \]<p class="note">κ는 epicycle 주파수이며 흡수계수 기호와 다르다. <i>조건: 국소·축대칭·무한히 얇은 기체 원반</i></p><p><b>Toomre와 epicycle</b></p>\[ Q={\kappa c_s\over\pi G\Sigma_0},\quad\kappa^2=4\Omega^2+R{d\Omega^2\over dR} \]<p class="note">Kepler 회전이면 κ=Ω, 강체 회전이면 κ=2Ω. <i>조건: 기체 Q; 충돌 없는 항성 원반의 계수와 혼동 금지</i></p><p><b>전단 파수</b></p>\[ k_x(t)=k_{x0}+q\Omega k_y t,\quad q=-{d\ln\Omega\over d\ln R} \]<p class="note">배경 vy=−qΩx인 국소 좌표계의 부호 정의. <i>조건: 국소 shearing sheet, 비축대칭 ky≠0</i></p></div>
-
-<h4>체크포인트</h4>
-
-<div class="qz" data-q="u32-1"><div class="qq">Q>1이면 나선 구조도 절대로 생기지 않는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 이 기준은 제한된 축대칭 선형 안정 기준이며 비축대칭·외부 구동·일시 증폭은 별도다.</p></div></div>
-
-
-<div class="qz" data-q="u32-2"><div class="qq">회전은 어느 파장을 특히 안정화하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>이 분산관계에서는 긴 파장의 붕괴를 억제하고 압력은 짧은 파장을 억제한다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.401–416 · 상태: 11/27 강의 대조 반영 · 교재403–406쪽 회전 섭동·면중력·Q 직접 확인 / 스윙 개요</p>
-
-<h4>11/24–26 실제 강의 · 원반 안정성 유도 순서</h4><p>\(\Sigma=\int\rho dz,\ \Pi=\int Pdz\)로 유체식을 수직 적분한다. 점성·baroclinic 항이 없는 2차원 관성계 유동에서는 \(D(\omega_z/\Sigma)/Dt=0\). 회전계에서는 절대 소용돌이를 써야 한다. 평형 원반에서는 중력과 원심력이 균형을 이루므로 3차원 균일 매질의 Jeans swindle을 그대로 반복할 필요가 없다. [[A22.1, A22.2, DA1124.1]]</p><p>\(\Omega\propto R^{-q}\)이면 \(\kappa^2=(4-2q)\Omega^2\). q=0,1,3/2에서 κ=2Ω,√2Ω,Ω를 비교한다. q는 회전 곡선의 기울기이고 아래의 Toomre Q와 다르다. [[A22.3, DA1124.2]]</p><div class="derive"><div class="dtitle">면 중력에서 Toomre Q까지</div><p>축대칭 WKB \(|k|R\gg1\)에서 \((\partial_z^2-k^2)\Phi_a=4\pi G\Sigma_a\delta(z)\). 무한대에서 감쇠하는 해를 고르고 z=0의 미분 점프를 적분하면</p>\[\Phi_a=-\frac{2\pi G\Sigma_a}{|k|}e^{-|k||z|}.\]<p>이를 연속·두 운동량식에 대입하면 \(\omega^2=a^2k^2-2\pi G\Sigma_0|k|+\kappa^2\). k&gt;0에서 최소값은 \(k_*=\pi G\Sigma_0/a^2\), \(\omega^2_{\min}=\kappa^2-(\pi G\Sigma_0/a)^2\)이므로 Q≥1이 축대칭 안정 조건이다. Q=1은 한계 중립 모드이며 모든 비축대칭 안정성까지 보장하지 않는다. [[A22.4, A22.5, A22.6, DA1124.3]]</p></div><h4>국소 전단 좌표와 스윙 증폭</h4><p>\(x=R-R_0,\ y=R_0(\phi-\Omega_0t)\)와 \(\mathbf u_0=-q\Omega_0x\hat{\mathbf y}\). Coriolis 힘에 더해 \(2q\Omega_0^2x\hat{\mathbf x}\)가 조석력으로 남는다. 11/24는 이 기본식까지, 11/26에 섭동 해석을 이어갔다. [[A22.7, DA1124.4]]</p><div class="formula">\[D_0=\partial_t-q\Omega_0x\partial_y,\quad\sigma=\Sigma_1/\Sigma_0,\quad\chi=a^2\sigma+\Phi_1(0)\]\[D_0\sigma=-\partial_xu_x-\partial_yu_y,\quad D_0u_x=-\partial_x\chi+2\Omega_0u_y,\quad D_0u_y=-\partial_y\chi+(q-2)\Omega_0u_x.\]</div><p>\((X,Y,\tau)=(x,y+q\Omega_0xt,t)\)로 바꾸면 D₀=∂τ이고, \(k_x=k_{x0}+q\Omega_0k_y\tau\)인 전단파가 된다. 진폭은 시간 함수로 남겨야 하며 고정 ω의 정상모드로 가정하지 않는다. [[A22.8, A22.9, DA1126.2]]</p><div class="formula">\[\ddot\Phi_a+S^2(\tau)\Phi_a=0,\quad k=(k_x^2+k_y^2)^{1/2}\]\[S^2=a^2k^2-2\pi G\Sigma_0k+\kappa_0^2+\frac{3q^2\Omega_0^2k_y^4}{k^4}-\frac{4q\Omega_0^2k_y^2}{k^2}.\]</div><p>leading→trailing 전환 부근의 S²&lt;0 구간은 일시 증폭을 가능하게 한다. 축대칭 kᵧ=0이면 전단 보정이 사라져 앞 분산관계로 돌아간다. 높은 밀도 영역과 입자의 에피사이클이 같은 방향으로 돌아 중력 작용 시간이 길어지는 것이 물리적 설명이다. [[A22.10, DA1126.3]] 은하 막대·고리·나선팔 가시 예시에서는 중력불안정과 항성 피드백을 구별했으며, 가시 형성 원인이 하나로 확정된 것은 아니다. [[DA1126.4]]</p>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 17.2–17.3. 얇은 원반의 면중력과 에피사이클을 유도하고 Toomre Q의 적용 범위를 설명한다. 전단 좌표에서 leading→trailing 파동의 일시 증폭을 읽는다.</div>
+<div class="callout"><b>자료 기준.</b> Lecture22 PDF 13쪽 전체를 식·그림까지 대조했다. 11/24 강의는 국소 회전계 기본식까지, 11/26에는 섭동과 스윙 증폭을 이어간 것으로 기존 녹음에 확인되어 있다.</div>
+<h4>수직 적분해도 중력은 3차원이다</h4>
+<p>두께를 무시한 기체 원반을 \(\rho=\Sigma(R,\phi,t)\delta(z)\), 수직 유속 0으로 모델링한다. \(\Sigma=\int\rho dz\)는 표면밀도, \(\Pi=\int Pdz\)는 수직 적분 압력이다. 면의 유체식과 공간의 중력식을 결합한다. [[A22.1, A22.p01a, DA1124.1]]</p>
+\[\partial_t\Sigma+\nabla_2\cdot(\Sigma\boldsymbol v)=0,\qquad
+\frac{D\boldsymbol v}{Dt}=-\frac1\Sigma\nabla_2\Pi-\nabla_2(\Phi_e+\Phi_s)_{z=0},\]
+\[\nabla^2\Phi_s=4\pi G\Sigma\delta(z).\]
+<p>Φe는 배경 회전을 지지하는 외부 중력, Φs는 원반 자체중력이다. 비점성·barotropic 2차원 유동에서는 \(\omega_z\)만 남고 와도 늘이기 항이 없어 \(D\omega_z/Dt=-\omega_z\nabla_2\cdot\boldsymbol v\). 연속식 \(D\Sigma/Dt=-\Sigma\nabla_2\cdot\boldsymbol v\)와 나누면 \(D(\omega_z/\Sigma)/Dt=0\). 회전계에서는 상대 와도에 \(2\Omega_0\)를 더한 절대 와도를 써야 한다. [[A22.p01b]]</p>
+<h4>원통 좌표에서 평형과 선형식 만들기</h4>
+<p>\(D=\partial_t+v_R\partial_R+(v_\phi/R)\partial_\phi\)로 두자. 단위벡터도 φ에 따라 바뀌므로 운동량식에 곡률항이 생긴다.</p>
+\[Dv_R-\frac{v_\phi^2}{R}=-\frac1\Sigma\partial_R\Pi-\partial_R(\Phi_e+\Phi_s),\]
+\[Dv_\phi+\frac{v_Rv_\phi}{R}=-\frac1{R\Sigma}\partial_\phi\Pi-\frac1R\partial_\phi\Phi_s.\]
+<p>균일한 Σ₀,Π₀와 \(v_{R0}=0,v_{\phi0}=R\Omega(R)\)인 평형은 \(R\Omega^2=\partial_R(\Phi_e+\Phi_{s0})\)를 만족한다. 회전과 중력을 함께 평형화하므로 무회전 균일 3차원 Jeans 배경의 모순을 그대로 도입할 필요가 없다. [[A22.2, A22.p02a, A22.p02b]]</p>
+<div class="derive"><div class="dtitle">에피사이클 계수가 나오는 선형화</div>
+<p>\(D_0=\partial_t+\Omega\partial_\phi\), \(a^2=(d\Pi/d\Sigma)_0\), \(\chi=a^2\Sigma_1/\Sigma_0+\Phi_{s1}\)로 쓰면</p>
+\[D_0\Sigma_1+\frac{\Sigma_0}{R}\partial_R(Rv_{R1})+\frac{\Sigma_0}{R}\partial_\phi v_{\phi1}=0,\]
+\[D_0v_{R1}-2\Omega v_{\phi1}=-\partial_R\chi,\qquad
+D_0v_{\phi1}+\frac{\kappa^2}{2\Omega}v_{R1}=-\frac1R\partial_\phi\chi,\]
+\[\kappa^2=\frac1{R^3}\frac{d(R^4\Omega^2)}{dR}
+=4\Omega^2+R\frac{d\Omega^2}{dR}.\]
+<p>방위각식의 계수는 \(d(R\Omega)/dR+\Omega=2\Omega+R\Omega'\)에서 생긴다. \(\Omega\propto R^{-q}\)라면 \(\kappa^2=(4-2q)\Omega^2\). 강체(q=0), 평탄한 회전속도(q=1), Kepler(q=3/2)에서 각각 κ=2Ω,√2Ω,Ω다. [[A22.p03a, A22.p03b, DA1124.2]]</p></div>
+<h4>에피사이클은 원궤도 주위의 작은 타원 운동</h4>
+<p>R₀에서 Ω₀로 도는 좌표계에서 압력 없는 작은 궤도 섭동은 \(\ddot x=2\Omega_0\dot y+2q\Omega_0^2x\), \(\ddot y=-2\Omega_0\dot x\)를 만족한다. 유도중심을 고정하는 적분상수를 고르면 \(\dot y=-2\Omega_0x\)이고 \(\ddot x+\kappa_0^2x=0\). 따라서</p>
+\[x=x_0\cos(\kappa_0t),\qquad
+y=-\frac{2\Omega_0}{\kappa_0}x_0\sin(\kappa_0t).\]
+<p>국소 타원 운동은 배경 회전과 반대 방향이며 축비는 \(y_0/x_0=2\Omega_0/\kappa_0\). 실제 관성계 궤도는 유도중심의 원운동에 이 타원을 더한 것이다. κ=2Ω이면 국소 원, Kepler이면 축비 2다. PPT p.4의 x 운동식에 적힌 \(d\Omega/d\ln R\)는 차원이 맞지 않아 \(d\Omega^2/d\ln R\)로 교정해 사용한다. [[A22.3, A22.p04a, A22.p04b]]</p>
+<h4>국소 축대칭 WKB 근사</h4>
+<p>\(\Sigma_1=\Sigma_a(R)e^{i[f(R)+\omega t]}\), \(k=df/dR\)로 쓰고 위상이 진폭과 배경보다 빠르게 변한다고 가정한다. \(|k|R\gg1\)이면 1/R 곡률항과 느린 진폭 미분을 버릴 수 있다. 축대칭이므로 φ 미분도 사라진다. 이 순서로 근사한 네 식은</p>
+\[\omega\frac{\Sigma_a}{\Sigma_0}+kv_{Ra}=0,\qquad
+\omega v_{Ra}+2i\Omega v_{\phi a}=-k\left(a^2\frac{\Sigma_a}{\Sigma_0}+\Phi_a(0)\right),\]
+\[\omega v_{\phi a}-i\frac{\kappa^2}{2\Omega}v_{Ra}=0,\qquad
+(\partial_z^2-k^2)\Phi_a=4\pi G\Sigma_a\delta(z).\]
+<p>k를 무조건 양수로 잡아도 되는 중간 계산과, 최종 중력식의 |k|는 구별한다. [[A22.4, A22.p05a, A22.p05b]]</p>
+<div class="derive"><div class="dtitle">중력 퍼텐셜의 미분 점프와 분산관계</div>
+<p>z≠0의 해 중 무한대에서 감쇠하는 것은 \(\Phi_a=Ae^{-|k||z|}\). 퍼텐셜은 연속이지만 z=0에서 수직 미분은 \([\partial_z\Phi_a]=4\pi G\Sigma_a\)만큼 도약한다. 따라서 \(-2|k|A=4\pi G\Sigma_a\), 즉</p>
+\[\Phi_a(z)=-\frac{2\pi G\Sigma_a}{|k|}e^{-|k||z|}.\]
+<p>방위각 운동량식으로 vφ를 없앤 방사식은 \((\omega^2-\kappa^2)v_R=-k\omega\chi\). 연속식과 위 퍼텐셜을 대입하면</p>
+\[\boxed{\omega^2=a^2k^2-2\pi G\Sigma_0|k|+\kappa^2}.\]
+<p>3차원 Jeans식의 중력항은 k에 무관하지만 얇은 원반은 |k|에 비례한다. 압력은 짧은 파장, 회전은 긴 파장을 안정화하고, 중간 파장에서 자체중력이 이길 수 있다. [[A22.5, A22.6, A22.p06a, A22.p06b, DA1124.3]]</p></div>
+<div class="derive"><div class="dtitle">Toomre Q를 최소값에서 유도</div>
+\[k_*={\pi G\Sigma_0\over a^2},\qquad
+\omega^2_{\min}=\kappa^2-\left(\frac{\pi G\Sigma_0}{a}\right)^2,\qquad
+Q={\kappa a\over\pi G\Sigma_0}.\]
+<p>Q&gt;1이면 모든 국소 축대칭 k에서 진동, Q=1이면 한 k에서 중립, Q&lt;1이면 음의 ω² 구간이 있다. 불안정 파수 대역은 \(k_*(1-\sqrt{1-Q^2})&lt;|k|&lt;k_*(1+\sqrt{1-Q^2})\). 가장 빠른 성장률은 \(\sigma_{\max}=\kappa\sqrt{Q^{-2}-1}\)이다. PPT의 Q별 포물선은 이 최소점의 부호를 비교한다. [[A22.p07a]]</p></div>
+<p>이 Q는 <b>무한히 얇은 기체 원반의 국소 축대칭 선형 기준</b>이다. 충돌 없는 항성 원반의 수치 계수나 유한 두께·별+기체·자기장 모형의 기준과 섞지 않는다. Q&gt;1이 모든 나선팔·막대의 형성을 금지하지도 않는다. 축대칭 섭동은 고리 모양이고 비선형 단계에서 덩어리로 깨질 수 있다. 비축대칭 \(e^{i(kR+m\phi+\omega t)}\)는 m≠0인 나선·막대 구조를 포함한다. [[A22.p08a]]</p>
+<h4>비축대칭 문제: 국소 회전계와 조석력</h4>
+<p>\(x=R-R_0,\ y=R_0(\phi-\Omega_0t)\), \(|x|,|y|\ll R_0\)를 사용한다. \(u_x=v_R\), \(u_y=R_0(v_\phi/R-\Omega_0)\)이며 배경 \(\Omega(R)\)를 1차 전개하면 \(u_{y0}=-q\Omega_0x\). 연쇄법칙에서 \(\partial_t|_{x,y}=\partial_t|_{R,\phi}+\Omega_0\partial_\phi\), \(\partial_y=R_0^{-1}\partial_\phi\)다. [[A22.7, A22.p08b, A22.p09a]]</p>
+<p>방사 중력과 원심력은 기준점에서는 상쇄되지만 그 기울기는 남아 \(2q\Omega_0^2x\hat x\)인 조석항을 만든다. Coriolis 항까지 포함한 기본식은</p>
+\[\frac{D\Sigma}{Dt}+\Sigma\nabla_2\cdot\boldsymbol u=0,\qquad
+\frac{D\boldsymbol u}{Dt}=-\frac1\Sigma\nabla_2\Pi+2q\Omega_0^2x\hat x
+-2\boldsymbol\Omega_0\times\boldsymbol u-\nabla_2\Phi_s,\]
+\[\nabla^2\Phi_s=4\pi G\Sigma\delta(z),\qquad\boldsymbol u_0=-q\Omega_0x\hat y.\]
+<p>x 성분에는 +2Ω₀uᵧ, y 성분에는 −2Ω₀uₓ가 들어간다. 전단 q와 안정도 Q는 서로 다른 기호다. [[A22.p09b, A22.p10a, A22.p10b, DA1124.4]]</p>
+<h4>전단 좌표로 바꾸면 파수가 시간에 따라 변한다</h4>
+<p>\(D_0=\partial_t-q\Omega_0x\partial_y\), \(\sigma=\Sigma_1/\Sigma_0\), \(\chi=a^2\sigma+\Phi_1(0)\)로 선형화한다. 배경 전단의 y 운동량 이류 \(u_{x1}\partial_xu_{y0}=-q\Omega_0u_{x1}\)를 포함해야 한다.</p>
+\[D_0\sigma=-\partial_xu_x-\partial_yu_y,\qquad
+D_0u_x=-\partial_x\chi+2\Omega_0u_y,\qquad
+D_0u_y=-\partial_y\chi+(q-2)\Omega_0u_x.\]
+<p>D₀의 계수가 x에 의존하므로 고정 kₓ와 일정 ω의 단순 정상모드로는 일반적인 전단파를 나타낼 수 없다. \((X,Y,\tau)=(x,y+q\Omega_0xt,t)\)로 바꾸면 \(\partial_\tau=D_0\), \(\partial_x=\partial_X+q\Omega_0\tau\partial_Y\)가 된다. [[A22.8, A22.p11a, A22.p11b, DA1126.2]]</p>
+<div class="formula"><div class="ftitle">전단파 진폭의 시간 방정식</div>
+\[\sigma=\sigma_a(\tau)e^{i(k_{x0}X+k_yY)},\qquad
+k_x(\tau)=k_{x0}+q\Omega_0k_y\tau,\quad k=\sqrt{k_x^2+k_y^2},\]
+\[\dot\sigma_a=-ik_xu_{xa}-ik_yu_{ya},\qquad
+\dot u_{xa}=-ik_x\chi_a+2\Omega_0u_{ya},\qquad
+\dot u_{ya}=-ik_y\chi_a+(q-2)\Omega_0u_{xa},\]
+\[\Phi_a(0)=-\frac{2\pi G\Sigma_0}{k}\sigma_a,\qquad
+\chi_a=a^2\sigma_a+\Phi_a(0).\]
+<p>qΩ₀kᵧ&gt;0이면 kₓ가 음수에서 0을 지나 양수로 바뀐다. PPT의 띠 그림은 leading→방사 파수 0→trailing 전환이며, 시간 원점을 kₓ=0으로 고르면 \(\tau=0\)이 스윙 순간이다. [[A22.9, A22.p12a, A22.p12b]]</p></div>
+<h4>스윙 증폭: 정상 지수 성장과 다른 현상</h4>
+<p>강의는 전단파 방정식을 퍼텐셜 진폭으로 결합한 파동 해를 다음 형태로 제시한다. 아래 동차식은 선형 절대 vortensity 섭동 \(I=ik_xu_y-ik_yu_x-(2-q)\Omega_0\sigma_a=0\)인 파동 가지에 해당한다. 초기 와도만 0인 조건과는 다르다. 보존량 I가 0이 아니면 구동항이 남으므로, 일반 문제는 위의 세 진폭식을 함께 적분하는 것이 안전하며, 아래 동차식 하나가 모든 초기조건을 대신한다고 가정하지 않는다.</p>
+\[\ddot\Phi_a+S^2(\tau)\Phi_a=0,\]
+\[S^2=a^2k^2-2\pi G\Sigma_0k+\kappa_0^2
++\frac{3q^2\Omega_0^2k_y^4}{k^4}-\frac{4q\Omega_0^2k_y^2}{k^2}.\]
+<p>qΩ₀kᵧ=0이면 전단 보정항이 사라져 앞의 세 항이 남는다. 전단이 있을 때 스윙 부근의 음의 마지막 항이 S²를 낮춰 일시적인 증폭을 가능하게 한다. PPT는 Q=1.1과 1.2 모두 축대칭 안정인 경우에도 전환 근처에서 진폭이 커지고 이후 다시 진동하는 곡선을 비교한다. S²의 음수 구간은 영원한 일정 성장률을 뜻하지 않고, 실제 증폭량은 전체 시간 궤적·초기조건에 달려 있다. [[A22.10, A22.p13a, DA1126.3]]</p>
+<p>Toomre의 물리적 설명은 자체중력·배경 전단·에피사이클의 결합이다. 파동의 기울기 회전과 에피사이클 방향이 맞물리면 입자가 조밀한 띠 근처에 오래 머물러 중력에 더 오래 반응한다. 11/26 강의의 막대·고리·나선팔 및 가시 구조 예에서는 중력불안정과 항성 피드백을 구별했다. 유사한 형태의 원인이 항상 하나로 확정되는 것은 아니다. [[A22.p13b, DA1126.4]]</p>
+::qz u32-1
+Q&gt;1이면 나선 구조도 절대로 생기지 않는가?
+::a
+아니다. 기체 Q는 국소 축대칭 선형 안정 조건이다. 비축대칭 일시 증폭, 외부 구동, 비선형 구조는 별도로 따져야 한다.
+::end
+::qz u32-2
+회전은 어느 파장을 특히 안정화하는가?
+::a
+긴 파장에서는 압력항과 면중력항이 작아져 κ²가 남는다. 짧은 파장은 a²k²가 지배하여 압력이 안정화한다.
+::end
+::qz u32-3
+Q=0.8인 얇은 기체 원반의 불안정 파수 대역과 최대 성장률은?
+::a
+\(\sqrt{1-Q^2}=0.6\)이므로 \(0.4k_*&lt;|k|&lt;1.6k_*\). \(\sigma_{\max}=\kappa\sqrt{1/0.64-1}=0.75\kappa\).
+::end
+::qz u32-4
+q=1, kₓ₀=−2kᵧ, Ω₀&gt;0일 때 스윙 시각은?
+::a
+\(k_x=-2k_y+\Omega_0k_yt\)이므로 \(t=2/\Omega_0\). 배경 회전의 한 주기 2π/Ω₀와 혼동하지 않는다.
+::end

@@ -1,17 +1,73 @@
-<div class="predict"><b>◈ 학습 목표.</b> 고정 검사부피의 질량 유입을 세어 연속방정식을 유도하고, 비압축성과 고정점 밀도 불변을 구별한다.</div>
-<h4>10/22 강의 — 질량 보존과 비압축성</h4>
-<div class="derive"><div class="dtitle"><span class="tag">유도</span>유입량 = 검사부피 안 질량의 증가</div><ol><li>바깥쪽 법선 \(d\mathbf S\)를 택하면 순 유입은 \(-\oint\rho\mathbf v\cdot d\mathbf S\).</li><li>질량 원천·소멸이 없을 때 \(\frac d{dt}\int_V\rho\,dV=-\oint_{\partial V}\rho\mathbf v\cdot d\mathbf S=-\int_V\nabla\cdot(\rho\mathbf v)dV\).</li><li>검사부피를 고정했으므로 미분을 안으로 옮기면 \(\partial_t\rho\). 임의의 부피에서 성립해야 하므로 \(\partial_t\rho+\nabla\cdot(\rho\mathbf v)=0\).</li><li>곱미분을 펴면 \(D\rho/Dt=-\rho\nabla\cdot\mathbf v\). 음의 발산은 수축·밀도 증가, 양의 발산은 팽창·밀도 감소다.</li></ol>[[L14.s14, D1022.29]]</div>
-<div class="trap"><b>비압축성 ≠ 고정점 밀도 불변.</b> 비압축성은 \(\nabla\cdot\mathbf v=0\), 따라서 \(D\rho/Dt=0\)이다. 서로 밀도가 다른 비압축성 유체의 경계가 이동하면 고정점에서는 밀도가 변할 수 있다. 와인을 흔들 때 한 고정점이 공기에서 와인으로 바뀌는 예를 들었다. 이는 이동 경계에 대한 직관이며 경계면에서 매끄러운 미분을 그대로 적용할 때는 주의한다. [[L14.s15, D1022.30]]</div>
-<div class="prof"><b>실제 진도 끝.</b> 10/22 녹음은 비압축성까지이며 다음 화요일 시험·신분증 지참을 안내했다. 천문학에서는 대개 압축성 기체를 다룬다고 강조했다. [[D1022.30]]</div>
-<h4>Lecture 14–15 강의안 — 운동량 보존</h4>
-<div class="slide"><div class="sh">L14 · 슬라이드 16–17 <span class="st">Momentum Equation</span></div><p>고정 부피의 운동량은 중력 체적력 \(-\rho\nabla\Phi\), 압력 표면력 \(-\nabla P\), 벌크수송 \(\rho\mathbf v\mathbf v\)로 변한다. 운동량 플럭스 텐서의 대각합은 \(\rho v^2\)이다.</p>\[\partial_t(\rho\mathbf v)+\nabla\cdot(\rho\mathbf v\mathbf v)=-\nabla P-\rho\nabla\Phi,\qquad\frac{D\mathbf v}{Dt}=-\frac{\nabla P}{\rho}-\nabla\Phi.\]
-<p>연속방정식을 써서 보존형을 물질미분형으로 바꾼다. <b>이 부분은 제공된 PDF 내용이며 10/22 실제 강의 진도로 표시하지 않는다.</b> [[L14.s16, L14.s17]]</p></div>
-<h4>Lecture 15 강의안 — 에너지 방정식과 확장</h4><p>Lecture 15는 에너지, 점성, 전도와 Poisson 식까지 이어진다. [[A15.2, A15.3]] 매끄러운 유동에서는 보존형과 물질미분형이 연결되지만 충격파에서는 보존형이 중요하다. 냉각함수 \(\mathcal L\)은 단위질량당 순손실률(양수=냉각)로 정의한다. 자기장·점성·열전도는 필요하면 별도 항을 추가한다.</p>
-<div class="formula"><div class="ftitle">암기 — 질량·운동량·에너지 보존</div><p><b>연속방정식</b></p>\[ \partial_t\rho+\nabla\cdot(\rho\mathbf v)=0,\quad {D\rho\over Dt}=-\rho\nabla\cdot\mathbf v \]<p class="note">양의발산은팽창이므로따라가는입자의밀도가감소. <i>조건: 질량원천/소멸없음</i></p><p><b>Euler와Poisson</b></p>\[ {D\mathbf v\over Dt}=-{\nabla P\over\rho}-\nabla\Phi,\quad\nabla^2\Phi=4\pi G\rho \]<p class="note">Poisson식은기체자체중력의경우; 외부퍼텐셜은별도추가. <i>조건: 비점성·비자화유체</i></p><p><b>총에너지 보존형</b></p>\[ E={1\over2}\rho v^2+{P\over\gamma-1},\quad\partial_tE+\nabla\cdot[(E+P)\mathbf v]=-\rho\mathbf v\cdot\nabla\Phi-\rho\mathcal L \]<p class="note">E는부피당운동+열에너지, 중력퍼텐셜에너지는이정의에포함하지않음. <i>조건: 이상기체; 열전도·점성·자기장무시</i></p></div>
+<div class="predict"><b>◈ 학습 목표.</b> 질량·운동량·에너지가 경계를 통해 이동하는 양을 세어 보존식을 만들고, 열역학·냉각·점성·전도가 각 식을 어떻게 바꾸는지 설명한다. Lecture14 뒤쪽과 Lecture15의 기체역학 부분을 연결한다.</div>
+<h4>질량 보존과 비압축성 <span class="en">Continuity</span></h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>고정 검사부피에 들어오는 질량</div>
+<p>경계면의 법선 \(d\mathbf S\)를 바깥쪽으로 잡으면 유출률은 \(\oint\rho\mathbf v\cdot d\mathbf S\)이다. 원천·소멸이 없으므로</p>
+\[\frac d{dt}\int_V\rho\,dV=-\oint_{\partial V}\rho\mathbf v\cdot d\mathbf S=-\int_V\nabla\cdot(\rho\mathbf v)\,dV.\]
+<p>고정된 임의의 부피에서 성립하므로 적분 안의 함수가 같아야 한다.</p>
+\[\partial_t\rho+\nabla\cdot(\rho\mathbf v)=0,\qquad \frac{D\rho}{Dt}=-\rho\nabla\cdot\mathbf v.\]
+<p>음의 발산은 요소의 수축과 밀도 증가, 양의 발산은 팽창과 밀도 감소다. u22의 \(D\delta V/Dt=\delta V\nabla\cdot\mathbf v\)와 합치면 \(D(\rho\delta V)/Dt=0\)으로도 확인된다. [[L14.s14,D1022.29]]</p></div>
+<div class="trap"><b>비압축성은 무엇이 일정하다는 뜻인가?</b> \(\nabla\cdot\mathbf v=0\)이면 움직이는 요소의 \(D\rho/Dt=0\)이다. 모든 위치의 밀도가 같다는 뜻도, 고정점의 \(\partial_t\rho=0\)이라는 뜻도 아니다. 서로 다른 밀도의 비압축성 물질 경계가 이동하면 고정점에서 측정한 밀도는 달라진다. 액체는 흔히 비압축성으로 근사하지만 천체 기체는 보통 압축성이 중요하다. [[L14.s15,D1022.30]]</div>
+<div class="prof"><b>자료와 실제 진도 구별.</b> 10/22 녹음은 비압축성까지 진행했고 다음 수업의 시험·신분증 지참을 안내했다. 아래 운동량식 이후는 Lecture14–15의 강의안 내용을 정리한 것이다. [[D1022.30]]</div>
 
-<div class="derive"><div class="dtitle">Lecture 15 · 수송 항의 역할</div>
-<p>점성은 빠른 층과 느린 층 사이에 운동량을 전달한다. 상수 운동점성계수 \(\nu\)를 쓰는 비압축성 유체에서는 \(D\mathbf v/Dt\)에 \(\nu\nabla^2\mathbf v\)가 들어간다. 열전도는 \(\mathbf q_{\rm heat}=-\kappa\nabla T\)로 열을 옮겨 에너지식에 \(-\nabla\cdot\mathbf q_{\rm heat}\)를 더한다. 충돌이 지배하는 완전 이온화 기체의 Spitzer 전도는 Coulomb 로그를 고정하면 \(\kappa\propto T^{5/2}\)이다. [[A15.3]]</p></div>
+<h4>운동량 플럭스와 Euler 방정식</h4>
+<p>고정 부피의 운동량 \(\int\rho\mathbf v\,dV\)은 세 경로로 변한다. 중력은 내부 질량 전체에 \(-\rho\nabla\Phi\)로 작용하고, 바깥 유체는 표면에 \(-P\,d\mathbf S\)의 힘을 가한다. 동시에 경계를 드나드는 질량은 자신의 운동량을 나른다. 이 마지막 항이 운동량 플럭스 텐서 \(R_{ij}=\rho v_i v_j\)다. \(i\)방향 운동량이 \(j\)방향 면을 통과하는 양이며, 대각합은 \(\rho v^2\), 즉 ram-pressure의 척도다. [[L14.s16,A15.p1a]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>보존형에서 물질미분형으로</div>
+\[\partial_t(\rho v_i)+\partial_j(\rho v_i v_j)=-\partial_iP-\rho\partial_i\Phi.\]
+\[\rho(\partial_t v_i+v_j\partial_jv_i)+v_i[\partial_t\rho+\partial_j(\rho v_j)]=-\partial_iP-\rho\partial_i\Phi.\]
+<p>대괄호는 연속방정식 때문에 0이다. 따라서</p>
+\[\frac{D\mathbf v}{Dt}=-\frac1\rho\nabla P-\nabla\Phi.\]
+<p>압력이 큰 것 자체가 아니라 <b>압력의 공간 차이</b>가 가속도를 만든다. 보존형은 충격파처럼 미분 불가능한 경계를 적분으로 다룰 때도 출발점이 된다. [[L14.s17,A15.1,A15.p1b,DA1029.1]]</p></div>
 
+<h4>제1법칙, 비열, 엔트로피</h4>
+<p>\(e\)는 단위질량당 내부에너지, \(\mathcal E=\rho e\)는 단위부피당 내부에너지다. 단위질량당 부피를 \(V_m=1/\rho\)라 두면 가역적인 열역학 변화에서 \(\delta Q=Tds=de+P\,dV_m\). 이상기체의 기체상수를 \(R_g=k_B/(\mu m_H)\)라 쓰면 \(P=\rho R_gT\), \(e=c_VT\)이다. 정적 과정은 \(\delta Q=c_VdT\), 정압 과정은 팽창일까지 필요해 \(c_P=c_V+R_g\)가 된다. [[A15.1,A15.p2a]]</p>
+<div class="formula"><div class="ftitle">비열과 상태방정식</div>
+\[c_V=\frac f2R_g,\quad c_P=\left(\frac f2+1\right)R_g,\quad \gamma=\frac{c_P}{c_V}=1+\frac2f,\quad P=(\gamma-1)\rho e.\]
+<p>단원자 병진 자유도 \(f=3\)이면 \(\gamma=5/3\); 회전이 활성화된 이원자 기체는 \(f=5\), \(\gamma=7/5\)다. 조성·활성 자유도가 일정하다는 가정이 들어간다. [[A15.p2a,A15.p2b]]</p></div>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>엔트로피를 P와 ρ로 쓰기</div>
+\[Tds=de-\frac P{\rho^2}d\rho
+=\frac1{\gamma-1}\left(\frac{dP}{\rho}-\frac{\gamma P}{\rho^2}d\rho\right)
+=c_VT\,d\ln\!\left(\frac P{\rho^\gamma}\right).\]
+\[s-s_* =c_V\ln\!\left[\frac P{P_*}\left(\frac{\rho_*}{\rho}\right)^\gamma\right].\]
+<p>로그의 차원을 없애기 위해 기준 상태를 썼다. \(Ds/Dt=0\)인 매끄러운 가역 단열 요소는 \(P/\rho^\gamma=K\)를 보존한다. 서로 다른 엔트로피의 요소들은 서로 다른 K를 가질 수 있다. 모든 공간에 동일한 K를 쓰는 순압 모형은 더 강한 가정이다. [[A15.p2b,DA1029.2]]</p></div>
+
+<h4>냉각·가열과 에너지 보존</h4>
+<p>\(\mathcal L\)을 단위질량당 <b>순 에너지 손실률</b>로 정의한다. 양수면 냉각, 음수면 가열이며 \(\rho\mathcal L\)의 단위는 erg cm⁻³ s⁻¹이다.</p>
+\[\rho T\frac{Ds}{Dt}=\frac1{\gamma-1}\frac{DP}{Dt}-\frac\gamma{\gamma-1}\frac P\rho\frac{D\rho}{Dt}=-\rho\mathcal L.\]
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>열에너지 + 운동에너지</div>
+<p>제1법칙을 시간미분하면 \(\rho De/Dt=-P\nabla\cdot\mathbf v-\rho\mathcal L\). Euler 식에 \(\rho\mathbf v\)를 내적한 운동에너지식과 더하면 \(-P\nabla\cdot\mathbf v-\mathbf v\cdot\nabla P=-\nabla\cdot(P\mathbf v)\)가 된다.</p>
+\[E=\frac12\rho v^2+\frac P{\gamma-1},\qquad
+\partial_tE+\nabla\cdot[(E+P)\mathbf v]=-\rho\mathbf v\cdot\nabla\Phi-\rho\mathcal L.\]
+<p>E는 중력 퍼텐셜에너지를 포함하지 않는다. 에너지 플럭스가 \(E\mathbf v\)보다 큰 이유는 인접 유체에 하는 압력 일 \(P\mathbf v\) 때문이다. [[A15.2,A15.p3a,DA1029.3]]</p></div>
+<div class="formula"><div class="ftitle">냉각함수와 열평형</div>
+\[\rho\mathcal L=n^2\Lambda(T)-n\Gamma,\quad [\Lambda]={\rm erg\,cm^3\,s^{-1}},\quad \Gamma=2\times10^{-26}\ {\rm erg\,s^{-1}}.\]
+<p>두 입자가 만나는 냉각은 밀도 제곱에, 입자당 가열은 밀도에 비례한다. PPT의 Λ–T 곡선은 저온에서 증가하고 10⁴ K 부근에서 급격히 올라가며, 10⁵ K 전후의 봉우리와 더 고온의 변화가 있어 하나의 멱법칙으로 전 온도를 근사할 수 없다. 이 그래프만으로 각 온도의 정확한 값을 임의로 읽어 넣지 않는다. [[A15.p3b]]</p></div>
+<div class="prof"><b>10/29 수업: 냉각곡선의 봉우리는 서로 다른 원자과정이다.</b> 차가운 기체에서는 C II 같은 이온의 미세구조 선 냉각, 약 10⁴ K의 급증에는 수소의 들뜸·복사 과정, 더 높은 온도의 봉우리에는 금속 이온의 선 냉각이 중요하다. 매우 뜨거운 완전전리 기체에서는 자유–자유 복사 성분이 대략 \(\Lambda\propto T^{1/2}\)로 증가한다. 이 구분은 전체 곡선 하나를 단일 온도 지수로 외우면 안 되는 이유다. \(\Gamma=2\times10^{-26}\) erg/s는 이 강의에서 사용한 ISM 가열 모형의 경험적 대표값으로, 모든 천체의 보편상수가 아니다. [[DA1029.4]]</div>
+<div class="apply"><b>계산 연습 · 가열인지 냉각인지.</b> 어떤 온도에서 \(\Lambda=10^{-26}\) erg cm³ s⁻¹라고 주어지면 열평형 밀도는 \(n_{eq}=\Gamma/\Lambda=2\) cm⁻³이다. \(n=1\)이면 순손실 \(-10^{-26}\) erg cm⁻³ s⁻¹로 가열되고, \(n=4\)이면 \(8\times10^{-26}\)으로 냉각된다. 이 Λ 값은 계산 연습용 조건이다. [[A15.p3b]]</div>
+<div class="trap"><b>등온·단열 닫힘의 뜻.</b> 등온이면 \(P=c_T^2\rho\), \(c_T^2=R_gT\); 가역 단열이면 \(P=K\rho^\gamma\). 이 관계를 가정하면 열역학 미지수를 닫을 수 있다는 의미이지 에너지 보존이 없어지는 것은 아니다. 특히 압축되는 기체가 등온을 유지하려면 일반적으로 열을 밖으로 내보내야 한다. [[A15.p3a]]</div>
+
+<h4>점성: 서로 다른 층 사이의 운동량 교환</h4>
+<p>평균 흐름이 \(v_x(z)\)인 전단을 생각하자. 무작위 운동으로 한 평균자유행로 λ만큼 이동한 입자는 출발한 층의 x운동량을 다음 층에 전달한다. 위·아래에서 오는 차이를 Taylor 전개하면 \(v_x(z+\lambda)-v_x(z-\lambda)\simeq2\lambda\,\partial_zv_x\)이다. PPT의 6방향 근사에서 한 방향 입자 플럭스는 \(n\langle w\rangle/6\)이므로</p>
+\[\eta\simeq\frac13\rho\langle w\rangle\lambda,\quad \tau_{xz}=\eta\frac{\partial v_x}{\partial z},\quad f_{x,vis}=\frac\eta\rho\frac{\partial^2v_x}{\partial z^2}.\]
+<p>여기서는 평균분자량 μ와 혼동하지 않도록 PPT의 동적 점성계수 μ를 η로 썼다. 위·아래 면의 응력 차이를 두께로 나눠 두 번째 미분이 생긴다. 빠른 층의 운동량은 느린 층으로 전달된다. [[A15.3,A15.p4a,A15.p4b,DA1029.5]]</p>
+<div class="formula"><div class="ftitle">동점성계수와 단순 Navier–Stokes 식</div>
+\[\nu=\frac\eta\rho\simeq\frac13\langle w\rangle\lambda,\quad
+\frac{D\mathbf v}{Dt}=-\frac{\nabla P}{\rho}-\nabla\Phi+\nu\nabla^2\mathbf v.\]
+<p>ν의 차원은 길이²/시간이다. 이 간단한 벡터 형태는 상수 수송계수와 비압축성 등 추가 가정에 해당하며, 일반 압축성 유동은 점성 응력 텐서의 발산과 점성 가열까지 다뤄야 한다. [[A15.p5a]]</p></div>
+<p>PPT의 크기 비교(ν, cm²/s): 물 \(10^{-2}\), 공기 \(10^{-1}\), 글리세린 10, 혈액 \(3\times10^{-2}\), 중성 ISM 약 \(10^{19}T^{1/2}n^{-1}\). 천체 기체의 큰 ν가 곧 모든 큰 흐름이 점성 지배라는 뜻은 아니다. 속도 U와 길이 L을 함께 비교해야 한다. 희박한 ISM에서는 긴 자유행로가 ν를 크게 만들므로 일상적인 “끈적함”과 같은 말로 해석하지 않는다. [[A15.p5a,DA1029.5]]</p>
+
+<h4>열전도: 온도 구배를 지우는 에너지 수송</h4>
+<p>운동량 대신 입자의 열에너지 \(mc_VT\)를 위·아래 층에서 비교하면 같은 논리로 열전도율이 나온다.</p>
+\[\mathbf q=-\kappa\nabla T,\qquad \kappa\simeq\frac13c_V\rho\langle w\rangle\lambda.\]
+<p>열유속 q는 고온에서 저온으로 향한다. 요소의 순손실은 유출−유입인 \(\nabla\cdot\mathbf q\), 따라서 에너지식의 가열항은 \(-\nabla\cdot\mathbf q=\nabla\cdot(\kappa\nabla T)\)다. 온도 구배가 있어도 균일한 열유속이라면 그 위치의 순 가열은 0일 수 있다. [[A15.p5b,A15.p6b]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">척도</span>Spitzer 전도율은 왜 T의 5/2승인가?</div>
+<p>완전전리 충돌 플라즈마에서 Coulomb 충돌 자유행로는 \(\lambda\propto w^4/n\), 열속도는 \(w\propto T^{1/2}\). 그러므로 \(\kappa\propto\rho w\lambda\propto T^{5/2}\)이다. 정밀한 계수는</p>
+\[\kappa_{Sp}=1.84\times10^{-5}\frac{T^{5/2}}{\ln\Lambda_C}\ {\rm erg\,cm^{-1}\,s^{-1}\,K^{-1}}.\]
+<p>PPT는 \(\ln\Lambda_C=23+\ln(n^{-1/2}T)\)라는 수치 단위 관례의 근사식을 제시한다. 이 Coulomb 로그는 앞의 냉각함수 Λ(T)와 전혀 다른 기호다. 적용하는 온도·밀도 단위와 플라즈마 조건을 함께 확인해야 하며, 자기장·긴 자유행로가 있으면 등방 국소 전도 근사가 제한된다. [[A15.p6a,DA1029.6]]</p></div>
+<div class="formula"><div class="ftitle">방정식 묶음과 닫힘</div>
+\[\partial_t\rho+\nabla\cdot(\rho\mathbf v)=0,\qquad
+\rho T\frac{Ds}{Dt}=\nabla\cdot(\kappa\nabla T)-\rho\mathcal L,\qquad
+\nabla^2\Phi_{self}=4\pi G\rho.\]
+<p>앞의 운동량식 및 상태방정식과 함께 푼다. 외부중력은 따로 주어지고, 자체중력이 중요할 때만 기체 밀도와 Poisson 식을 함께 푼다. PPT 묶음은 단순 수송항을 보여 주는 모형이며, 점성을 에너지까지 일관되게 포함하는 일반 식에는 점성 소산이 추가된다. [[A15.p7a,A15.p8b,A16.p1b,DA1029.6]]</p></div>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u23-1"><div class="qq">균일한큰압력은유체를한방향으로가속하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>압력구배가없으면순압력가속도는0이다.</p></div></div>
@@ -23,4 +79,15 @@
 <div class="qz" data-q="u23-3"><div class="qq">비압축성은항상ρ가공간적으로일정하다는뜻인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>정확히는따라가는요소의밀도가변하지않아∇·v=0인조건이다. 여러밀도유체가각각비압축성일수있다.</p></div></div>
 
 
-<p class="note">출처: 교재 p.294–305 · 상태: 강의안 및 교재 복습 · 교재305쪽 물질미분·엔트로피·보존형에너지식 직접 확인</p>
+
+::qz u23-4
+온도 구배가 0인 기체가 복사 냉각할 수 있는가? 반대로 순 열유속 발산이 0이면 전도유속도 0인가?
+::a
+균일한 온도여도 n²Λ−nΓ가 양수이면 복사 냉각한다. 전도는 온도 구배에 따른 수송이다. 일정한 비영 열유속은 들어오는 만큼 나가므로 발산은 0일 수 있다. 두 현상은 서로 다른 에너지 항이다.
+::end
+::qz u23-5
+단원자 이상기체를 가역 단열로 밀도 8배까지 압축하면 온도와 압력은 몇 배가 되는가?
+::a
+γ=5/3이므로 T∝ρ^(γ−1)에서 온도는 8^(2/3)=4배, P∝ρ^γ에서 압력은 8^(5/3)=32배다. 등온이라면 압력은 8배이며 열이 방출되어야 한다.
+::end
+<p class="note">자료 범위: Lecture14 PDF 7–9쪽, Lecture15 PDF 1–7쪽 및 8쪽 아래 반복 정리. 교재 대응 p.294–305. 추가 계산 예시는 위 식을 적용해 구성했다.</p>

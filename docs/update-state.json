@@ -90,26 +90,25 @@
     }
   ],
   "last_attempt": {
-    "cutoff_at_kst": "2026-11-16T01:21:38+09:00",
-    "status": "deployed_with_pending_sources",
+    "cutoff_at_kst": "2026-12-01T18:00:00+09:00",
+    "status": "validated_pending_publication",
     "sources": {
-      "etl": "본강의 3과목과 두 연습 과목 공지, 고역·천물개 모듈, 천물개 HW5와 전파광 11월 과제 본문 확인.",
-      "daglo": "전체 보드, 두 과목 폴더, 미완료 녹음 및 휴지통 대조. 지정 날짜 보드 없음."
+      "etl": "본강의 3·연습 2·기공실 2개 운영 과목 공지, 신규 과제·강의안 확인.",
+      "drive": "세 과목 루트·PPT·속기·과제 목록; 천물개 105쪽 및 고역 14쪽 시각 대조.",
+      "daglo": "천물개 4개·전파광 1개 제공 스크립트 전 페이지 대조. 녹음 공백과 미확보 날짜는 별도 표시."
     },
     "pending": [
-      "11/11 고급역학과 11/12 천체물리학개론 실제 진도는 해당 날짜의 녹음·필기 근거가 필요하다.",
-      "이전 갱신에서 미확인으로 남은 다른 날짜 녹음·텍스트의 본문 대조."
+      "천물개 11/5(0초),11/12·19 미확보 구두 설명; 11/3 녹음 첫 부분 미확보.",
+      "고급역학 11/30 Wave 2 영상의 실제 종료 진도 미확인(강의안은 전체 반영).",
+      "전파광 STT 공백 및 천물개 HW7 교재 문항 원문 대조.",
+      "천물개 나머지 기존 속기록과 교재 전체의 새 전수 대조는 하지 않음.",
+      "기공실 Drive 전체 재감사 제외."
     ],
     "manual_review": [
-      "제출본과 모범답안 PDF는 사용자 직접 확인."
+      "제출본·모범답안 PDF는 사용자 직접 확인."
     ],
-    "audit": "docs/update-audit-2026-11-16.md",
-    "publication": {
-      "status": "success",
-      "commit": "0208058bebbb1362cd0050a279fc58d9fd3789d7",
-      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/43735416412",
-      "site_url": "https://whdpsk.github.io/2026-2/"
-    }
+    "audit": "docs/update-audit-2026-12-01.md",
+    "inventory": "docs/update-inventory-2026-12-01.json"
   },
   "previous_attempt": {
     "cutoff_at_kst": "2026-11-15T22:24:38+09:00",
@@ -242,5 +241,55 @@
       "run_url": "https://github.com/whdPsk/2026-2/actions/runs/43719604220",
       "site_url": "https://whdpsk.github.io/2026-2/"
     }
-  }
+  },
+  "attempt_history": [
+    {
+      "cutoff_at_kst": "2026-11-16T01:21:38+09:00",
+      "status": "deployed_with_pending_sources",
+      "sources": {
+        "etl": "본강의 3과목과 두 연습 과목 공지, 고역·천물개 모듈, 천물개 HW5와 전파광 11월 과제 본문 확인.",
+        "daglo": "전체 보드, 두 과목 폴더, 미완료 녹음 및 휴지통 대조. 지정 날짜 보드 없음."
+      },
+      "pending": [
+        "11/11 고급역학과 11/12 천체물리학개론 실제 진도는 해당 날짜의 녹음·필기 근거가 필요하다.",
+        "이전 갱신에서 미확인으로 남은 다른 날짜 녹음·텍스트의 본문 대조."
+      ],
+      "manual_review": [
+        "제출본과 모범답안 PDF는 사용자 직접 확인."
+      ],
+      "audit": "docs/update-audit-2026-11-16.md",
+      "publication": {
+        "status": "success",
+        "commit": "0208058bebbb1362cd0050a279fc58d9fd3789d7",
+        "run_url": "https://github.com/whdPsk/2026-2/actions/runs/43735416412",
+        "site_url": "https://whdpsk.github.io/2026-2/"
+      }
+    },
+    {
+      "cutoff_at_kst": "2026-11-27T11:35:00+09:00",
+      "status": "deployed_with_pending_sources",
+      "sources": {
+        "etl": "본강의·연습 공지와 과제, 고역·천물개 모듈, 기공실 두 운영 과목 확인.",
+        "drive": "세 과목 폴더 및 신규/수정 PDF 5건 대조.",
+        "daglo": "신규 녹음 5개 전체 제공 스크립트·강의 노트 템플릿 확인."
+      },
+      "pending": [
+        "전파광 11/25 STT 누락 및 충돌 설명 상세·마지막 구간 확인 필요.",
+        "기존 미확인 자료는 각 과목 ledger와 이전 감사 내역 유지.",
+        "기공실 Drive 신규 자료 전수 재확인은 이번 범위에 포함하지 않음."
+      ],
+      "manual_review": [
+        "제출본과 모범답안 PDF는 사용자 직접 확인."
+      ],
+      "audit": "docs/update-audit-2026-11-27.md",
+      "inventory": "docs/update-inventory-2026-11-27.json",
+      "publication": {
+        "status": "success",
+        "commit": "4d588e458ed85f2783a5fa532c991c3376327c75",
+        "run_url": "https://github.com/whdPsk/2026-2/actions/runs/45929588039",
+        "site_url": "https://whdpsk.github.io/2026-2/",
+        "verified": "Actions success; 공개 공부계획 12/15 시험·일정 및 신규 천물개 노트 확인, MathJax 오류 0."
+      }
+    }
+  ]
 }

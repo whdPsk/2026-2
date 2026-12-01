@@ -26,16 +26,18 @@
 <div class="formula"><div class="ftitle">암기 — 단원자 이상기체의 부피당 내부에너지</div>\[\mathcal E=\frac12\rho\langle w^2\rangle=\frac32P=\frac32nkT.\]<p class="note">벌크 운동에너지와 분리한다. 이원자 기체는 온도에 따라 여기되는 회전·진동 자유도도 고려하므로 3P/2를 무조건 적용하지 않는다. [[L14.s12, D1022.25, D1022.26]]</p></div>
 <h4>유선·유맥선·유적선</h4>
 <ul><li>유선: 한 시각의 속도장에 접하는 선. \(dx/v_x=dy/v_y=dz/v_z\).</li><li>유맥선: 고정점을 서로 다른 시각에 지난 입자들의 현재 위치를 이은 선. 연속 염료 주입·담배 연기가 예다.</li><li>유적선: 한 물질입자의 궤적 \(d\mathbf x/dt=\mathbf v(\mathbf x,t)\). 떠내려가는 나뭇잎을 따라간다.</li></ul><p>정상유동에서는 세 선이 일치한다. 천문학에서는 순간 속도장의 유선을 주로 쓴다고 설명했다. [[L14.s13, D1022.27, D1022.28]]</p>
+<div class="apply"><b>계산 연습 · 연속체 조건을 숫자로 판정하기.</b> 1 pc는 약 \(3.086\times10^{18}\) cm이다. 중성 ISM의 \(\lambda=10^{15}\) cm에 대해 \(\lambda/L=3.24\times10^{-4}\)이므로 중간 크기의 유체요소를 정할 여지가 있다. 충돌시간은 \(10^{15}/10^5=10^{10}\) s, 약 317년이다. “수백 년이니 충돌이 없다”가 아니라 관심 천체의 크기·시간과 비교해야 한다. ICM 예에서는 \(10^{24}\) cm가 약 324 kpc이므로 같은 근사의 여유가 작다. [[L14.s4,L14.s5]]</div>
+<div class="explain"><b>Exercise의 면적식에서 전치행렬이 필요한 이유.</b> \(A_{ij}=\partial_jv_i\)라는 정의를 먼저 고정한다. 물질선은 \(D\delta x_i/Dt=A_{ij}\delta x_j\)이지만 면의 법선은 선과 같은 방식으로 변하지 않는다. \(\delta S_i=\epsilon_{ijk}\delta x_j\delta y_k\)를 미분하면 \(D\delta S_i/Dt=(A_{kk}\delta_{ij}-A_{ji})\delta S_j\). 여기에 세 번째 변 \(\delta z_i\)를 곱해 미분하면 \(A_{ij}\)와 \(A_{ji}\) 항이 상쇄되어 \(D\delta V/Dt=(\mathrm{tr}A)\delta V\)가 된다. PPT의 \(\nabla\mathbf v\)는 성분 정의에 따라 전치 표기가 달라질 수 있으므로, 지표식으로 확인하는 편이 안전하다. [[L14.s8,L14.s9]]</div>
 <h4>체크포인트</h4>
 
 
-<div class="qz" data-q="u22-1"><div class="qq">정상유동이면 가속도0인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. v·∇v가 남는다. 좁아지는 관 속 유동처럼 속도가 공간적으로 변할 수 있다.</p></div></div>
+<div class="qz" data-q="u22-1"><div class="qq">정상유동이면 가속도가 0인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. v·∇v가 남는다. 좁아지는 관 속 유동처럼 속도가 공간적으로 변할 수 있다.</p></div></div>
 
 
-<div class="qz" data-q="u22-2"><div class="qq">완전 이온화 수소의μ는약1인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>전자와 양성자가 각각입자로압력에기여하므로전자질량을무시하면μ≈0.5이다.</p></div></div>
+<div class="qz" data-q="u22-2"><div class="qq">완전 이온화 수소의 평균분자량 μ는 약 1인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>전자와 양성자가 각각 입자로 압력에 기여하므로, 전자 질량을 무시하면 μ≈0.5이다.</p></div></div>
 
 
-<div class="qz" data-q="u22-3"><div class="qq">단열과등온을동시에쓸수있는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>일반적으로다르다. 열교환시간과동역학시간을비교해서닫힘관계를선택해야한다.</p></div></div>
+<div class="qz" data-q="u22-3"><div class="qq">단열과 등온을 동시에 쓸 수 있는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>일반적으로 다른 과정이다. 비자명한 압축·팽창에서 열교환시간과 동역학시간을 비교해서 닫힘 관계를 선택해야 한다.</p></div></div>
 
 
 

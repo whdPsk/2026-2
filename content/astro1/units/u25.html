@@ -1,18 +1,71 @@
-<div class="predict"><b>◈ 학습 목표.</b> 13.4 · 13.5 · 13.6 · 13.7의 핵심 개념과 적용 조건을 설명하고 대표 계산을 수행한다.</div>
+<div class="predict"><b>◈ 학습 목표.</b> 정상 유동의 에너지 교환을 Bernoulli 함수로 읽고, 수도꼭지·노즐·Bondi 강착에서 질량 보존과 함께 적용한다. 소용돌이의 생성, 늘어남, 물질 고리의 순환 보존을 구별한다. 앞부분의 등온구와 중력에너지는 u24에서 이어진다. [[A17.p4a]]</div>
+<h4>Bernoulli 정리: 유선을 따라 일정한 에너지</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>Euler 식을 에너지 구배로 바꾸기</div>
+<p>비점성 유체가 보존적 중력장을 받고 압력이 순압 \(P=P(\rho)\)이면 \(h=\int dP/\rho\)를 정의할 수 있다. 벡터 항등식과 Euler 식을 결합한다.</p>
+\[(\mathbf v\cdot\nabla)\mathbf v=\nabla(v^2/2)+(\nabla\times\mathbf v)\times\mathbf v,\]
+\[\mathcal B=\frac{v^2}2+h+\Phi,\qquad
+\nabla\mathcal B=-\partial_t\mathbf v-\boldsymbol\omega\times\mathbf v.\]
+<p>정상 상태에서 v를 내적하면 \(\mathbf v\cdot\nabla\mathcal B=0\), 즉 <b>각 유선을 따라</b> B가 일정하다. 서로 다른 유선의 상수가 같은지는 별도 문제다. 추가로 무회전이면 연결된 영역에서 \(\nabla B=0\)이 된다. [[A17.2,A17.p4b]]</p></div>
+<div class="formula"><div class="ftitle">상태관계에 따라 다른 h</div>
+\[h=\begin{cases}
+P/\rho & \rho\text{ 일정},\\
+\dfrac\gamma{\gamma-1}\dfrac P\rho & P=K\rho^\gamma,\ K\text{ 일정},\\
+c_T^2\ln(\rho/\rho_*) & P=c_T^2\rho.
+\end{cases}\]
+<p>임의의 적분상수는 B에 흡수한다. 물리적 비엔탈피 e+P/ρ와 \(\int dP/\rho\)가 직접 같아지는 것은 등엔트로피 과정이다. 등온식의 로그 항은 순압 Euler 식의 적분이다. “빠르면 압력이 낮다”는 비교도 같은 높이·같은 B 등 조건을 확인해야 한다. [[A17.p4b,A17.p6a]]</p></div>
 
-<h4>기말 <span class="en">약 45분</span></h4>
+<h4>수도꼭지의 물줄기는 왜 아래로 갈수록 가늘까?</h4>
+<p>비압축성 물의 질량유량은 \(\rho vA=\mathrm{const}\). 자유 물줄기의 압력을 대기압으로 근사하고 \(\Phi=gz\)를 넣으면 \(v^2+2gz=\mathrm{const}\)다. 아래로 내려갈수록 위치에너지가 운동에너지로 바뀌어 빨라지고, 같은 유량을 유지하려면 단면 A가 줄어든다. 너무 가늘어지면 표면장력을 무시할 수 없다. 사진의 줄기 모양을 압력 저하만으로 설명하지 않는 것이 핵심이다. [[A17.3,A17.p5a]]</p>
+<div class="apply"><b>계산 예시.</b> 출구 속력 1 m/s인 물이 0.15 m 떨어지면 \(v=\sqrt{1^2+2(9.8)(0.15)}=1.985\) m/s. 단면비 \(A/A_0=v_0/v=0.504\), 반지름비는 \(\sqrt{A/A_0}=0.710\)이다. 단면과 반지름의 비를 혼동하지 않는다. [[A17.p5a]]</div>
 
-<p>정상유동의Euler식을유선을따라적분하면베르누이상수가나온다. 속도가커지면압력이낮아진다는익숙한문장은같은유선, 일정높이, 같은베르누이상수등의조건이필요하다. 압축성기체에서는P/ρ대신비엔탈피를사용한다.</p><p>소용돌이도ω=∇×v는국소회전을측정한다. 유선이휘었다고소용돌이도가반드시0이아닌것도, 반드시큰것도아니다. 비점성·barotropic·보존력조건에서물질폐곡선의순환이보존되는Kelvin정리는소용돌이의생성조건을알려준다.</p><p>∇ρ와∇P가평행하지않으면baroclinic항이소용돌이를만들수있다. 기존소용돌이는늘이거나압축하면서강해질수도있다. Helmholtz분해는적절한경계조건에서속도장을회전없는성분과발산없는성분으로나누는도구이지각성분의물리적원인을자동으로정해주는법칙은아니다.</p><p>난류에서는큰규모주입에너지가더작은규모로전달되고최종적으로소산된다. 비압축성·등방·균질한관성구간에서Kolmogorov스펙트럼을사용할수있지만충격파가많은압축성천체유동이나자화유동에무조건같은지수를적용하면안된다.</p>
+<h4>de Laval 노즐: 초음속에서는 넓어져야 빨라진다</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>질량 보존과 압축성을 동시에 쓰기</div>
+<ol><li>정상 준1차원 유동: \(d\rho/\rho+dv/v+dA/A=0\).</li><li>수평·비점성·등엔트로피 유동의 Bernoulli 미분: \(v\,dv+dP/\rho=0\).</li><li>\(a^2=(dP/d\rho)_s\), \(\mathcal M=v/a\)를 쓰면 \(d\rho/\rho=-\mathcal M^2dv/v\).</li></ol>
+\[\boxed{\frac{dA}A=(\mathcal M^2-1)\frac{dv}v}.\]
+<p>아음속은 A가 줄면 v가 증가한다. 초음속은 가속할 때 밀도가 속력보다 빠르게 감소하므로 오히려 A가 늘어야 한다. 매끄러운 \(\mathcal M=1\) 통과점에서는 dA=0이 필요하며, 가속 천음속 해에서는 목에 해당한다. 목만 있다고 반드시 초음속이 되는 것은 아니며 경계 압력도 맞아야 한다. [[A17.p5b]]</p></div>
+<div class="apply"><b>국소 변화 연습.</b> \(\mathcal M=0.5\)에서 면적이 1% 작아지면 \(dv/v\simeq-0.01/(0.25-1)=+1.33\%\). \(\mathcal M=2\)에서 면적이 3% 커지면 \(dv/v\simeq0.03/(4-1)=+1\%\). 이는 작은 변화의 선형 추산이다. [[A17.p5b]]</div>
 
-<div class="callout"><b class="head">강의안 대조.</b> Lecture 17 · 등온 기체구·정상 유동·순환 [[A17.2]]</div>
+<h4>Bondi 강착: 점질량으로 떨어지는 등온 기체</h4>
+<p>중심 점질량 M은 정지해 있고, 기체는 구대칭·정상·등온이며 자체중력과 회전은 무시한다. 여기서 v는 <b>안쪽으로 향하는 속력의 양수 크기</b>, 실제 벡터는 \(-v\hat{\mathbf r}\)이다. 무한대에서는 \(v\to0,\rho\to\rho_\infty\).</p>
+\[\dot M=4\pi r^2\rho v,\qquad
+\frac{v^2}2-\frac{GM}r+c_T^2\ln\frac\rho{\rho_\infty}=0.\]
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>기하학적 수렴과 중력 집중의 경쟁</div>
+<p>유량식의 로그미분 \(2dr/r+d\rho/\rho+dv/v=0\)을 Bernoulli 미분식에 넣어 밀도항을 제거한다.</p>
+\[\left(v-\frac{c_T^2}v\right)\frac{dv}{dr}=\frac{2c_T^2}r-\frac{GM}{r^2},\qquad
+(\mathcal M^2-1)\frac1v\frac{dv}{dr}=\frac2r-\frac{r_B}{r^2},\quad r_B=\frac{GM}{c_T^2}.\]
+<p>오른쪽 첫 항은 구면 면적의 기하, 둘째는 중력 집중 효과다. 음속점에서 좌변 계수만 0이 되면 기울기가 발산하므로 우변도 0이어야 한다.</p>
+\[r_s=\frac{r_B}2,\quad v_s=c_T,\quad \ln\frac{\rho_s}{\rho_\infty}=\frac{GM}{r_sc_T^2}-\frac12=\frac32.\]
+\[\boxed{\dot M=\pi e^{3/2}\frac{\rho_\infty(GM)^2}{c_T^3}
+\simeq1.12\,(4\pi r_B^2c_T\rho_\infty)}.\]
+<p>마지막 수치계수는 \(e^{3/2}/4=1.1204\)다. 밀도가 두 배이면 강착률도 두 배지만, 음속 두 배이면 고정 M,ρ∞에서 강착률은 1/8로 줄어든다. [[A17.p6a,A17.p6b]]</p></div>
+<div class="intuit"><b>PPT 해 곡선 A·B·C 읽기.</b> A는 같은 반경에 여러 속력이 요구되는 가지를 가져 이 경계 문제의 전역 정상해로 부적절하다. C는 중심까지 아음속·정역학에 가까워지면서 비현실적으로 큰 밀도를 요구한다. 중심으로 물질을 흡수하는 강착 문제의 B는 먼 곳의 아음속에서 \(r_B/2\)의 천음속점을 지나 내부 초음속으로 이어진다. 수학적 가지 중 무엇이 실제 해인지는 경계조건을 함께 봐야 한다. [[A17.p6b]]</div>
 
-<div class="formula"><div class="ftitle">암기 — 베르누이·소용돌이·난류</div><p><b>베르누이 상수</b></p>\[ {v^2\over2}+h+\Phi=\mathrm{const},\quad h=\int {dP\over\rho}={\gamma\over\gamma-1}{P\over\rho} \]<p class="note">유선방향의운동·압력일·중력에너지교환. <i>조건: 정상·비점성·등엔트로피; 마지막h는일정γ이상기체</i></p><p><b>소용돌이 생성</b></p>\[ {D\boldsymbol\omega\over Dt}=(\boldsymbol\omega\cdot\nabla)\mathbf v-\boldsymbol\omega\nabla\cdot\mathbf v+{\nabla\rho\times\nabla P\over\rho^2} \]<p class="note">늘임,압축,baroclinic항을각각읽는다. <i>조건: 비점성·보존적외력</i></p><p><b>난류의 차원척도</b></p>\[ Re={UL\over\nu_{kin}},\quad E(k)\propto\varepsilon^{2/3}k^{-5/3} \]<p class="note">νkin는동점성계수로빛의주파수ν와다름. <i>조건: Kolmogorov관성구간의제한된모형</i></p></div>
+<h4>소용돌이: 유선의 모양과 국소 회전은 다르다</h4>
+\[\boldsymbol\omega=\nabla\times\mathbf v,\qquad\nabla\cdot\boldsymbol\omega=0.\]
+<p>강체회전 \(\mathbf v=(-\Omega y,\Omega x,0)\)을 미분하면 \(\boldsymbol\omega=(0,0,2\Omega)\). 소용돌이도가 각속도 자체와 같은 것은 아니다. \(\omega=0\)인 유동은 무회전(irrotational)이라 부른다. 곡선 유선이라는 이유만으로 ω의 크기를 판단할 수 없다. [[A17.4,A17.p7a]]</p>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>소용돌이 생성항</div>
+<p>Euler 식에 curl을 취하면 순수 구배인 중력항과 \(\nabla(v^2/2)\)는 사라지지만 \(1/\rho\)가 곱해진 압력항에서는 교차 구배가 남는다.</p>
+\[\partial_t\boldsymbol\omega+\nabla\times(\boldsymbol\omega\times\mathbf v)
+=\frac{\nabla\rho\times\nabla P}{\rho^2}.\]
+\[\frac{D\boldsymbol\omega}{Dt}=(\boldsymbol\omega\cdot\nabla)\mathbf v
+-\boldsymbol\omega\nabla\cdot\mathbf v+\frac{\nabla\rho\times\nabla P}{\rho^2}.\]
+<p>각 항은 선의 늘임·기울어짐, 압축·팽창, 경압성(baroclinic) 생성이다. 순압이면 \(\nabla P\parallel\nabla\rho\)여서 마지막 항이 0이고 \(\partial_t\omega=\nabla\times(\mathbf v\times\omega)\)가 된다. [[A17.p7b]]</p></div>
+<div class="formula"><div class="ftitle">순압·비점성에서 물질선처럼 변하는 vortensity</div>
+\[\frac D{Dt}\left(\frac{\boldsymbol\omega}\rho\right)
+=\left(\frac{\boldsymbol\omega}\rho\cdot\nabla\right)\mathbf v.\]
+<p>연속방정식을 사용하면 압축항이 밀도 미분과 상쇄된다. 오른쪽은 u22의 물질선 식과 같다. PPT의 “흐름에 실려 간다”는 말은 3차원에서 벡터 값이 상수라는 뜻이 아니다. 소용돌이선은 늘어나거나 방향이 바뀔 수 있으며, 처음 소용돌이가 0이면 이 조건 안에서는 새로 생기지 않는다. [[A17.p8a]]</p></div>
 
-<div class="derive"><div class="dtitle">Lecture 17 · 노즐과 Bondi 강착의 임계점</div>
-<p>등엔트로피 노즐에 \(\rho vA=\mathrm{const}\)와 \(v\,dv+dP/\rho=0\)을 적용하고 \(a^2=dP/d\rho\)를 쓰면 \(dA/A=(M^2-1)\,dv/v\)다. 아음속은 단면이 좁아질 때, 초음속은 단면이 넓어질 때 빨라진다. 매끄러운 천음속 전이에는 목이 필요하다. [[A17.2, A17.3]]</p>
-<p>등온 Bondi 강착에서는 \(v\)를 유입 속력으로 두면 \((v-c_s^2/v)\,dv/dr=2c_s^2/r-GM/r^2\). 좌변의 계수가 0일 때 우변도 0이어야 하므로 \(r_s=GM/(2c_s^2)\). 무한대에서 정지하는 경계조건을 Bernoulli 식에 넣으면 \(\rho_s=e^{3/2}\rho_\infty\), \(\dot M=4\pi r_s^2c_s\rho_s\)다. [[A17.3]]</p>
-<p>비점성 순압 유동에서 \(D(\boldsymbol\omega/\rho)/Dt=(\boldsymbol\omega/\rho\cdot\nabla)\mathbf v\)이다. 이 식은 물질선과 같은 방식으로 소용돌이 방향·크기가 바뀐다는 뜻이다. Kelvin 정리는 움직이는 닫힌 고리의 순환 보존을 말한다. [[A17.4]]</p></div>
-
+<h4>Kelvin 순환 정리: 움직이는 고리 전체의 보존</h4>
+<div class="derive"><div class="dtitle"><span class="tag">유도</span>고리도 유체와 함께 움직인다</div>
+\[\Gamma(t)=\oint_{C(t)}\mathbf v\cdot d\mathbf l
+=\int_{A(t)}\boldsymbol\omega\cdot d\mathbf A.\]
+<p>물질선의 변화 \(D(d l_i)/Dt=d l_j\partial_jv_i\)까지 미분에 포함하면</p>
+\[\frac{d\Gamma}{dt}=\oint_C\left[\frac{D\mathbf v}{Dt}+\nabla\!\left(\frac{v^2}2\right)\right]\cdot d\mathbf l
+=\oint_C\nabla\!\left(\frac{v^2}2-h-\Phi\right)\cdot d\mathbf l=0.\]
+<p>PPT는 같은 결과를 변하는 물질면의 소용돌이 플럭스로 유도한다. 경계가 움직여 쓸어가는 면의 항을 빠뜨리지 않으면 \(\int_A[\partial_t\omega+\nabla\times(\omega\times\mathbf v)]\cdot d\mathbf A=0\)이다. 가정은 비점성·순압·보존적 체적력이며, <b>정상 상태는 필요하지 않다</b>. 고정 공간 고리의 순환을 그대로 보존한다고 적용하면 안 된다. [[A17.p8b]]</p></div>
+<div class="intuit"><b>늘어나는 소용돌이관.</b> 비압축성으로 관의 길이가 두 배가 되고 부피가 일정하면 단면은 반으로 줄어든다. 순환=ω×단면이 보존되므로 평균 ω는 두 배로 커질 수 있다. 순환 보존과 소용돌이도 증가가 모순되지 않는 예다. [[A17.p8a,A17.p8b]]</div>
+<h4>교재 연결: 난류 척도와 분해</h4>
+<p>기존 교재 보충 개념은 Lecture17의 직접 슬라이드 내용과 구분한다. \(Re=UL/\nu\)는 이류와 점성의 비이며, 경계조건을 갖춘 Helmholtz 분해는 속도를 회전 없는 성분과 발산 없는 성분으로 나눈다. 비압축성·균질·등방 난류의 관성구간에서는 \(E(k)\propto\varepsilon^{2/3}k^{-5/3}\)를 쓰지만 압축성 충격파·자기장·다른 기하까지 보편적으로 같은 지수를 보장하지 않는다.</p>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u25-1"><div class="qq">충격파를가로질러등엔트로피베르누이를그대로쓸수있는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>충격파에서는엔트로피가증가한다. 에너지보존은점프조건으로다루고등엔트로피관계P∝ρ^γ를양쪽에하나의상수로적용하지않는다.</p></div></div>
@@ -24,4 +77,15 @@
 <div class="qz" data-q="u25-3"><div class="qq">모든난류의스펙트럼은k⁻⁵ᐟ³인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 압축성·자기장·기하·관성구간존재여부에따라달라질수있다.</p></div></div>
 
 
-<p class="note">출처: 교재 p.317–330 · 상태: 강의안 및 교재 복습 · 목차 대응 · 본문 전수 대조 전</p>
+
+::qz u25-4
+순압 유동이면 언제나 공간 전체에서 Bernoulli 함수가 같은가?
+::a
+아니다. 정상·비점성·보존력 조건을 갖추면 각 유선을 따라 일정하다. 서로 다른 유선 사이의 값이 같으려면 추가 조건이 필요하며, 연결 영역의 무회전 유동에서는 ∇B=0이 된다.
+::end
+::qz u25-5
+Kelvin 정리는 정상 유동만의 정리인가? 3차원에서 ω/ρ가 물질입자를 따라 항상 일정한가?
+::a
+둘 다 아니다. Kelvin 정리는 물질 고리의 순환 보존이며 비정상 유동에도 성립할 수 있다. ω/ρ의 물질미분에는 선의 늘임·기울어짐 항이 남으므로 일반적으로 일정하지 않다.
+::end
+<p class="note">자료 범위: Lecture17 PDF 4–8쪽. 앞부분 PDF 1–3쪽의 등온구·중력에너지는 u24에 통합했다. 교재 대응 p.317–330 중 난류 연결 개념은 PPT 직접 전수 대조 범위와 구분했다.</p>

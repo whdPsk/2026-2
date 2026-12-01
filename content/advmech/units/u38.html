@@ -1,3 +1,4 @@
+<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 무한히 긴 단색파는 신호를 전달할 수 없다 — 언제 시작하고 끝났는지 정보가 없으므로. 신호는 파속(wave packet)으로 보낸다. 진동수가 조금 다른 두 파동을 더하면 맥놀이 포락선이 생기는데(U27과 같은 수학), 그 포락선은 위상속도로 움직일까? \(\Delta\omega/\Delta k\)라는 다른 속도로 움직일까?</div>
 
 <h4>13.9 군속도와 파속 <span class="en">group velocity and wave packets</span></h4>
@@ -23,7 +24,7 @@
 <li>\(U\)와 \(V\)의 관계: \(k=\omega/v\)에서 \(\frac1U=\od k\omega=\frac{v-\omega\,\dd v/\dd\omega}{v^2}\) →
 \[ U=\frac{v_0}{1-\dfrac{\omega_0}{v_0}\left(\od v\omega\right)_0} . \]
 정상 분산(\(\dd v/\dd\omega&lt;0\))이면 \(U&lt;V\).</li>
-<li><b>신호 속도</b>: 정보는 파속으로만 → 신호는 군속도로(비분산·정상 분산 매질에서). "이상(anomalous)" 분산 영역에서는 군속도가 신호 속도보다 커지거나 음수가 될 수 있다(Sommerfeld–Brillouin, 1914) — 상대론 위반 아님.</li>
+<li><b>신호 속도</b>: 협대역 파속이 크게 변형되지 않는 조건에서는 포락선의 군속도가 신호 이동의 좋은 근사다. "이상(anomalous)" 분산 영역에서는 군속도가 신호 속도보다 커지거나 음수가 될 수 있다(Sommerfeld–Brillouin, 1914) — 상대론 위반 아님.</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 3</span>loaded string의 군속도</div>
@@ -34,8 +35,15 @@
 
 <div class="formula"><div class="ftitle">암기 — 군속도</div>
 \[ U=\od\omega k\Big|_{k_0},\qquad V=\frac\omega k,\qquad U=\frac{v_0}{1-(\omega_0/v_0)(\dd v/\dd\omega)_0} \]
-<p class="note">포락선(정보·에너지)은 \(U\), 마루는 \(V\). loaded string: \(U=\frac{\omega_cd}2\cos\frac{kd}2\), 차단에서 0.</p></div>
+<p class="note">협대역·작은 왜곡 조건의 포락선은 \(U\), 단일 성분의 마루는 \(V\). 정보·에너지 속도와의 동일시는 해당 조건을 확인한다. loaded string: \(U=\frac{\omega_cd}2\cos\frac{kd}2\), 차단에서 0.</p></div>
 
+<h4>맥놀이와 국소 파속, 일차 근사의 한계</h4>
+<p>두 가까운 진동수의 중첩은 공간 전체에 반복되는 맥놀이 포락선을 만든다. 공간의 한 구간에 국소화된 파속을 만들려면 여러 가까운 파수 성분을 중첩해야 한다. 강의안의 Figure 2(b)는 반복 맥놀이, (d)는 국소 파속을 구별한다. [[M1130.p11c, M1130.p12a]]</p>
+<p>Fourier 진폭 A(k)는 각 파수 성분의 크기와 위상을 담는다. \(\omega(k)\)의 일차 전개에서 빠른 carrier와 느린 포락선이 분리되며, 군속도는 이 협대역 근사의 결과다. [[M1130.p12b, M1130.p13b]]</p>
+<div class="derive"><div class="dtitle">왜 분산성 파속이 퍼지는가?</div>
+\[\omega(k)=\omega_0+\omega'_0(k-k_0)+\frac12\omega''_0(k-k_0)^2+\cdots.\]
+<p>일차항은 모든 포락선을 같은 U로 옮기지만, 이차항은 성분 사이에 \(\tfrac12\omega''_0(k-k_0)^2t\)의 상대 위상을 더한다. 대역폭 Δk에 대해 \(|\omega''_0|(\Delta k)^2t\ll1\)일 때만 모양을 유지하는 일차 근사가 좋다. Figure 3은 비분산 줄의 모양 보존과 분산관계 곡률에 따른 파속 퍼짐을 비교한다. 단순히 U≠V라는 사실만으로 퍼짐의 크기를 정할 수는 없다. [[M1130.p13a]]</p></div>
+<p>파속의 존재/부재로 신호를 구별할 수 있다는 강의안의 예시는 큰 변형이 없는 경우에 관한 설명이다. 군속도와 위상속도 관계 \(\displaystyle U=V/[1-(\omega/V)dV/d\omega]\)는 같은 분산 가지에서 \(k=\omega/V(\omega)\)를 미분해 얻는다. [[M1130.p14a]]</p>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u38-1"><div class="qq">(시험형) 파속 적분을 \(\omega(k)\)의 1차 전개로 근사해 군속도 \(U=\dd\omega/\dd k\)를 유도하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2의 2–3단계. 핵심 항등식: \(\omega t-kx=(\omega_0t-k_0x)+(k-k_0)(\omega'_0t-x)\) (\(k_0x\)를 더하고 빼기).</p></div></div>

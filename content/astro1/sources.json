@@ -557,5 +557,47 @@
     "kind": "notice",
     "date": "2026-11-26",
     "url": "https://myetl.snu.ac.kr/courses/305248/discussion_topics/406802"
+  },
+  "DA1029": {
+    "title": "10/29 실제 강의 · 보존식·열역학·수송",
+    "short": "DA1029",
+    "kind": "transcript",
+    "date": "2026-10-29",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/gL1Q1mhEUH7aMxAg?fileMetaId=1f0cc233-7ca7-4714-95a3-a2f998f6bf63"
+  },
+  "DA1103": {
+    "title": "11/3 실제 강의 · 정역학·Lane–Emden·백색왜성",
+    "short": "DA1103",
+    "kind": "transcript",
+    "date": "2026-11-03",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/oZ409MrgJrFHGxbP?fileMetaId=4de684e3-c45e-4c41-a658-2157fff0951f"
+  },
+  "DA1110": {
+    "title": "11/10 실제 강의 · 음파·이류 모드·부력파",
+    "short": "DA1110",
+    "kind": "transcript",
+    "date": "2026-11-10",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/K1fTJm_Zh8zejxSP?fileMetaId=390332ba-7b59-46b9-af86-f66420274a77"
+  },
+  "DA1201": {
+    "title": "12/1 실제 강의 · 잔해 상사해·성간매질·비리얼 도입",
+    "short": "DA1201",
+    "kind": "transcript",
+    "date": "2026-12-01",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/xYbCKfaVtQEVkDGt?fileMetaId=7c51e1d2-2a13-4127-9f0e-8f113cc72b37"
+  },
+  "A24": {
+    "title": "Lecture24 · 초신성 잔해·비리얼 정리",
+    "short": "A24",
+    "kind": "ppt",
+    "date": "2026-12-01",
+    "url": "https://drive.google.com/file/d/1YB_9R_IYitVOk-cEVcZbFAGIhOXg4U9R/view"
+  },
+  "AHW7": {
+    "title": "HW7 · 12/8 14:00 마감",
+    "short": "AHW7",
+    "kind": "notice",
+    "date": "2026-12-01",
+    "url": "https://myetl.snu.ac.kr/courses/305248/assignments/392580?module_item_id=1726981"
   }
 }

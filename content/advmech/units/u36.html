@@ -1,3 +1,4 @@
+<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 파동방정식 \(\Psi''=\ddot\Psi/v^2\)의 해로 \(f(x-vt)\)를 넣어 보면, 함수 \(f\)의 모양과 무관하게 해가 되는가? 그렇다면 가장 일반적인 해는 무엇일까? 그리고 끝이 고정된 줄에서 펄스가 반사되면 뒤집힐까? 밀도가 다른 두 줄의 이음매에서는 얼마나 반사될까?</div>
 
 <h4>13.6 파동방정식의 일반해 <span class="en">general solutions — d'Alembert</span></h4>
@@ -19,7 +20,7 @@
 <ol>
 <li>대입 후 나누면 \(\frac{v^2}{\psi}\psi''=\frac1\chi\ddot\chi\) — 좌변은 \(x\)만, 우변은 \(t\)만의 함수 → 둘 다 상수 \(-\omega^2\).</li>
 <li>\(\ddot\chi+\omega^2\chi=0\), \(\psi''+k^2\psi=0\) (Helmholtz, 시간 무관 형 — 교재의 "time-dependent"는 오타표대로 "time-independent"), \(k=\omega/v=2\pi/\lambda\).</li>
-<li>해: \(e^{\pm ikx}e^{\pm i\omega t}\)의 조합. 일반해는 모든 허용된 \(\omega\)에 대한 합 = Fourier 표현이므로 "조화 진동을 가정"한 것은 제약이 아니다.</li>
+<li>해: \(e^{\pm ikx}e^{\pm i\omega t}\)의 조합. 일반해는 경계조건에 따라 모든 허용된 \(\omega\)에 대한 합 또는 적분 = Fourier 표현이므로 "조화 진동을 가정"한 것은 제약이 아니다.</li>
 <li><b>정상파</b>: 같은 진폭의 반대 방향 진행파의 합 \(Ae^{i(\omega t-kx)}+Ae^{i(\omega t+kx)}\) → 실수부 \(2A\cos kx\cos\omega t\). 마디 위치 고정. 경계조건(\(x=0\) 고정)을 넣으면 \(\sin kx\).</li>
 </ol></div>
 
@@ -27,7 +28,7 @@
 <ol>
 <li>\(x&lt;0\): 밀도 \(\rho_1\), \(x&gt;0\): \(\rho_2\), 장력 같음. 같은 \(\omega\), 다른 파수 \(k_i=\omega\sqrt{\rho_i/\tau}\).
 \[ \Psi_1=Ae^{i(\omega t-k_1x)}+Be^{i(\omega t+k_1x)},\qquad \Psi_2=Ce^{i(\omega t-k_2x)} . \]</li>
-<li><b>경계조건</b> \(x=0\): ① \(\Psi\) 연속(줄이 끊기지 않음) ② \(\partial\Psi/\partial x\) 연속(꺾이면 \(\Psi''\to\infty\) → 무한 가속도, 또는 질량 없는 이음매에 알짜 힘 0).
+<li><b>경계조건</b> \(x=0\): ① \(\Psi\) 연속(줄이 끊기지 않음) ② 집중 질량·외력이 없는 이음매의 횡방향 힘 연속. 같은 장력과 작은 기울기 조건에서 \(\tau\partial_x\Psi_1=\tau\partial_x\Psi_2\)이므로 기울기가 연속이다.
 \[ A+B=C,\qquad -k_1A+k_1B=-k_2C . \]</li>
 <li>\[ \boxed{\ \frac BA=\frac{k_1-k_2}{k_1+k_2},\qquad \frac CA=\frac{2k_1}{k_1+k_2}\ } \]
 투과파는 항상 같은 위상. \(\rho_2&gt;\rho_1\)(무거운 쪽으로)이면 \(B/A&lt;0\) — 반사파 뒤집힘(\(\rho_2\to\infty\): 고정단). 가벼운 쪽으로 가면 같은 위상(자유단 극한).</li>
@@ -37,6 +38,13 @@
 <div class="formula"><div class="ftitle">암기 — 일반해, 반사</div>
 \[ \Psi=f(x+vt)+g(x-vt);\quad \psi''+k^2\psi=0,\ k=\omega/v;\quad \frac BA=\frac{k_1-k_2}{k_1+k_2},\ \frac CA=\frac{2k_1}{k_1+k_2},\ R+T=1 \]</div>
 
+<h4>강의안 그림과 반사·투과 계산의 검산</h4>
+<p>11/30 PDF p.6 그림은 줄 조각의 양끝 장력, 펄스의 좌우 전파, 고정단 반사 중의 중첩을 나란히 보여준다. 반사 순간에는 입사파와 반사파가 겹치지만 고정 끝 변위는 항상 0이다. 두 번 반사되면 부호가 두 번 바뀌어 원래 모양으로 돌아온다. d’Alembert 해는 임의 모양의 펄스에도 적용한다. [[M1130.p6a, M1130.p6b, M1130.p7a]]</p>
+<p>변수분리에서 한 곱 \(\psi(x)\chi(t)\)는 하나의 분리해일 뿐이며 선형 중첩으로 일반해를 만든다. 양끝 고정이면 \(k_r=r\pi/L\)인 사인 모드, 무한 줄이면 연속 파수의 Fourier 적분을 쓸 수 있다. \(2A\cos kx\cos\omega t\)의 마디는 \(kx=(2p+1)\pi/2\)에 고정되어 있고, x=0 고정 조건을 적용한 정상모드는 사인형이다. [[M1130.p7b, M1130.p8a, M1130.p8b]]</p>
+<div class="derive"><div class="dtitle">Example 13.3: 진폭제곱과 에너지 투과율은 다르다</div>
+<p>줄의 에너지 전달률은 \(P=-\tau q_tq_x\). 오른쪽 단색파의 시간평균은 \(\langle P\rangle=\tau\omega k|A|^2/2\)이므로 진폭제곱비에 파수비가 추가된다.</p>
+\[\left|\frac CA\right|^2=\frac{4k_1^2}{(k_1+k_2)^2},\qquad T=\frac{k_2}{k_1}\left|\frac CA\right|^2.\]
+<p>예를 들어 \(\rho_2=4\rho_1\)이면 \(k_2=2k_1\), \(B/A=-1/3\), \(C/A=2/3\). 진폭제곱비는 1/9·4/9, 에너지 비는 \(R=1/9,T=8/9\)이며 합이 1이다. 원문 문제의 ‘진폭제곱비’와 풀이의 R,T를 혼동하지 않는다. 경계에 질량이나 별도 힘이 있다면 기울기 연속 조건부터 바뀐다. [[M1130.p9a]]</p></div>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u36-1"><div class="qq">(시험형) \(\xi=x+vt\), \(\eta=x-vt\) 치환으로 파동방정식의 일반해를 유도하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1. 교차항 \(\pm2\Psi_{\xi\eta}\)의 부호가 공간·시간 미분에서 반대인 것이 핵심 — 차가 \(4\Psi_{\xi\eta}=0\).</p></div></div>

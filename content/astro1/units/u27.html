@@ -1,25 +1,44 @@
-<div class="predict"><b>◈ 학습 목표.</b> 15.1 · 15.2의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
-
-<h4>기말 <span class="en">약 45분</span></h4>
-
-<p>선형 음파에서는 모든 작은 압축이 같은 속도로 가지만 유한 진폭에서는 국소 유속과 음속이 달라진다. 압축 부분이 앞부분을 따라잡으면 파형이 가팔라지고, 이상적인 비점성 해에서 기울기가 발산한다. 그 이후에는 다중값 유속이 아니라 얇은 소산층인 충격파가 물리적 해가 된다.</p><p>특성선은 정보가 전달되는 시공간 경로이다. 1차원 등엔트로피 기체의 음향 특성은 dx/dt=v±cₛ이다. 각 특성을 따라 일정한 조합이 리만 불변량이다. 한 불변량이 공간 전체에서 일정한 단순파에서는 다른 변수를 하나로 표현해 파형의 변형을 계산할 수 있다.</p><p>희박파는 특성선이 퍼지면서 매끄러운 부채꼴 해를 만들 수 있다. 압축 충격파는 엔트로피가 증가하지만 시간 반전한 희박 충격파는 엔트로피 조건을 위반한다. 보존식만 만족하는 불연속이 모두 물리적인 것은 아니다.</p>
-
-<div class="callout"><b class="head">11/12 강의안 기준.</b> Lecture 19에 실린 내용이다. 실제 수업 진도는 확인되지 않았다. <a href="#/lecture?l=a19">강의안과 확인 상태</a> [[A19.1]]</div>
-
-<div class="formula"><div class="ftitle">암기 — 파형 가팔라짐·특성선·리만 불변량</div><p><b>리만 불변량</b></p>\[ J_\pm=v\pm{2c_s\over\gamma-1},\quad (\partial_t+(v\pm c_s)\partial_x)J_\pm=0 \]<p class="note">각 부호의 조합을 같은 부호의 특성선을 따라 운반한다. <i>조건: 1차원·비점성·등엔트로피 이상기체, 일정 γ>1</i></p><p><b>우향 단순파</b></p>\[ c_s=c_0+{\gamma-1\over2}v,\quad v+c_s=c_0+{\gamma+1\over2}v \]<p class="note">정지 배경에서 J−가 일정할 때 큰 v가 더 빠르다. <i>조건: 충격파 형성 전의 우향 단순파</i></p><p><b>충격 형성 시간</b></p>\[ t_{\rm sh}=-{1\over\min_x[(\gamma+1)v_0^{\prime}(x)/2]} \]<p class="note">최소 기울기가 음수일 때 양의 형성시간. <i>조건: 무한/적절한 경계의 단순파, 소산 무시</i></p></div>
-
-<div class="derive"><div class="dtitle">11/12 강의안 복습 · 사인파에서 충격이 처음 생기는 시각</div>
-<p>초기 위치 \(\xi\)의 유속이 \(v_{\rm init}(\xi)=v_0\sin k\xi\)인 우향 단순파를 생각한다. 충격이 생기기 전에는 \(x=\xi+[a_0+(\gamma+1)v_{\rm init}(\xi)/2]t\)로 각 교란이 이동한다. \(\partial x/\partial\xi=0\)이 처음 되는 곳에서 기울기가 발산한다. [[A19.1, A19.2]]</p>
-\[\displaystyle t_{\rm sh}=\frac{2}{(\gamma+1)kv_0}
-=\frac{\lambda}{\pi(\gamma+1)v_0}.\]
-<p>파장이 반으로 줄거나 진폭이 두 배면 이 시간이 절반이다. 물리적으로는 기울기가 커지면서 점성과 열전도가 중요해지고 얇은 충격층이 만들어진다. [[A19.2]]</p></div>
-
-<h4>체크포인트</h4>
-
-<div class="qz" data-q="u27-1"><div class="qq">작은 진폭의 선형 음파도 반드시 즉시 충격파가 되는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 비선형 가팔라짐의 시간척도가 있으며 감쇠·기하학적 확산이 경쟁한다.</p></div></div>
-
-
-<div class="qz" data-q="u27-2"><div class="qq">보존식만으로 희박 충격파도 허용하면 되는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>엔트로피 증가와 물리적 인과 조건까지 검사해야 한다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.344–355 · 상태: 강의안 및 교재 복습 · 목차 대응 · 본문 전수 대조 전</p>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 15.1–15.2. 1차원 유체식에서 리만 불변량과 우향 단순파를 만들고, 특성선 교차로 충격 형성 시간을 구한다.</div>
+<div class="callout"><b>자료 기준.</b> Lecture19 PDF pp.1–3을 그림·식까지 대조했다. 11/12 녹음은 없어 실제 설명·진도는 강의안 기준으로 구분한다.</div>
+<h4>선형 음파에서 비선형 단순파로</h4>
+<p>점성·열전도·외력을 무시하고, 충격이 생기기 전의 1차원 등엔트로피 이상기체를 생각한다. \(P=K\rho^\gamma\)에서 K가 일정하면 국소 음속은 밀도에 따라 바뀐다. 아래 a는 기체에 대한 음속, v는 관성계에서 측정한 유체 속도다. [[A19.p01b, A19.1]]</p>
+\[\partial_t\rho+v\partial_x\rho+\rho\partial_xv=0,\qquad
+\partial_tv+v\partial_xv+\frac{a^2}{\rho}\partial_x\rho=0,\]
+\[a^2=\frac{dP}{d\rho}=\gamma K\rho^{\gamma-1},\qquad a=a_0\left(\frac{\rho}{\rho_0}\right)^{(\gamma-1)/2}.\]
+<p>\(\gamma&gt;1\)이면 압축된 곳의 음속이 크다. 작은 섭동만 남겨 a를 a₀로 고정하면 \(\omega^2=a_0^2k^2\)인 선형 음파가 된다. 유한 진폭에서는 ‘모든 점이 같은 속도로 평행 이동한다’는 해석이 성립하지 않는다.</p>
+<div class="derive"><div class="dtitle">리만 불변량과 특성선</div>
+<p>\(D=\partial_t+v\partial_x\)라 놓고 음속–밀도 관계를 미분하면 \(Da=-(\gamma-1)a\partial_xv/2\), 운동량식은 \(Dv=-2a\partial_xa/(\gamma-1)\)다. 두 식을 더하거나 빼면</p>
+\[J_\pm=v\pm\frac{2a}{\gamma-1},\qquad
+\left[\partial_t+(v\pm a)\partial_x\right]J_\pm=0.\]
+<p>즉 \(dx/dt=v+a\)인 특성선을 따라 J₊, \(dx/dt=v-a\)인 특성선을 따라 J₋가 보존된다. 두 불변량이 일반적으로 모두 공간에 따라 변하는 문제와, 한쪽이 일정한 <b>단순파</b>를 구별한다. [[A19.p02a]]</p></div>
+<h4>압축부가 앞부분을 따라잡는 이유</h4>
+<p>정지 배경으로 진행하는 우향 단순파는 \(J_-=-2a_0/(\gamma-1)\)가 일정하다. 그러므로 \(a=a_0+(\gamma-1)v/2\), 우향 전파 속도는 \(u=v+a=a_0+(\gamma+1)v/2\)다. 밀도로 쓰면</p>
+\[u(\rho)=a_0\left\{1+\frac{\gamma+1}{\gamma-1}
+\left[\left(\frac{\rho}{\rho_0}\right)^{(\gamma-1)/2}-1\right]\right\},\qquad
+\rho(x,t)=\rho_0+f[x-u(\rho)t].\]
+<p>이 식은 ρ가 우변에도 있는 <b>음함수</b>이며 임의의 두 방향 파동을 포함한 일반해는 아니다. 높은 밀도·양의 v 부분이 더 빨리 가서 앞쪽 하강 구간을 가파르게 만든다. PPT의 시간별 곡선은 선형파의 모양 보존과 비선형파의 기울기 증가를 비교한다. 형식적인 곡선이 뒤집혀 한 x에 여러 ρ를 주면 매끄러운 해의 적용이 끝난 것이다. [[A19.p02a, A19.p02b]]</p>
+<div class="derive"><div class="dtitle">특성선의 야코비안으로 충격 형성 시각 계산</div>
+<p>처음 위치 ξ에 있던 유속을 \(v_i(\xi)\)라 쓰면 특성선은 \(x=\xi+[a_0+(\gamma+1)v_i(\xi)/2]t\). 따라서</p>
+\[\partial_xv=\frac{v_i'(\xi)}{1+\frac{\gamma+1}{2}v_i'(\xi)t},\qquad
+t_s=-\frac{2}{(\gamma+1)\min v_i'}\quad(\min v_i'&lt;0).\]
+<p>\(v_i=v_0\sin k\xi\)이면 가장 음의 기울기가 −kv₀이므로</p>
+\[\boxed{t_s=\frac{2}{(\gamma+1)kv_0}=\frac{\lambda}{\pi(\gamma+1)v_0}}.\]
+<p>파장이 절반이거나 진폭이 두 배면 형성 시간이 절반이다. 이상적인 비점성·비분산 단순파에서는 아무리 작은 비영 진폭도 충분히 기다리면 가팔라질 수 있다. 실제 파동에서는 감쇠·기하학적 확산 등이 경쟁한다. [[A19.2, A19.p03a]]</p></div>
+<h4>다중값 해를 대신하는 얇은 충격층</h4>
+<p>속도와 온도 기울기가 커지면 처음 무시했던 점성·열전도가 중요해진다. 충돌 기체의 충격층 두께는 보통 수 분자 평균자유행로 정도이며, 이 층에서 질서 있는 운동에너지가 열로 바뀐다. 거시적 이상유체 모형에서는 층을 불연속면으로 취급하고 다음 단원의 보존 플럭스 조건으로 연결한다. 엔트로피를 줄이는 시간 역전 ‘희박 충격’은 보존식만 맞아도 물리적 해가 아니다. [[A19.p03b]]</p>
+<div class="formula"><div class="ftitle">시험용 핵심 연결</div>\[J_\pm=v\pm\frac{2a}{\gamma-1},\quad \frac{dx}{dt}=v\pm a;\qquad u_+=a_0+\frac{\gamma+1}{2}v;\qquad t_s=\frac{\lambda}{\pi(\gamma+1)v_0}.\]<p class="note">1차원·일정 γ&gt;1·충격 전 등엔트로피 단순파. 전파 속도 u와 유체 속도 v를 구분한다.</p></div>
+::qz u27-1
+작은 진폭의 선형 음파도 반드시 즉시 충격파가 되는가?
+::a
+아니다. 선형 근사에서는 파형이 보존된다. 유한 진폭 비선형 단순파에서는 진폭에 반비례하는 형성 시간이 있으며, 실제로는 감쇠와 확산도 경쟁한다.
+::end
+::qz u27-2
+보존식만으로 희박 충격파도 허용하면 되는가?
+::a
+엔트로피 증가와 특성선의 인과 조건까지 검사해야 한다. 희박화는 특성선이 퍼지는 매끄러운 희박파로 표현되는 것이 보통이다.
+::end
+::qz u27-3
+γ=5/3, λ=1 pc, v₀=1 km/s인 사인 단순파의 tₛ는?
+::a
+\(\lambda/v_0\simeq0.978\) Myr이고 \(\pi(\gamma+1)=8\pi/3\)이므로 \(t_s\simeq0.117\) Myr이다. 배경 음속은 이동 위치에 들어가지만 이 조건의 가팔라짐 시간에는 직접 들어가지 않는다.
+::end

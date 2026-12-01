@@ -1,3 +1,4 @@
+<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> loaded string의 운동방정식 \(m\ddot q_j=\frac\tau d(q_{j-1}-2q_j+q_{j+1})\)에서 오른쪽 괄호는 \(d\to0\)에서 무엇의 이산 근사일까? 그리고 줄의 한가운데를 진동수 \(\omega\)로 흔들면 어떤 모드들이 크게 반응할까 — 가운데가 마디인 모드는?</div>
 
 <h4>13.4 파동방정식 <span class="en">the wave equation</span></h4>
@@ -13,8 +14,8 @@
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>줄 조각에 대한 힘으로 — 교재 식 (13.34)–(13.36)</div>
 <ol>
-<li>길이 \(\dd s\approx\dd x\)인 조각, 질량 \(\rho\,\dd x\). 양 끝 장력 크기 \(\tau\), 방향만 다르다(각 \(\theta_1,\theta_2\)). 수평 성분은 거의 상쇄(\(\cos\theta\approx1\)) → 가로 운동만.</li>
-<li>가로 힘: \(\tau\sin\theta_2-\tau\sin\theta_1\approx\tau(\tan\theta_2-\tan\theta_1)=\tau\left(\pd qx\big|_{x+\dd x}-\pd qx\big|_x\right)=\tau\frac{\partial^2q}{\partial x^2}\dd x\).</li>
+<li>길이 \(\dd s\approx\dd x\)인 조각, 질량 \(\rho\,\dd x\). 양 끝 장력 크기 \(\tau\), 방향만 다르다(각 \(\theta_1,\theta_2\)). 수평 성분은 거의 상쇄(\(\cos\theta\approx1\)) → 줄에 수직인 횡방향 운동만.</li>
+<li>횡방향 힘: \(\tau\sin\theta_2-\tau\sin\theta_1\approx\tau(\tan\theta_2-\tan\theta_1)=\tau\left(\pd qx\big|_{x+\dd x}-\pd qx\big|_x\right)=\tau\frac{\partial^2q}{\partial x^2}\dd x\).</li>
 <li>\(\rho\,\dd x\,\ddot q=\tau q''\dd x\) → 같은 파동방정식. (정규 좌표 방법이 주는 정보(모드·진동수)는 주지 않지만 가장 빠른 유도.)</li>
 </ol></div>
 
@@ -29,7 +30,7 @@
 <b>각 모드는 독립적인 감쇠 구동 진동자</b>(3장), 구동력은 외력의 \(s\)번째 Fourier 성분.</li>
 </ol></div>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 4</span>가운데를 흔드는 줄 — Example 13.2</div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 4</span>조화 구동의 대표 연습 — 가운데를 흔드는 줄</div>
 <ol>
 <li>\(x=b/2\)에 집중된 힘 \(F_0\cos\omega t\) (δ함수): \(f_s=F_0\cos\omega t\sin\frac{s\pi}2\) — <b>짝수 모드는 구동되지 않는다</b>(예측의 답).</li>
 <li>정상 상태(3장 식 3.60):
@@ -40,12 +41,18 @@
 <div class="formula"><div class="ftitle">암기 — 파동방정식과 구동된 줄</div>
 \[ q''=\frac1{v^2}\ddot q,\ \ v=\sqrt{\tau/\rho};\qquad \ddot\eta_s+\frac D\rho\dot\eta_s+\omega_s^2\eta_s=\frac2{\rho b}\int_0^bF\sin\frac{s\pi x}b\dd x \]</div>
 
+<h4>공간 겹침으로 고르는 모드</h4>
+<p>강의안은 길이를 L로 쓴다(위 식의 b와 같은 양). \(F(x,t)=\sum_r A_r(t)\sin(r\pi x/L)\)라면</p>
+<div class="derive"><div class="dtitle">구동력의 정규화 확인</div>
+\[f_s(t)=\int_0^LF(x,t)\sin\frac{s\pi x}{L}dx=\frac L2 A_s(t),\qquad \ddot\eta_s+\frac D\rho\dot\eta_s+\omega_s^2\eta_s=\frac{A_s(t)}\rho.\]
+<p>강의안의 fₛ는 2/L을 곱하지 않은 투영 적분이다. Fourier 계수 Aₛ와 같은 것으로 놓으면 L/2를 잃는다. 공간 겹침이 0이면 진동수가 공명값이어도 그 모드는 직접 구동되지 않는다. 일정한 D와 선밀도에 대한 이 전개에서 모드가 독립적이다. [[M1130.p5b]]</p></div>
+<p class="note">PDF는 Example 13.2를 ‘Harmonic driving force’로 지시하지만 문제 원문은 싣지 않는다. 따라서 위 집중력 예시는 명시한 가정 아래의 대표 연습으로 읽는다. 위상지연은 tan 값만으로 사분면을 정하지 말고 atan2(Dω/ρ, ωₛ²−ω²)로 고른다. 감쇠가 0이고 정확히 공명하면 유한한 정상상태 진폭식 대신 시간에 비례하는 성장해를 구해야 한다. [[M1130.p5c]]</p>
 <h4>체크포인트</h4>
 
 <div class="qz" data-q="u35-1"><div class="qq">줄 조각에 대한 Newton 법칙으로 파동방정식을 유도하라. 작은 진폭 근사를 어디서 쓰는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2. ① 장력 크기 일정(늘어남 무시) ② \(\sin\theta\approx\tan\theta=\partial q/\partial x\) ③ 수평 운동 무시(\(\cos\theta\approx1\)) ④ \(\dd s\approx\dd x\).</p></div></div>
 
 <div class="qz" data-q="u35-2"><div class="qq">길이 65 cm, 선밀도 1.0 g/m, 기본 진동수 440 Hz인 줄의 장력은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_1=\frac{v}{2L}\) → \(v=2(0.65)(440)=572\) m/s. \(\tau=\rho v^2=10^{-3}\times572^2\approx327\) N.</p></div></div>
 
-<div class="qz" data-q="u35-3"><div class="qq">Example 13.2에서 구동점을 \(x=b/4\)로 옮기면 구동되지 않는 모드는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_s\propto\sin\frac{s\pi}4\) = 0 ⟺ \(s=4,8,12,\ldots\) — 그 모드들은 \(b/4\)에 마디.</p></div></div>
+<div class="qz" data-q="u35-3"><div class="qq">위 가운데 구동 연습에서 구동점을 \(x=b/4\)로 옮기면 구동되지 않는 모드는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_s\propto\sin\frac{s\pi}4\) = 0 ⟺ \(s=4,8,12,\ldots\) — 그 모드들은 \(b/4\)에 마디.</p></div></div>
 
-<div class="callout"><b>11/27 진도 구분.</b> 11/25 Ch.13 강의안 p.4–5의 파동방정식·강제/감쇠 진동은 읽을 수 있지만, 실제 녹음은 13.3 에너지까지다. 이 단원은 후속 수업 전 예습으로 유지한다. [[M1125.4, M1125.5, DM1125.5]]</div>
+<div class="callout"><b>자료와 영상의 구분.</b> 11/25 녹음은 에너지까지였다. 11/30 강의안 p.4–5에서도 파동방정식과 강제·감쇠 운동을 확인했지만, 새 녹화 영상의 종료 진도를 아직 확인하지 않아 ‘영상 학습 완료’로 처리하지 않는다. [[M1125.4, M1125.5, DM1125.5, M1130.p4a, M1130.p4b, M1130.p5a]]</div>

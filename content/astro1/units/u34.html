@@ -1,22 +1,103 @@
-<div class="predict"><b>◈ 학습 목표.</b> 19.1 · 19.2 · 19.3 · 19.4의 가정, 물리적 원인, 결과식과 한계 거동을 설명한다.</div>
+<div class="predict"><b>◈ 학습 목표.</b> 교재 19.1–19.4: 입자계 비리얼 정리와 물질부피의 수송정리를 유도한다. 유체 비리얼의 거시 운동·열·자체중력·표면압력·외력 항을 구별하고, 평형과 안정성을 혼동하지 않는다.</div>
+<div class="callout"><b>12/1 실제 진도와 예습 구분.</b> 실제 강의는 N체 비리얼 정리와 유체의 수송 항등식까지다(Lecture24 PDF 7–9쪽). PDF 10–13쪽의 0차·1차 모멘트 및 유체 비리얼 결합식은 아래에서 <b>예습</b>으로 구분했다. 질량 추정·압력 구름·조석의 응용은 기존 교재 선행 내용이며, 이번 수업에서 모두 다룬 것으로 표시하지 않는다. [[DA1201.14, DA1201.15]]</div>
 
-<h4>기말 <span class="en">약 45분</span></h4>
+<h4>비리얼 정리는 국소 운동방정식의 전체 모멘트다</h4>
+<p>비리얼(virial)은 힘을 뜻하는 라틴어 vis에서 왔다. 개별 입자의 궤도를 모두 풀지 않아도 계 전체의 크기 변화, 운동에너지와 중력에너지의 관계를 얻는 방법이다. 슬라이드의 구상성단 M68과 은하단 Abell 370은 입자들이 중력으로 묶인 계의 예다. 별이나 은하가 계속 움직이더라도 전체 구조가 통계적으로 유지될 수 있다. [[A24.p7b]]</p>
 
-<p>비리얼 정리는 운동량 방정식의 공간 모멘트로 계의 전체 수축·팽창을 추적한다. 관성모멘트 I=∫ρr²dV의 이차 시간미분은 운동·열·중력·표면압력 항의 균형을 나타낸다. I의 이차 미분이0이라는 조건과 계가 매 순간 완전히 정지한다는 조건은 다르다.</p><p>유체의 K는 거시적 속도장의 운동에너지이고 U는 미시적 열에너지다. 압력 적분이3(γ−1)U로 등장한다. 별로 이루어진 충돌 없는 계에서는 별의 무작위 운동을 K에 넣는다. 동일한 무작위 운동을 K와 열압력 양쪽에 중복 계산하면 안 된다.</p><p>균일 구의 중력에너지는 −3GM²/(5R)이다. 실제 밀도 분포가 집중될수록 계수는 달라진다. 시선 속도분산으로 질량을 추정하려면 구대칭·정상·속도 등방성 등 추가 가정이 필요하다. 투영 반지름과 3차원 반지름 역시 구별한다.</p><p>외부 압력은 구름을 가두는 항이다. 압력에 갇힌 등온 구는 임계 질량보다 커지면 안정한 Bonnor–Ebert 평형을 유지할 수 없다. 비리얼 평형 조건만으로 안정성까지 결론 내리지 말고 섭동에 따른 복원성을 확인한다.</p><p>외부 중력은 질량중심의 병진운동을 제외한 조석 항으로 내부 구조에 영향을 준다. 조석 텐서의 방향에 따라 늘림과 압축이 공존할 수 있어 ‘외부 중력은 항상 구름을 찢는다’는 설명은 틀리다. 회전계의 Roche 조건에는 원심력까지 일관되게 포함해야 한다. 이 절의 상세 형상별 임계 해는 원문 대조가 남아 있다.</p>
+<h4>N체계: 좌변과 우변을 따로 유도한다</h4>
+<p>외력이 없는 점질량 \(m_i\)들의 계에서 \(\mathbf r_i\)는 관성계 원점으로부터의 위치이며 \(r_{ij}=|\mathbf r_i-\mathbf r_j|\)다. 내부 구조를 논할 때는 질량중심 운동을 제거한 좌표를 사용하는 것이 자연스럽다.</p>
+\[m_i\ddot{\mathbf r}_i=-\sum_{j\ne i}\frac{Gm_im_j}{r_{ij}^3}(\mathbf r_i-\mathbf r_j).\]
+<div class="derive"><div class="dtitle">좌변: 크기의 두 번째 모멘트와 운동에너지</div>
+\[I=\sum_i m_ir_i^2,\qquad K=\frac12\sum_i m_i\dot{\mathbf r}_i^2.\]
+\[\frac12\dot I=\sum_i m_i\mathbf r_i\cdot\dot{\mathbf r}_i,\qquad\frac12\ddot I=2K+\sum_i m_i\mathbf r_i\cdot\ddot{\mathbf r}_i.\]
+<p>따라서 운동방정식에 \(\mathbf r_i\)를 내적해 합한 좌변은 \(\ddot I/2-2K\). 여기서 I는 \(r^2\)로 가중한 <b>스칼라 두 번째 모멘트</b>다. 특정 회전축에 대한 \(\sum m_ir_{\perp i}^2\)와 구별한다. [[A24.p8a, DA1201.14]]</p></div>
+<div class="derive"><div class="dtitle">우변: 두 번 세는 중력쌍을 정리한다</div>
+\[\mathcal W=-\sum_{i\ne j}\frac{Gm_im_j}{r_{ij}^3}\mathbf r_i\cdot(\mathbf r_i-\mathbf r_j).\]
+<p>합의 이름 i,j를 바꾼 같은 식과 더하면 내적의 합이 \(|\mathbf r_i-\mathbf r_j|^2=r_{ij}^2\)가 된다.</p>
+\[2\mathcal W=-\sum_{i\ne j}\frac{Gm_im_j}{r_{ij}},\qquad W=-\frac12\sum_{i\ne j}\frac{Gm_im_j}{r_{ij}}=-\sum_{i&lt;j}\frac{Gm_im_j}{r_{ij}}.\]
+<p>\(i\ne j\) 합은 각 쌍을 두 번 포함하므로 1/2가 필요하다. 우변은 음의 중력 위치에너지 W와 같아진다. [[A24.p8b, DA1201.14]]</p></div>
+<div class="formula"><div class="ftitle">입자계의 비리얼 정리</div>
+\[\boxed{\frac12\ddot I=2K+W}.\]
+<p>정상 상태에서는 \(\ddot I=0\)이므로 \(2K+W=0\). 충분히 긴 시간에 걸쳐 \([\dot I(T)-\dot I(0)]/T\to0\)인 묶인 계라면 시간평균으로 \(2\langle K\rangle+\langle W\rangle=0\)이다.</p>
+\[E=K+W=-K=\frac W2&lt;0.\]
+<p class="note">외력이 없고 중력만 작용하는 계의 결과다. 비리얼 평형은 모든 입자가 정지한다는 뜻이 아니며, 순간적으로 \(\ddot I=0\)인 것만으로 지속적인 평형이나 안정성이 증명되지는 않는다. 자동요약의 \(\ddot I=2K+W\)에는 1/2가 빠져 있으므로 쓰지 않는다. [[A24.p8b]]</p></div>
 
-<div class="callout"><b class="head">강의·교재 강조점.</b> 교재 선행 학습노트. 후속 강의·HW 강조점 미반영.</div>
+<h4>유체로 옮기기: 고정 공간과 물질부피를 구분한다</h4>
+<p>분자운 Barnard 68처럼 압력과 자체중력을 가진 기체에는 입자계의 중력 외에 압력힘과 외력이 있다. 단위 질량당 외력 \(\mathbf F_{\rm ext}\)를 쓰면</p>
+\[\rho\frac{D\mathbf v}{Dt}=-\nabla P-\rho\nabla\Phi+\rho\mathbf F_{\rm ext}.\]
+<p>\(V(t)\)를 같은 유체입자들을 따라 움직이는 <b>물질부피</b>로 잡는다. 질량의 생성·소멸이 없으면 그 안의 질량은 일정하다. 고정된 공간의 검사부피에는 물질이 드나들 수 있으므로, 아래 결과를 그대로 적용하면 안 된다. [[A24.p9a, DA1201.15]]</p>
+<div class="derive"><div class="dtitle">수송정리의 증명: 12/1 실제 강의 마지막 내용</div>
+<p>경계가 속도 \(\mathbf v\)로 움직이므로 dt 동안 경계를 통과해 추가되는 부피는 \(\mathbf v\cdot d\mathbf A\,dt\)다. 임의의 단위 질량당 물리량 Q에 대해</p>
+\[\frac d{dt}\int_{V(t)}\rho Q\,dV=\int_V\frac{\partial(\rho Q)}{\partial t}\,dV+\oint_{\partial V}\rho Q\mathbf v\cdot d\mathbf A.\]
+<p>발산정리를 적용하고 곱미분하면</p>
+\[=\int_V\left\{Q\left[\partial_t\rho+\nabla\cdot(\rho\mathbf v)\right]+\rho\left[\partial_t Q+\mathbf v\cdot\nabla Q\right]\right\}dV.\]
+<p>첫 대괄호는 연속방정식으로 0이 된다. 따라서</p>
+\[\boxed{\frac d{dt}\int_{V(t)}\rho Q\,dV=\int_{V(t)}\rho\frac{DQ}{Dt}\,dV}.\]
+<p>Q=1이면 질량보존, Q=위치이면 질량중심의 속도, Q=속도이면 전체 운동량 변화로 연결된다. 수송정리를 쓰는 이유는 Eulerian 편미분을 물질계 전체의 시간 변화로 정확히 바꾸기 위해서다. [[A24.p9b, DA1201.15]]</p></div>
 
-<div class="formula"><div class="ftitle">암기 — 비리얼 정리·질량 추정·압력 구름</div><p><b>압력 경계를 가진 유체 비리얼</b></p>\[ {1\over2}{d^2I\over dt^2}=2K+3(\gamma-1)U+W-3P_{ext}V \]<p class="note">K는 거시적 운동, U는 열에너지, W는 음의 자체중력에너지. <i>조건: 물질 경계·등방 일정 외부압력, 자기장·조석 등 별도 항 생략</i></p><p><b>균일 구의 질량 척도</b></p>\[ W=-{3GM^2\over5R},\quad M_{vir}={5R\sigma_{1D}^2\over G} \]<p class="note">등방 무작위 운동의 K=3Mσ1D²/2. <i>조건: 균일 구·평형·외부압력 및 추가 지지 무시</i></p><p><b>등온 압력 구름과 조석</b></p>\[ M_{BE}\simeq1.18{c_T^4\over G^{3/2}P_{ext}^{1/2}},\quad W_{tid}\simeq-\int\rho x_ix_j\partial_i\partial_j\Phi_{ext}\,dV \]<p class="note">조석은 질량중심에서 외부 퍼텐셜을 이차까지 전개한 항. <i>조건: BE는 비회전·비자화 등온구; 조석식은 작은 구름 근사</i></p></div>
+<h4>예습 · 0차 모멘트는 질량중심 운동이다</h4>
+<p>다음 내용은 Lecture24 PDF 10–13쪽에 실려 있으나 12/1 녹음에서는 아직 진행하지 않았다. 운동방정식을 그대로 부피 적분하면 수송정리에 의해</p>
+\[\int_V\rho\frac{D\mathbf v}{Dt}dV=\frac d{dt}\int_V\rho\mathbf v\,dV=\frac{d^2}{dt^2}\int_V\rho\mathbf x\,dV=M\ddot{\mathbf x}_{\rm CM}.\]
+<p>경계에서 외부압력이 일정하면 \(\int_V\nabla P\,dV=\oint P\,d\mathbf A=P_{\rm ext}\oint d\mathbf A=0\). 이는 <b>압력의 전체 합력</b>이 0이라는 뜻이며, 압력이 구름의 크기 변화를 막거나 압축하지 못한다는 뜻이 아니다. [[A24.p10a]]</p>
+<div class="derive"><div class="dtitle">자체중력으로 질량중심을 가속할 수 없는 이유</div>
+\[\Phi(\mathbf x)=-G\int\frac{\rho(\mathbf x')}{|\mathbf x-\mathbf x'|}dV',\]
+\[\int\rho\nabla\Phi\,dV=G\iint\rho(\mathbf x)\rho(\mathbf x')\frac{\mathbf x-\mathbf x'}{|\mathbf x-\mathbf x'|^3}dVdV'=0.\]
+<p>\(\mathbf x\)와 \(\mathbf x'\)를 교환하면 적분은 자신의 음수가 되므로 0이다. 내부의 중력쌍이 서로 상쇄되는 연속체 표현이다.</p>
+\[M\ddot{\mathbf x}_{\rm CM}=\int_V\rho\mathbf F_{\rm ext}\,dV.\]
+<p>외력의 총합이 없으면 구름 전체 운동량이 보존된다. 자체중력은 구름의 내부 수축을 일으킬 수 있지만 전체를 한쪽으로 가속하지 못한다. [[A24.p10b, A24.p11a]]</p></div>
 
-<h4>체크포인트</h4>
+<h4>예습 · 1차 모멘트는 크기 변화와 에너지의 관계다</h4>
+<p>운동방정식에 \(\mathbf x\)를 내적해 적분한다.</p>
+\[\int\rho\mathbf x\cdot\frac{D\mathbf v}{Dt}dV=-\int\mathbf x\cdot\nabla P\,dV-\int\rho\mathbf x\cdot\nabla\Phi\,dV+\int\rho\mathbf x\cdot\mathbf F_{\rm ext}\,dV.\]
+<p>0차 모멘트에서 중력의 합력이 0이어도, 여기에는 위치 가중치 \(\mathbf x\)가 있으므로 중력 항이 사라지지 않는다. [[A24.p11b]]</p>
+<div class="derive"><div class="dtitle">관성 항과 압력 항</div>
+\[I=\int\rho x^2dV,\qquad K=\frac12\int\rho v^2dV,\]
+\[\int\rho\mathbf x\cdot\frac{D\mathbf v}{Dt}dV=\frac d{dt}\int\rho\mathbf x\cdot\mathbf v\,dV-\int\rho v^2dV=\frac12\ddot I-2K.\]
+<p>K는 유체 속도장으로 기술하는 회전·팽창·수축 등 <b>거시 운동에너지</b>다. 미시적 열운동은 압력 항에 들어간다. [[A24.p12a]]</p>
+\[-\int\mathbf x\cdot\nabla P\,dV=-\oint P\mathbf x\cdot d\mathbf A+3\int P\,dV.\]
+<p>곱의 발산 \(\nabla\cdot(P\mathbf x)=\mathbf x\cdot\nabla P+3P\)를 썼다. 경계압력이 일정하면</p>
+\[-\oint P\mathbf x\cdot d\mathbf A=-P_{\rm ext}\int_V\nabla\cdot\mathbf x\,dV=-3P_{\rm ext}V.\]
+<p>이 부호가 외부압력의 구속 효과를 나타낸다. 이상기체에서 일정한 비열비 \(\gamma&gt;1\)이면 \(U=\int P/(\gamma-1)\,dV\), 따라서 \(3\int P\,dV=3(\gamma-1)U\). 등온 상태방정식 \(P=c_T^2\rho\)를 쓰면 직접 \(3\int P\,dV=3Mc_T^2\)로 계산한다. 등온의 유효 지수 1을 미시적 비열비와 혼동해 ‘열에너지 항이 0’이라고 하면 안 된다. [[A24.p12b]]</p></div>
+<div class="derive"><div class="dtitle">자체중력 항의 대칭화</div>
+\[W=-\int\rho\mathbf x\cdot\nabla\Phi\,dV=-\frac G2\iint\frac{\rho(\mathbf x)\rho(\mathbf x')}{|\mathbf x-\mathbf x'|}dVdV'.\]
+<p>입자계와 마찬가지로 두 좌표를 교환해 더하면 분자의 내적이 거리 제곱이 된다. 1/2는 질량쌍의 중복계산을 없앤다. 구대칭에서는 \(W=-\int_0^M GM_r\,dM_r/r\)로 계산할 수 있다. [[A24.p13a]]</p></div>
+<div class="formula"><div class="ftitle">예습 — 물질부피의 유체 비리얼 방정식</div>
+\[\boxed{\frac12\ddot I=2K+3\int_VP\,dV+W-\oint_{\partial V}P\mathbf x\cdot d\mathbf A+\int_V\rho\mathbf x\cdot\mathbf F_{\rm ext}\,dV}.\]
+<p>일정한 경계압력과 이상기체 \(\gamma&gt;1\)에 대해서는</p>
+\[\frac12\ddot I=2K+3(\gamma-1)U+W-3P_{\rm ext}V+\mathcal W_{\rm ext}.\]
+<p class="note">\(\mathcal W_{\rm ext}=\int\rho\mathbf x\cdot\mathbf F_{\rm ext}dV\). 물질부피·질량 생성소멸 없음·자기장과 점성 등의 별도 응력 생략 조건이다. Eulerian 고정 부피에는 경계의 물질 유출입에 따른 항을 추가해야 한다. [[A24.p13b]]</p></div>
 
-<div class="qz" data-q="u34-1"><div class="qq">비리얼 평형이면 총에너지가0인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>외부압력 없는 단순 중력계에서는 2K+W=0이므로 총에너지 K+W=W/2<0이다.</p></div></div>
+<h4>교재 선행 응용 · 질량 추정, 압력 구름, 조석</h4>
+<p>다음 응용은 이번 PPT의 유도에서 이어지는 기존 선행 내용이다. 이번 수업에서 풀이가 완료된 문제로 취급하지 않는다. 균일 구의 \(W=-3GM^2/(5R)\)와 등방적인 일차원 속도분산 \(\sigma_{1D}\)에 대한 \(K=3M\sigma_{1D}^2/2\)를 외부압력 없는 정상 입자계에 넣으면</p>
+\[M_{\rm vir}=\frac{5R\sigma_{1D}^2}{G}.\]
+<p>밀도 분포가 바뀌면 5라는 계수가 달라진다. 관측된 투영 반경과 실제 3차원 반경, 열 선폭과 난류 속도분산을 구별한다. 유체의 같은 열운동을 K와 U 양쪽에 중복 계산하지 않는다.</p>
+<p>비회전·비자화 등온 기체구를 외부압력이 가둘 때의 Bonnor–Ebert 임계질량은 \(M_{\rm BE}\simeq1.18c_T^4/(G^{3/2}P_{\rm ext}^{1/2})\). 같은 온도에서 외부압력이 커지면 지탱 가능한 임계질량은 감소한다. 비리얼 평형식이 성립하는 것과 작은 섭동에 대해 복원되는 안정성은 별도다.</p>
+<p>외부 중력은 질량중심의 공통 가속을 제거하면 주로 조석 항으로 내부 구조에 영향을 준다. 작은 구름에 대해 외부 퍼텐셜을 이차까지 전개하면 \(\mathcal W_{\rm tid}\simeq-\int\rho x_ix_j\partial_i\partial_j\Phi_{\rm ext}\,dV\). 조석 텐서의 방향에 따라 늘림과 압축이 공존할 수 있다. 회전계의 Roche 조건에는 원심항도 일관되게 넣어야 하며, 상세 임계 해는 후속 원문 대조 대상이다.</p>
 
-
-<div class="qz" data-q="u34-2"><div class="qq">K와 U에 같은 열운동을 넣어도 되는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>안 된다. 유체의 거시 운동과 내부 열에너지, 충돌 없는 입자의 분산운동 정의를 구분해야 한다.</p></div></div>
-
-
-<div class="qz" data-q="u34-3"><div class="qq">외부압력이 커지면 BE 임계질량은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>같은 온도에서 Pext^−1/2로 감소한다. 더 작은 질량도 불안정해질 수 있다.</p></div></div>
-
-
-<p class="note">출처: 교재 p.431–444 · 상태: 교재 선행 · 교재432·434쪽 비리얼 유도와 K/U·표면압력 구분 직접 확인</p>
+<h4>시험용 확인</h4>
+::qz u34-1
+비리얼 평형이면 총에너지가 0인가?
+::a
+외력 없는 중력 입자계에서는 \(2K+W=0\)이므로 \(E=K+W=W/2=-K&lt;0\). 평형은 에너지의 소멸이 아니라 운동과 중력 항의 비리얼 균형이다.
+::end
+::qz u34-2
+K와 U에 같은 열운동을 넣어도 되는가?
+::a
+안 된다. 유체에서는 K가 거시 속도장의 운동이고 U가 미시적 열에너지다. 충돌 없는 별들의 계에서는 별들의 무작위 운동이 K에 포함된다. 기술하는 계와 평균화 방식에 따라 정의를 먼저 정한다.
+::end
+::qz u34-3
+외부압력이 커지면 BE 임계질량은?
+::a
+같은 온도에서 \(M_{\rm BE}\propto P_{\rm ext}^{-1/2}\)로 감소한다. 예를 들어 압력이 4배면 임계질량은 절반이다. 이 응용은 선행 학습 범위다.
+::end
+::qz u34-4
+수송정리에서 \(\int\partial_t(\rho Q)dV\)만 쓰면 무엇을 놓치는가?
+::a
+물질부피의 움직이는 경계가 추가하거나 줄이는 적분량 \(\oint\rho Q\mathbf v\cdot d\mathbf A\)를 놓친다. 이 항을 발산정리로 바꾸고 연속방정식을 적용해야 \(\int\rho DQ/Dt\,dV\)가 나온다.
+::end
+::qz u34-5
+일정 외부압력의 전체 합력이 0인데 어떻게 구름을 가둘 수 있는가?
+::a
+0차 모멘트 \(\oint P_{\rm ext}d\mathbf A=0\)는 질량중심 가속이 없다는 뜻이다. 크기 변화에 대한 1차 모멘트는 \(-\oint P_{\rm ext}\mathbf x\cdot d\mathbf A=-3P_{\rm ext}V\)로 음수여서 구속에 기여한다.
+::end
+<p class="note">PPT 대조: Lecture24 PDF 7–13쪽(19장 인쇄 페이지 1–7). 실제 12/1 녹음 대조는 PDF 9쪽 수송정리까지. 교재 p.431–444의 모든 문제·응용을 전수 대조했다는 뜻은 아니다.</p>
