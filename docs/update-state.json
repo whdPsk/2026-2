@@ -91,11 +91,11 @@
   ],
   "last_attempt": {
     "cutoff_at_kst": "2026-12-01T18:00:00+09:00",
-    "status": "validated_pending_publication",
+    "status": "deployed_with_pending_sources",
     "sources": {
       "etl": "본강의 3·연습 2·기공실 2개 운영 과목 공지, 신규 과제·강의안 확인.",
       "drive": "세 과목 루트·PPT·속기·과제 목록; 천물개 105쪽 및 고역 14쪽 시각 대조.",
-      "daglo": "천물개 4개·전파광 1개 제공 스크립트 전 페이지 대조. 녹음 공백과 미확보 날짜는 별도 표시."
+      "daglo": "천물개 4개·전파광 1개 제공 스크립트 전 페이지 대조. 녹음 공백과 미확보 날짜는 별도 표시. 강의 노트 템플릿 5건 생성 완료 확인."
     },
     "pending": [
       "천물개 11/5(0초),11/12·19 미확보 구두 설명; 11/3 녹음 첫 부분 미확보.",
@@ -108,7 +108,19 @@
       "제출본·모범답안 PDF는 사용자 직접 확인."
     ],
     "audit": "docs/update-audit-2026-12-01.md",
-    "inventory": "docs/update-inventory-2026-12-01.json"
+    "inventory": "docs/update-inventory-2026-12-01.json",
+    "publication": {
+      "status": "success",
+      "commit": "47ca2799af189d22007e4968ff97c4732246432c",
+      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/46620692951",
+      "site_url": "https://whdpsk.github.io/2026-2/",
+      "verified": [
+        "GitHub Actions success",
+        "공개 U33의 12/1 새 노트",
+        "공개 HW7 문항·마감",
+        "모바일 U34: 수식 70개, MathJax 오류 0, 페이지 가로 넘침 0"
+      ]
+    }
   },
   "previous_attempt": {
     "cutoff_at_kst": "2026-11-15T22:24:38+09:00",
