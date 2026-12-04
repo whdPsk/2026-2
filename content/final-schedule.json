@@ -4340,7 +4340,7 @@
           "id": "dated:2026-12-15:arrival-830",
           "start": 830,
           "end": 840,
-          "kind": "fixed",
+          "kind": "exam",
           "slug": "astro1",
           "title": "13:50 입실 · 신분 확인·시험 안내",
           "details": "전자기기 수거·시험지 배부. 신분증·공학용 계산기 준비(12/3 eTL 공지)."
