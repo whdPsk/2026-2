@@ -91,7 +91,7 @@
   ],
   "last_attempt": {
     "cutoff_at_kst": "2026-12-04T21:44:48+09:00",
-    "status": "validated_pending_publication",
+    "status": "deployed_with_pending_sources",
     "sources": {
       "etl": "본강의 3·연습 2·기공실 2 운영 과목 공지 확인. 전파광 새 과제 본문·그림·마감, 고역/천물개 모듈 대조.",
       "drive": "세 과목 루트·강의안·속기·과제 목록. 신규 Lecture25 PDF 9쪽 전체 시각 대조.",
@@ -109,7 +109,18 @@
     "audit": "docs/update-audit-2026-12-04.md",
     "inventory": "docs/update-inventory-2026-12-04.json",
     "publication": {
-      "status": "pending"
+      "status": "success",
+      "commit": "2d24c6e5b0199eab1968b80d09071547111ead53",
+      "content_commit": "f464f1be5c2320a2c946058d958fd7f695ded0ba",
+      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/47340000036",
+      "site_url": "https://whdpsk.github.io/2026-2/",
+      "verified_at_kst": "2026-12-04T22:05:26+09:00",
+      "verified": [
+        "GitHub Actions success",
+        "공개 U34 새 강의·U28 과제·TODO133개 확인",
+        "모바일375px U34 표시수식129개, MathJax 오류0, 가로넘침0",
+        "공개12/15 일정13:35공부종료·13:50입실확인"
+      ]
     }
   },
   "previous_attempt": {
