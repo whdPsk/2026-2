@@ -90,36 +90,26 @@
     }
   ],
   "last_attempt": {
-    "cutoff_at_kst": "2026-12-01T18:00:00+09:00",
-    "status": "deployed_with_pending_sources",
+    "cutoff_at_kst": "2026-12-04T21:44:48+09:00",
+    "status": "validated_pending_publication",
     "sources": {
-      "etl": "본강의 3·연습 2·기공실 2개 운영 과목 공지, 신규 과제·강의안 확인.",
-      "drive": "세 과목 루트·PPT·속기·과제 목록; 천물개 105쪽 및 고역 14쪽 시각 대조.",
-      "daglo": "천물개 4개·전파광 1개 제공 스크립트 전 페이지 대조. 녹음 공백과 미확보 날짜는 별도 표시. 강의 노트 템플릿 5건 생성 완료 확인."
+      "etl": "본강의 3·연습 2·기공실 2 운영 과목 공지 확인. 전파광 새 과제 본문·그림·마감, 고역/천물개 모듈 대조.",
+      "drive": "세 과목 루트·강의안·속기·과제 목록. 신규 Lecture25 PDF 9쪽 전체 시각 대조.",
+      "daglo": "새 녹음 전파광 12/2·천물개 12/3·기공실 12/4 제공 스크립트 전 페이지 대조. 강의 노트 템플릿 3건 생성 완료 확인."
     },
     "pending": [
-      "천물개 11/5(0초),11/12·19 미확보 구두 설명; 11/3 녹음 첫 부분 미확보.",
-      "고급역학 11/30 Wave 2 영상의 실제 종료 진도 미확인(강의안은 전체 반영).",
-      "전파광 STT 공백 및 천물개 HW7 교재 문항 원문 대조.",
-      "천물개 나머지 기존 속기록과 교재 전체의 새 전수 대조는 하지 않음.",
-      "기공실 Drive 전체 재감사 제외."
+      "고급역학 Wave 2·Wave 3 영상의 실제 종료 진도: eTL은 다운로드 링크만 제공, 자막·속기 미확보. Wave 3 크기 3.53GB.",
+      "전파광 12/2 스크립트 공백·수식 오인식(03:09–06:51,35:13–40:02 등). 구두 설명 전체 복원 미완료.",
+      "천물개 12/3 녹음 1:09:55 중 제공 스크립트 00:15–65:06 이후 구간; 기존 결석·녹음 누락 및 교재 원문 대조 미확인 사항 유지.",
+      "천물개 HW7 교재 문항 원문 및 기공실 Drive 전체 재감사는 이번 점검에서 완료하지 않음."
     ],
     "manual_review": [
       "제출본·모범답안 PDF는 사용자 직접 확인."
     ],
-    "audit": "docs/update-audit-2026-12-01.md",
-    "inventory": "docs/update-inventory-2026-12-01.json",
+    "audit": "docs/update-audit-2026-12-04.md",
+    "inventory": "docs/update-inventory-2026-12-04.json",
     "publication": {
-      "status": "success",
-      "commit": "47ca2799af189d22007e4968ff97c4732246432c",
-      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/46620692951",
-      "site_url": "https://whdpsk.github.io/2026-2/",
-      "verified": [
-        "GitHub Actions success",
-        "공개 U33의 12/1 새 노트",
-        "공개 HW7 문항·마감",
-        "모바일 U34: 수식 70개, MathJax 오류 0, 페이지 가로 넘침 0"
-      ]
+      "status": "pending"
     }
   },
   "previous_attempt": {
@@ -301,6 +291,39 @@
         "run_url": "https://github.com/whdPsk/2026-2/actions/runs/45929588039",
         "site_url": "https://whdpsk.github.io/2026-2/",
         "verified": "Actions success; 공개 공부계획 12/15 시험·일정 및 신규 천물개 노트 확인, MathJax 오류 0."
+      }
+    },
+    {
+      "cutoff_at_kst": "2026-12-01T18:00:00+09:00",
+      "status": "deployed_with_pending_sources",
+      "sources": {
+        "etl": "본강의 3·연습 2·기공실 2개 운영 과목 공지, 신규 과제·강의안 확인.",
+        "drive": "세 과목 루트·PPT·속기·과제 목록; 천물개 105쪽 및 고역 14쪽 시각 대조.",
+        "daglo": "천물개 4개·전파광 1개 제공 스크립트 전 페이지 대조. 녹음 공백과 미확보 날짜는 별도 표시. 강의 노트 템플릿 5건 생성 완료 확인."
+      },
+      "pending": [
+        "천물개 11/5(0초),11/12·19 미확보 구두 설명; 11/3 녹음 첫 부분 미확보.",
+        "고급역학 11/30 Wave 2 영상의 실제 종료 진도 미확인(강의안은 전체 반영).",
+        "전파광 STT 공백 및 천물개 HW7 교재 문항 원문 대조.",
+        "천물개 나머지 기존 속기록과 교재 전체의 새 전수 대조는 하지 않음.",
+        "기공실 Drive 전체 재감사 제외."
+      ],
+      "manual_review": [
+        "제출본·모범답안 PDF는 사용자 직접 확인."
+      ],
+      "audit": "docs/update-audit-2026-12-01.md",
+      "inventory": "docs/update-inventory-2026-12-01.json",
+      "publication": {
+        "status": "success",
+        "commit": "47ca2799af189d22007e4968ff97c4732246432c",
+        "run_url": "https://github.com/whdPsk/2026-2/actions/runs/46620692951",
+        "site_url": "https://whdpsk.github.io/2026-2/",
+        "verified": [
+          "GitHub Actions success",
+          "공개 U33의 12/1 새 노트",
+          "공개 HW7 문항·마감",
+          "모바일 U34: 수식 70개, MathJax 오류 0, 페이지 가로 넘침 0"
+        ]
       }
     }
   ]

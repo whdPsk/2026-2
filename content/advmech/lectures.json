@@ -1081,5 +1081,18 @@
       "13.3"
     ],
     "unitNotes": {}
+  },
+  {
+    "id": "mvw3",
+    "date": "2026-12-04",
+    "dow": "금",
+    "kind": "materials",
+    "title": "추가 녹화 확인 · Wave 3 (내용 미확인)",
+    "file": "eTL 녹화 자료",
+    "url": "https://myetl.snu.ac.kr/courses/305140/modules/items/1728127",
+    "summary": [
+      "13주차에 Wave 3 녹화 파일이 추가됐다. 3.53GB 다운로드 자료로, 자막·속기 없이 실제 종료 진도는 아직 확인하지 못했다. [[MVW3.1]]"
+    ],
+    "unitNotes": {}
   }
 ]

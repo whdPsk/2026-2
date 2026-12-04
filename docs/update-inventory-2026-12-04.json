@@ -1,0 +1,119 @@
+{
+  "cutoff": "2026-12-04T21:44:48+09:00",
+  "items": [
+    {
+      "course": "astro1",
+      "source": "A25",
+      "id": "1jsW6F2s3OZUWkHT5JkQW7qEmKYFTUhSs",
+      "modified": "2026-12-03T03:38:29.518Z",
+      "review": "9쪽, 내용 슬라이드 16개 + 빈 영역 2개",
+      "status": "반영",
+      "location": "content/astro1/ledger/A25.json"
+    },
+    {
+      "course": "astro1",
+      "source": "DA1203",
+      "id": "Hg8DRRvV7UWoz3IF",
+      "review": "2페이지, 1:09:55",
+      "status": "반영",
+      "location": "content/astro1/ledger/DA1203.json"
+    },
+    {
+      "course": "astro1",
+      "source": "AN1203",
+      "id": "discussion:409027",
+      "review": "입실·준비물",
+      "status": "반영",
+      "location": "content/astro1/ledger/AN1203.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "DE1202",
+      "id": "-3J7X-Fh8FHI9TrY",
+      "review": "2페이지, 1:10:07",
+      "status": "반영",
+      "location": "content/emwaves/ledger/DE1202.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "EH1202",
+      "id": "assignment:394400",
+      "review": "필수 1문항, 선택 유도 1·문제 2",
+      "status": "반영",
+      "location": "content/emwaves/ledger/EH1202.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "EN1202F",
+      "id": "discussion:408755",
+      "review": "지연시간 질의 답변",
+      "status": "반영",
+      "location": "content/emwaves/ledger/EN1202F.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "EN1202G",
+      "id": "discussion:408974",
+      "review": "답안 공개 사실만",
+      "status": "반영",
+      "location": "content/emwaves/ledger/EN1202G.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "EN1203",
+      "id": "discussion:409230",
+      "review": "계산기 불가",
+      "status": "반영",
+      "location": "content/emwaves/ledger/EN1203.json"
+    },
+    {
+      "course": "emwaves",
+      "source": "EN1204",
+      "id": "discussion:409760",
+      "review": "선택 면담",
+      "status": "반영",
+      "location": "content/emwaves/ledger/EN1204.json"
+    },
+    {
+      "course": "advmech",
+      "source": "MVW3",
+      "id": "module:1728127/file:9791676",
+      "review": "게시 사실만, 내용 미확인",
+      "status": "게시 확인·내용 미확인",
+      "location": "content/advmech/ledger/MVW3.json"
+    },
+    {
+      "course": "mechexp",
+      "source": "DX1204",
+      "id": "wYnjysxalQV4oNTX",
+      "review": "1페이지, 14:43; 보고서 지시·측정 데이터 제외",
+      "status": "반영",
+      "location": "content/mechexp/ledger/DX1204.json"
+    },
+    {
+      "course": "mechexp",
+      "source": "LAB1202",
+      "id": "discussion:408915",
+      "review": "실습 영상 계속 시청 가능",
+      "status": "반영",
+      "location": "content/mechexp/ledger/LAB1202.json"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "10Ectv2KPy5_mzLsbOI1VfTCmzIS7-yro",
+      "kind": "11/30 제출본",
+      "action": "메타데이터만 확인·내용 열람 제외"
+    }
+  ],
+  "unchanged": [
+    "전파광 손필기 최신 날짜 11/25",
+    "고역 공지 12개·연습 4개, 천물개 공지 10개·HW7 최신, 전파광 연습 공지 2개, 기공실 본과목 공지 3개"
+  ],
+  "pending": [
+    "고급역학 Wave 2·Wave 3 영상의 실제 종료 진도: eTL은 다운로드 링크만 제공, 자막·속기 미확보. Wave 3 크기 3.53GB.",
+    "전파광 12/2 스크립트 공백·수식 오인식(03:09–06:51,35:13–40:02 등). 구두 설명 전체 복원 미완료.",
+    "천물개 12/3 녹음 1:09:55 중 제공 스크립트 00:15–65:06 이후 구간; 기존 결석·녹음 누락 및 교재 원문 대조 미확인 사항 유지.",
+    "천물개 HW7 교재 문항 원문 및 기공실 Drive 전체 재감사는 이번 점검에서 완료하지 않음."
+  ]
+}

@@ -61,5 +61,38 @@
       "실습 수업은 12/4 종료. 12/11 정규 실습은 없다. <a href=\"https://myetl.snu.ac.kr/courses/302449/discussion_topics/394774\">공지</a> [[LAB1127.3]]"
     ],
     "unitNotes": {}
+  },
+  {
+    "id": "dx1204",
+    "date": "2026-12-04",
+    "dow": "금",
+    "kind": "note",
+    "title": "12/4 실험 설명 · 브리지·게이지 팩터·굽힘 가정",
+    "file": "다글로 스크립트",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/wYnjysxalQV4oNTX?fileMetaId=f5e2a94a-f7f0-4e30-ae89-4b38dd171a89",
+    "summary": [
+      "퀴즈 개념 복습용 연결이다. 보고서 추가 문제가 그대로 퀴즈에 나온다는 뜻은 아니다. 구조재료 B: 밀도와 Young률을 측정해 재료 추정. 게이지 팩터 정의와 실험 GF=2.1. [[DX1204.1]] Quarter bridge 전압분배와 ΔR≪R 근사로 변형률 측정. Euler–Bernoulli 보와 σ=My/I를 사용해 응력 계산 후 E=σ/ε. [[DX1204.2]] 브리지 평형 조건, full/quarter 감도 비교, GF 미분 유도, Euler–Bernoulli와 flexure 가정을 질문. Full bridge는 대각선끼리 같은 저항 변화 부호를 쓴다. [[DX1204.3]] 표시 변형률은 με이므로 10⁻⁶ 변환. 여러 하중의 응력–변형률 기울기로 E 추정, 제하 뒤 영점 복귀로 잔류변형 점검. [[DX1204.4]]"
+    ],
+    "unitNotes": {
+      "u02": [
+        "구조재료 B: 밀도와 Young률을 측정해 재료 추정. 게이지 팩터 정의와 실험 GF=2.1. [[DX1204.1]]",
+        "Quarter bridge 전압분배와 ΔR≪R 근사로 변형률 측정. Euler–Bernoulli 보와 σ=My/I를 사용해 응력 계산 후 E=σ/ε. [[DX1204.2]]",
+        "브리지 평형 조건, full/quarter 감도 비교, GF 미분 유도, Euler–Bernoulli와 flexure 가정을 질문. Full bridge는 대각선끼리 같은 저항 변화 부호를 쓴다. [[DX1204.3]]",
+        "표시 변형률은 με이므로 10⁻⁶ 변환. 여러 하중의 응력–변형률 기울기로 E 추정, 제하 뒤 영점 복귀로 잔류변형 점검. [[DX1204.4]]"
+      ]
+    }
+  },
+  {
+    "id": "lab1202",
+    "date": "2026-12-02",
+    "dow": "수",
+    "kind": "notice",
+    "title": "11/27 실습 영상 · 계속 열람 가능",
+    "file": "eTL 공지",
+    "url": "https://myetl.snu.ac.kr/courses/302449/discussion_topics/408915",
+    "summary": [
+      "11/27 실습 영상 출석 인정은 12/3 23:59까지였으며 현재는 지났다. 영상 자체는 계속 시청할 수 있어 퀴즈 복습에 활용 가능하다. 이론 영상 출석·보고서 기한은 변경되지 않았다. [[LAB1202.1]]"
+    ],
+    "unitNotes": {}
   }
 ]

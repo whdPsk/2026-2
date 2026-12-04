@@ -7,19 +7,19 @@ const config = {
     goal: '가정과 좌표를 적고 운동방정식부터 결과까지 백지 유도. 경계조건·초기조건을 바꾼 문제를 다시 풀고 오류를 메모한다.',
   },
   emwaves: {
-    first: 20, preview: 28,
-    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130']],
-    homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30']],
+    first: 20, preview: 29,
+    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202']],
+    homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30'], ['eh1202', '2026-12-02']],
     goal: '가정·근사·좌표계를 먼저 쓰고 시작 식부터 마지막 식까지 유도한다. 해당 단원 예제를 답 없이 풀고 차원·극한·물리적 의미를 확인한다. 중간고사 복기는 출제 방식만 참고한다.',
   },
   astro1: {
     first: 22, preview: 34,
-    lectures: [['1022'], ['a15', 'da1029'], ['a16', 'da1103'], ['a17'], ['a18', 'da1110'], ['a19'], ['da1117', 'a20'], ['a21'], ['da1124', 'a22'], ['da1126', 'a23'], ['da1201', 'a24']],
+    lectures: [['1022'], ['a15', 'da1029'], ['a16', 'da1103'], ['a17'], ['a18', 'da1110'], ['a19'], ['da1117', 'a20'], ['a21'], ['da1124', 'a22'], ['da1126', 'a23'], ['da1201', 'a24'], ['da1203', 'a25']],
     homework: [['HW5', '2026-11-10'], ['HW6', '2026-11-19'], ['HW7', '2026-12-01']],
     goal: '가정과 지배방정식을 적고 핵심 유도·극한·안정 조건을 설명한다. 사이트 예제의 조건을 바꿔 계산하고 물리적 해석까지 쓴다.',
   },
   mechexp: {
-    first: 1, preview: Infinity, lectures: [], homework: [],
+    first: 1, preview: Infinity, lectures: [['dx1204']], homework: [],
     goal: '실험 원리·장치 역할·측정량·식의 가정을 설명하고 그래프 해석과 계산을 연습한다. 12/12 단 한 번의 4대역학 통합 퀴즈 대비용이며 집중 학습 시점은 퀴즈 직전이다.',
   },
 };
@@ -44,7 +44,7 @@ export function buildExamTodos(courses) {
       add(`unit:${u.id}`, {
         category: '교재·사이트 노트', units: [u.id],
         title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${slug === 'astro1' && u.id === 'u34' ? ' [일부 진행·후속 예습]' : planned ? ' [예정 범위]' : ''}`,
-        reading: slug === 'astro1' && u.id === 'u34' ? '12/1 N입자 비리얼·수송 정리까지 · Lecture24 p.10–13은 예습' : planned ? '기말 계획상 범위 · 실제 강의 완료 미확인' : '',
+        reading: slug === 'astro1' && u.id === 'u34' ? '12/3 유체 비리얼·질량 추정·균일 등온구 안정성까지 · Lecture25 전체 · 조석은 12/8 예습' : planned ? '기말 계획상 범위 · 실제 강의 완료 미확인' : '',
         details: `${c.goal}${planned ? ' 현재 강의 완료로 체크하지 않은 예정 단원이다. 추후 진도·시험 공지에 따라 범위를 확인한다.' : ''}${examples.length ? ' 연결 예제: ' + examples.map((e) => e.num).join(', ') + '.' : ''}`,
         sources: examples.map((e) => link('examples', e.num, `예제 ${e.num} · ${clean(e.title)}`)),
       });
@@ -81,9 +81,9 @@ export function buildExamTodos(courses) {
       for (const p of h.probs) {
         add(`hw:${id}:${p.num}`, {
           category: p.tag === 'opt' ? '선택 문제 연습' : '지정 과제 재풀이', sourceDate: date,
-          title: `${prefix} · ${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.160-proof' ? '식 (12.160) 직교성 증명' : '문제 ' + p.num}${p.tag === 'opt' ? ' [선택]' : ''}`,
+          title: `${prefix} · ${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.112-proof' ? '식 (12.112) 장 변환 유도' : p.num === '12.160-proof' ? '식 (12.160) 직교성 증명' : '문제 ' + p.num}${p.tag === 'opt' ? ' [선택]' : ''}`,
           units: p.unit ? [p.unit] : [],
-          reading: `${md(date)} 출제 · ${/^HW/.test(id) ? id + ' · ' : ''}${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.160-proof' ? '교재 식 (12.160) 증명' : '교재 문제 ' + p.num}${p.tag === 'opt' ? ' · 선택 문제' : ''}`,
+          reading: `${md(date)} 출제 · ${/^HW/.test(id) ? id + ' · ' : ''}${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.112-proof' ? '교재 식 (12.112) 유도' : p.num === '12.160-proof' ? '교재 식 (12.160) 증명' : '교재 문제 ' + p.num}${p.tag === 'opt' ? ' · 선택 문제' : ''}`,
           details: `문항은 아래 지정 과제 링크에서 확인하고 풀이를 가린 채 처음부터 다시 푼다. 틀린 단계와 적용 조건을 메모한다. 제출 완료와 별도의 시험 공부 체크다.${!p.unit ? ' 문항 원문과 단원 연결은 미확인: 임의로 단원을 배정하지 않았다.' : ''}`,
           sources: [link('hw', p.num, `${prefix} · ${p.num}`)],
         });

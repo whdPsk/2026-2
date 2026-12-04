@@ -26,5 +26,19 @@
     "kind": "notice",
     "date": "2026-11-27",
     "url": "https://myetl.snu.ac.kr/courses/302449/announcements"
+  },
+  "DX1204": {
+    "title": "12/4 구조재료 B · 퀴즈 개념 연결",
+    "short": "DX1204",
+    "kind": "transcript",
+    "date": "2026-12-04",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/wYnjysxalQV4oNTX?fileMetaId=f5e2a94a-f7f0-4e30-ae89-4b38dd171a89"
+  },
+  "LAB1202": {
+    "title": "11/27 영상 실습의 출석·열람 기한 정정",
+    "short": "LAB1202",
+    "kind": "notice",
+    "date": "2026-12-02",
+    "url": "https://myetl.snu.ac.kr/courses/302449/discussion_topics/408915"
   }
 }

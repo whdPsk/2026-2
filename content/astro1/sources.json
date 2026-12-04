@@ -599,5 +599,26 @@
     "kind": "notice",
     "date": "2026-12-01",
     "url": "https://myetl.snu.ac.kr/courses/305248/assignments/392580?module_item_id=1726981"
+  },
+  "DA1203": {
+    "title": "12/3 실제 강의 · 유체 비리얼·질량 추정·압력 구름 안정성",
+    "short": "DA1203",
+    "kind": "transcript",
+    "date": "2026-12-03",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/Hg8DRRvV7UWoz3IF?fileMetaId=12543b3a-b8d8-439c-9394-0aa0d5561390"
+  },
+  "A25": {
+    "title": "Lecture25 · 비리얼 정리와 응용 (PDF 표기 12/2, 실제 강의 12/3)",
+    "short": "A25",
+    "kind": "ppt",
+    "date": "2026-12-03",
+    "url": "https://drive.google.com/file/d/1jsW6F2s3OZUWkHT5JkQW7qEmKYFTUhSs/view"
+  },
+  "AN1203": {
+    "title": "기말고사 입실·준비물 안내",
+    "short": "AN1203",
+    "kind": "notice",
+    "date": "2026-12-03",
+    "url": "https://myetl.snu.ac.kr/courses/305248/discussion_topics/409027"
   }
 }
