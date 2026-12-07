@@ -130,7 +130,7 @@
     "short": "M1123",
     "kind": "ppt",
     "date": "2026-11-23",
-    "url": "https://drive.google.com/file/d/1SUcdES5ldAbcWrD8g8_GLRdByNuFyrKU/view"
+    "url": "https://drive.google.com/file/d/1hEqm87fp5zJyjc09zHSVIOXtov1lIAse/view"
   },
   "DM1123": {
     "title": "11/23 실제 강의 · 이산 줄·정규모드·초기조건",
@@ -187,5 +187,19 @@
     "kind": "notice",
     "date": "2026-12-04",
     "url": "https://myetl.snu.ac.kr/courses/305140/modules/items/1728127"
+  },
+  "M1207": {
+    "title": "12/7 Ch.14 강의안 · §14.1–14.4 (4쪽)",
+    "short": "M1207",
+    "kind": "ppt",
+    "date": "2026-12-07",
+    "url": "https://myetl.snu.ac.kr/courses/305140/modules/items/1731759"
+  },
+  "MN1206": {
+    "title": "12/7 고급역학 HW3 풀이 연습 안내",
+    "short": "MN1206",
+    "kind": "notice",
+    "date": "2026-12-06",
+    "url": "https://myetl.snu.ac.kr/courses/305140/discussion_topics/410310"
   }
 }

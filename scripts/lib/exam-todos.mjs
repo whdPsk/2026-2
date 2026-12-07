@@ -2,14 +2,14 @@
 const config = {
   advmech: {
     first: 23, preview: 35,
-    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['dm1116'], ['dm1123'], ['dm1125'], ['m1130']],
+    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['dm1116'], ['dm1123'], ['dm1125'], ['m1130'], ['m1207']],
     homework: [['HW3', '2026-11-24']],
     goal: '가정과 좌표를 적고 운동방정식부터 결과까지 백지 유도. 경계조건·초기조건을 바꾼 문제를 다시 풀고 오류를 메모한다.',
   },
   emwaves: {
     first: 20, preview: 29,
-    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202']],
-    homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30'], ['eh1202', '2026-12-02']],
+    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202'], ['de1207']],
+    homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30'], ['eh1202', '2026-12-02'], ['eh1207', '2026-12-07']],
     goal: '가정·근사·좌표계를 먼저 쓰고 시작 식부터 마지막 식까지 유도한다. 해당 단원 예제를 답 없이 풀고 차원·극한·물리적 의미를 확인한다. 중간고사 복기는 출제 방식만 참고한다.',
   },
   astro1: {
@@ -39,13 +39,14 @@ export function buildExamTodos(courses) {
       return l;
     };
     for (const u of d.units.filter((u) => Number(u.id.slice(1)) >= c.first)) {
+      const partialEM = slug === 'emwaves' && ['u29', 'u30'].includes(u.id);
       const planned = Number(u.id.slice(1)) >= c.preview;
       const examples = slug === 'mechexp' ? [] : d.examples.filter((e) => e.unit === u.id);
       add(`unit:${u.id}`, {
         category: '교재·사이트 노트', units: [u.id],
-        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${slug === 'astro1' && u.id === 'u34' ? ' [일부 진행·후속 예습]' : planned ? ' [예정 범위]' : ''}`,
-        reading: slug === 'astro1' && u.id === 'u34' ? '12/3 유체 비리얼·질량 추정·균일 등온구 안정성까지 · Lecture25 전체 · 조석은 12/8 예습' : planned ? '기말 계획상 범위 · 실제 강의 완료 미확인' : '',
-        details: `${c.goal}${planned ? ' 현재 강의 완료로 체크하지 않은 예정 단원이다. 추후 진도·시험 공지에 따라 범위를 확인한다.' : ''}${examples.length ? ' 연결 예제: ' + examples.map((e) => e.num).join(', ') + '.' : ''}`,
+        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${slug === 'astro1' && u.id === 'u34' ? ' [일부 진행·후속 예습]' : partialEM ? ' [일부 진행·후속 예습]' : planned ? ' [예정 범위]' : ''}`,
+        reading: slug === 'astro1' && u.id === 'u34' ? '12/3 유체 비리얼·질량 추정·균일 등온구 안정성까지 · Lecture25 전체 · 조석은 12/8 예습' : partialEM ? '12/7 장 텐서 구성·4전류·게이지 변환 확인. Maxwell·Lorentz 힘의 공변식 전체 전개와 U30 나머지는 보충·예습' : planned ? '기말 계획상 범위 · 실제 강의 완료 미확인' : '',
+        details: `${c.goal}${planned ? ' 현재 단원 전체의 강의 완료로 체크하지 않은 예정 단원이다. 추후 진도·시험 공지에 따라 범위를 확인한다.' : ''}${examples.length ? ' 연결 예제: ' + examples.map((e) => e.num).join(', ') + '.' : ''}`,
         sources: examples.map((e) => link('examples', e.num, `예제 ${e.num} · ${clean(e.title)}`)),
       });
     }

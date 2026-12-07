@@ -64,7 +64,7 @@
 \[ \nabla^{2}\vb{A}-\frac{1}{c^{2}}\frac{\partial^{2}\vb{A}}{\partial t^{2}}=-\muz\vb{J} \]
 10장의 \(\vb{A}\) 파동방정식 ✓</li>
 <li><b>동차 방정식은 어디로 갔나.</b> \(\partial_\nu G^{\mu\nu}=0\)(즉 \(\divg\vb{B}=0\)과 Faraday)은 <b>따로 부과할 필요가 없다</b>. \(F^{\mu\nu}=\partial^\mu A^\nu-\partial^\nu A^\mu\)로 쓰는 순간 순환 항등식
-\[ \partial_{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
+\[ \partial^{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
 이 편미분 교환성만으로 <b>항등적으로</b> 성립하기 때문이다. 퍼텐셜을 도입하는 순간 Maxwell 방정식의 절반이 공짜가 된다.</li>
 <li><b>전하 보존은 정합성 조건.</b> \(\Box^{2}A^\mu=-\muz J^\mu\)에 \(\partial_\mu\)를 걸면 \(\Box^{2}(\partial_\mu A^\mu)=-\muz\partial_\mu J^\mu\). 좌변은 Lorenz 조건에 의해 0이므로 \(\partial_\mu J^\mu=0\)이어야 한다. <b>전하가 보존되지 않으면 Lorenz 게이지를 유지할 수 없다</b> — 게이지 대칭과 전하 보존의 깊은 연결(Noether 정리)의 첫 징후다.</li>
 </ol></div>
@@ -157,7 +157,7 @@
 <div class="qz" data-q="u30-4"><div class="qq">[개념·서술] \(\Box^{2}A^{\mu}=-\muz J^{\mu}\) 한 줄이 Maxwell 방정식 4개와 전하 보존을 어떻게 모두 담고 있는지 설명하라. 무엇이 명시적으로 들어 있고, 무엇이 자동으로 따라 나오는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div>
 <p><b>(1) 자동으로 따라 나오는 것 — 동차 Maxwell 방정식 둘.</b></p>
 <p>\(\divg\vb{B}=0\)과 \(\curl\vb{E}=-\partial\vb{B}/\partial t\)는 <b>퍼텐셜을 도입하는 순간</b> 공짜다. \(F^{\mu\nu}=\partial^{\mu}A^{\nu}-\partial^{\nu}A^{\mu}\)로 정의하면 순환 항등식
-\[ \partial_{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
+\[ \partial^{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
 이 편미분의 교환 가능성만으로 항등적으로 성립하며, 이것이 곧 \(\partial_\nu G^{\mu\nu}=0\)이다. 3차원 언어로는 "\(\curl\)의 \(\divg\)는 0", "\(\nabla\)의 \(\curl\)은 0"이라는 익숙한 항등식이다. <b>퍼텐셜로 쓸 수 있다는 사실 자체가 Maxwell 방정식 절반과 동치</b>다.</p>
 <p><b>(2) 명시적으로 담긴 것 — 비동차 Maxwell 방정식 둘.</b></p>
 <p>\(\mu=0\) 성분이 Gauss 법칙(의 퍼텐셜 판)이고, \(\mu=1,2,3\) 성분이 Ampère–Maxwell 법칙(의 퍼텐셜 판)이다. 정확히는 \(\partial_\nu F^{\mu\nu}=\muz J^\mu\)에 Lorenz 조건을 결합한 형태다.</p>
@@ -178,3 +178,9 @@ Lorenz 게이지에서 좌변은 0이므로 \(\partial_\mu J^\mu=0\)이 <b>필�
 </div></div>
 
 <div class="callout"><b class="head">숙달 기준.</b> \(A^\mu=(V/c,\vb{A})\)에서 출발해 \(F^{\mu\nu}=\partial^\mu A^\nu-\partial^\nu A^\mu\)를 검증하고, 게이지 자유 → Lorenz 조건 → \(\Box^{2}A^\mu=-\muz J^\mu\)까지 한 호흡에 유도하며, 10장 전체가 여기 어떻게 담기는지 설명할 수 있다.</div>
+
+
+<h3>12/7 연결 · 퍼텐셜과 게이지 변환의 시작</h3>
+<p>제공 스크립트 60:18–66:16에서 Lorenz 조건의 공변성, 4퍼텐셜과 스칼라 게이지 함수, 두 미분의 상쇄를 확인했다. 이 단원의 파동방정식·지연해 전체가 이날 끝난 것은 아니다. [[DE1207.6]]</p>
+<p>현재 규약으로 \(F^{01}=\partial^0A^1-\partial^1A^0=E_x/c\), \(F^{12}=\partial^1A^2-\partial^2A^1=B_z\)를 직접 검산한다. \(A^\mu\to A^\mu+\partial^\mu\chi\)에서 \(\partial^\mu\partial^\nu\chi-\partial^\nu\partial^\mu\chi=0\)이므로 장은 변하지 않는다. Lorenz 조건은 4발산이어서 관성계 변환 아래 유지된다. Coulomb 게이지 역시 유효한 선택이지만 그 조건 자체가 같은 형태로 보존되지는 않는다. [[DE1207.6]]</p>
+

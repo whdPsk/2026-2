@@ -89,7 +89,7 @@
 \(\mu=2,3\)과 합치면
 \[ \curl\vb{E}=-\frac{\partial\vb{B}}{\partial t}\qquad\textbf{(Faraday 법칙)} \]</li>
 <li><b>동차 방정식의 다른 얼굴.</b> \(\partial_\nu G^{\mu\nu}=0\)은 \(F\)만으로도 쓸 수 있다:
-\[ \partial_{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
+\[ \partial^{\lambda}F^{\mu\nu}+\partial^{\mu}F^{\nu\lambda}+\partial^{\nu}F^{\lambda\mu}=0 \]
 (순환 지표 항등식, Bianchi 항등식). \(F^{\mu\nu}=\partial^\mu A^\nu-\partial^\nu A^\mu\)로 쓰면 <b>자동으로</b> 만족된다(U30).</li>
 <li><b>전하 보존은 공짜.</b> \(\partial_\mu\partial_\nu\)는 \(\mu\nu\)에 대해 <b>대칭</b>이고 \(F^{\mu\nu}\)는 <b>반대칭</b>이므로
 \[ \partial_\mu\partial_\nu F^{\mu\nu}=0 . \]
@@ -220,3 +220,15 @@ G^{\mu\nu}=\begin{pmatrix}
 </div></div>
 
 <div class="callout"><b class="head">숙달 기준.</b> \(F^{\mu\nu}\)와 \(G^{\mu\nu}\)를 백지에 적고, 두 텐서 방정식에서 Maxwell 4식을 성분별로 복원하며, \(\eta^\mu\eta_\mu=-c^2\)에서 반대칭성을 논증할 수 있다.</div>
+
+
+<h3>12/7 실제 강의 · 지표와 장 텐서 구성</h3>
+<p>오늘 확인한 범위는 공변·반변 변환, 4전류, 장 텐서의 반대칭성과 E/B 성분 배치다. Maxwell·Lorentz 힘을 텐서로 쓴다는 연결은 예고했지만, 위 본문의 모든 공변식·쌍대 텐서 계산을 수업에서 끝냈다고 표시하지 않는다. [[DE1207.4,DE1207.5,DE1207.7,DE1207.8]]</p>
+<div class="derive"><div class="dtitle">왜 미분은 아래 지표인가?</div>
+<p>\(x'^\mu=\Lambda^\mu{}_{\nu}x^\nu\)이면 연쇄법칙으로 \[\partial'_\mu=\frac{\partial x^\nu}{\partial x'^\mu}\partial_\nu=(\Lambda^{-1})^\nu{}_{\mu}\partial_\nu.\] 따라서 위 지표 벡터와 아래 지표 벡터의 수축은 스칼라다. \(g_{\mu\nu}=\mathrm{diag}(-1,1,1,1)\)에서 \(\partial_\mu=(c^{-1}\partial_t,\nabla)\), \(\partial^\mu=(-c^{-1}\partial_t,\nabla)\)를 구분한다. 녹음의 공백을 메우는 교재 기반 전개이며 판서 그대로의 전사본은 아니다. [[DE1207.4]]</p>
+<p>\(J^\mu=(c\rho,\mathbf J)\)이므로 \(\partial_\mu J^\mu=\partial_t\rho+\nabla\cdot\mathbf J=0\). 선전류는 \(I=\lambda u\), 체적 전류밀도는 \(\mathbf J=\rho\mathbf u\)이며 서로 단위가 다르다. [[DE1207.5]]</p>
+<p>반대칭 4×4 행렬은 대각선이 0이고 위 삼각 성분만 독립적이어서 \(3+2+1=6\)개다. 이것이 E의 세 성분과 B의 세 성분을 함께 담는 구조다. 다글로 제목의 ‘에너지-운동량 텐서’를 근거로 \(T^{\mu\nu}\)의 상세 유도까지 다룬 것으로 확대하지 않는다. 직접 확인한 구성은 \(F^{\mu\nu}\)이다. [[DE1207.7,DE1207.8]]</p></div>
+<h4>마지막 과제 P12.59 · 무엇을 보여야 하나?</h4>
+<p>12/8 23:59까지 제출. 식 (12.111)의 장 변환, 4전류 변환과 미분 연산자 변환을 <b>모두</b> 적용해서 네 Maxwell 방정식을 확인한다. 좌표만 바꾸거나 ‘텐서니까 된다’고만 쓰는 것은 문제의 성분 계산 요구를 대체하지 않는다. 강의 범위 Example도 답 없이 재풀이한다. [[EH1207.1,EH1207.2,EH1207.3]]</p>
+<p>예를 들어 \(x'=\gamma(x-vt)\), \(t'=\gamma(t-vx/c^2)\)에서 \(\partial_t=\gamma(\partial_{t'}-v\partial_{x'})\), \(\partial_x=\gamma(\partial_{x'}-v\partial_{t'}/c^2)\). 역변환은 \(v\to-v\). 먼저 변환 방향을 고정하고 Gauss·자기 Gauss·Faraday·Ampère–Maxwell의 각 성분을 확인한 뒤, 텐서 표기로 검산한다.</p>
+

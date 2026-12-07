@@ -6,7 +6,7 @@
 <ol>
 <li>자연 단위(\(M=l=g=1\)), 모든 쌍의 결합 \(\varepsilon\):
 \[ T=\tfrac12(\dot\theta_1^2+\dot\theta_2^2+\dot\theta_3^2),\quad U=\tfrac12\left(\theta_1^2+\theta_2^2+\theta_3^2-2\varepsilon\theta_1\theta_2-2\varepsilon\theta_1\theta_3-2\varepsilon\theta_2\theta_3\right). \]</li>
-<li>\(m=\mathbb 1\), \(A=\begin{pmatrix}1&-\varepsilon&-\varepsilon\-\varepsilon&1&-\varepsilon\-\varepsilon&-\varepsilon&1\end{pmatrix}\).</li>
+<li>\(m=\mathbb 1\), \(A=\begin{pmatrix}1&-\varepsilon&-\varepsilon\\-\varepsilon&1&-\varepsilon\\-\varepsilon&-\varepsilon&1\end{pmatrix}\).</li>
 <li>\(\det(A-\omega^2\mathbb 1)=(1-\omega^2)^3-2\varepsilon^3-3\varepsilon^2(1-\omega^2)=0\) → \((\omega^2-1-\varepsilon)^2(\omega^2-1+2\varepsilon)=0\):
 \[ \omega_1=\omega_2=\sqrt{1+\varepsilon},\qquad \omega_3=\sqrt{1-2\varepsilon}. \]
 (U18 정육면체와 같은 "대각 \(a\), 비대각 \(c\)" 구조: 고유값 \(a+2c\) (한 번), \(a-c\) (두 번).)</li>
@@ -14,7 +14,7 @@
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>비축퇴 모드는 유일, 축퇴 모드는 선택의 자유</div>
 <ol>
-<li>\(\omega_3\): \(\varepsilon(2a_{13}-a_{23}-a_{33})=0\) 등 → \(a_{13}=a_{23}=a_{33}\), 정규화 \(\vb a_3=\frac1{\sqrt3}(1,1,1)\) — 세 진자 동위상. <b>비축퇴 모드의 고유벡터는 항상 유일</b>.</li>
+<li>\(\omega_3\): \(\varepsilon(2a_{13}-a_{23}-a_{33})=0\) 등 → \(a_{13}=a_{23}=a_{33}\), 정규화 \(\vb a_3=\frac1{\sqrt3}(1,1,1)\) — 세 진자 동위상. <b>비축퇴 모드의 방향은 전체 배율을 제외하면 유일하며, 정규화 후에도 전체 부호 선택은 남는다</b>.</li>
 <li>\(\omega_{1,2}\): 모든 방정식이 \(a_{1r}+a_{2r}+a_{3r}=0\) 하나로 줄어든다(\(\vb a_3\)에 수직). 직교·정규화 조건을 다 써도 5개 식에 미지수 6개 → 하나의 자유.</li>
 <li>예: \(a_{31}=0\)으로 고르면
 \[ \vb a_1=\tfrac1{\sqrt2}(1,-1,0),\qquad \vb a_2=\tfrac1{\sqrt6}(1,1,-2). \]
@@ -24,6 +24,16 @@
 
 <div class="formula"><div class="ftitle">암기 — 대칭 결합 3체</div>
 \[ \omega_{\rm in\text{-}phase}=\sqrt{1-2\varepsilon},\ \ \vb a_3=\tfrac1{\sqrt3}(1,1,1);\qquad \omega_{\rm deg}=\sqrt{1+\varepsilon},\ \ \vb a\perp(1,1,1)\ (\text{선택 자유}) \]</div>
+
+<div class="derive"><div class="dtitle">세 진자의 정규 좌표와 축퇴의 의미</div>
+<p>위 직교정규 기저에 원래 각변위를 투영하면 다음과 같다. [[M1123.p15a]]</p>
+\[\eta_1=\frac{\theta_1-\theta_2}{\sqrt2},\qquad
+\eta_2=\frac{\theta_1+\theta_2-2\theta_3}{\sqrt6},\qquad
+\eta_3=\frac{\theta_1+\theta_2+\theta_3}{\sqrt3}.\]
+\[\ddot\eta_{1,2}+(1+\varepsilon)\eta_{1,2}=0,\qquad
+\ddot\eta_3+(1-2\varepsilon)\eta_3=0.\]
+<p>같은 진동수의 \(\eta_1,\eta_2\)도 서로 독립인 두 자유도다. ‘축퇴’는 모드가 하나로 합쳐진다는 뜻이 아니다. 이 두 모드의 평면 안에서 기저를 회전해도 같은 물리를 표현한다. 한 진자의 질량·길이·결합을 바꾸어 교환 대칭을 깨면 일반적으로 두 진동수가 갈라진다. [[M1123.p15a]]</p>
+<p>세 모드가 모두 진동하려면 \(-1&lt;\varepsilon&lt;1/2\)가 필요하다. 이 강의의 약한 양의 결합은 \(0&lt;\varepsilon\ll1\)인 경우다. \(\varepsilon=1/2\)에서 동위상 모드는 영모드, 그보다 크면 \(\omega_3^2&lt;0\)인 불안정 방향이 된다.</p></div>
 
 <h4>체크포인트</h4>
 

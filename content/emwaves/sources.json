@@ -325,5 +325,19 @@
     "kind": "notice",
     "date": "2026-12-02",
     "url": "https://myetl.snu.ac.kr/courses/305132/assignments/394400"
+  },
+  "DE1207": {
+    "title": "12/7 녹음 · 에너지 중심·장 운동량·전자기장 텐서",
+    "short": "DE1207",
+    "kind": "transcript",
+    "date": "2026-12-07",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/fATV7eaKY9s6Dj6n?fileMetaId=f0150fc6-a939-4b21-82bd-41cfa72036ad"
+  },
+  "EH1207": {
+    "title": "12/7 마지막 복습 과제 · P12.59",
+    "short": "EH1207",
+    "kind": "notice",
+    "date": "2026-12-07",
+    "url": "https://myetl.snu.ac.kr/courses/305132/assignments/394401"
   }
 }

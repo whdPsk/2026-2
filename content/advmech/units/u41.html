@@ -1,22 +1,24 @@
 <div class="predict"><b>◈ 먼저 예측하기.</b> 대기 상층에서 생긴 뮤온의 반감기는 1.5 μs 남짓이다. 빛의 속도로 날아도 1.5 μs 동안 450 m밖에 못 간다. 그런데 해수면에서도 뮤온이 많이 잡힌다. 지상의 관점과 뮤온의 관점 각각에서 이것을 어떻게 설명할까? 두 설명은 같은 개수를 예측해야 할까?</div>
 
+<p class="note"><b>12/7 업로드 자료 대조:</b> Ch14 강의안 p.4는 §14.4 실험적 검증까지다. 아래 §14.5 Doppler는 기존 교재 기반 학습 내용이며 이번 업로드 자료에는 없고, 오늘 강의에서 진행되었다고 확인한 범위도 아니다. [[M1207.p4]]</p>
+
 <h4>14.4 실험적 검증 <span class="en">experimental verification</span></h4>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 1</span>뮤온 붕괴 — 두 관점, 한 결과 <b>(필수)</b></div>
 <ol>
-<li>설정: 2000 m 산 위에서 \(v=0.98c\) 뮤온을 \(N_0=1000\)개 센다. 정지계 반감기 \(t_{1/2}=1.52\,\mu\)s. 붕괴 법칙 \(N=N_0\,2^{-t/t_{1/2}}\).</li>
-<li><b>고전</b>: 비행 시간 \(2000/(0.98c)=6.8\,\mu\)s → \(N=1000\cdot2^{-4.47}\approx45\). 관측은 약 542 — 12배 차이.</li>
-<li><b>지상 관점(시간 팽창)</b>: \(\gamma=1/\sqrt{1-0.98^2}\approx5\). 뮤온 시계로는 \(6.8/5=1.36\,\mu\)s → \(N=1000\cdot2^{-0.895}\approx538\). ✓</li>
-<li><b>뮤온 관점(길이 수축)</b>: 반감기는 그대로 1.52 μs. 대신 산 높이가 \(2000/5=400\,\)m로 수축 → 걸리는 시간 \(400/(0.98c)=1.36\,\mu\)s → 똑같이 538 (Example 14.3).</li>
-<li>교훈: 한 계에서는 시간 팽창, 다른 계에서는 길이 수축. 해석은 달라도 <b>측정 가능한 예측(개수)</b>은 같다 — 상대성 원리의 본질.</li>
+<li>설정: 2000 m 산 위에서 \(v=0.98c\) 뮤온을 \(N_0=1000\)개 센다. 정지계 반감기 \(t_{1/2}=1.52\,\mu\)s. 붕괴 법칙의 시간은 뮤온의 <b>고유시간</b>이다: \(N(\tau)=N_0\exp[-(\ln2)\tau/t_{1/2}]=N_0\,2^{-\tau/t_{1/2}}\). [[M1207.p4]]</li>
+<li><b>고전</b>: 비행 시간 \(2000/(0.98c)=6.8\,\mu\)s → \(N=1000\cdot2^{-4.47}\approx45\). 강의안이 인용한 교재의 관측 예시는 약 542개로, 고전 추정치와 약 12배 차이다.</li>
+<li><b>지상 관점(시간 팽창)</b>: \(\gamma=1/\sqrt{1-0.98^2}\approx5.025\). 뮤온 시계로는 \(\Delta\tau=(6.803/5.025)\,\mu\mathrm{s}\approx1.354\,\mu\mathrm{s}\) → \(N=1000\cdot2^{-1.354/1.52}\approx539\), 즉 약 540개다. 강의안의 \(1.35\,\mu\mathrm{s}\) 반올림을 쓰면 약 540개로 같다.</li>
+<li><b>뮤온 관점(길이 수축)</b>: 반감기는 그대로 1.52 μs. 대신 산 높이가 \(2000/5.025\simeq398\,\mathrm{m}\)로 수축 → 걸리는 시간 \(398/(0.98c)\simeq1.354\,\mu\mathrm{s}\) → 똑같이 약 540개다(Example 14.3).</li>
+<li>교훈: 한 계에서는 시간 팽창, 다른 계에서는 길이 수축. 해석은 달라도 <b>측정 가능한 예측(개수)</b>은 같다 — 상대성 원리의 본질. 이 계산은 뮤온이 비행 내내 같은 속도를 유지한다고 놓은 이상화된 규모 추정이다. 실제 실험의 속도 분포와 대기 중 에너지 손실까지 복원한 계산은 아니다. [[M1207.p4]]</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>Hafele–Keating 원자시계 (1972) — 규모 추정</div>
 <ol>
 <li>지구 자전·중력 효과를 무시한 계산: 둘레 \(4\times10^7\,\)m, 제트기 300 m/s → \(T_0\approx1.33\times10^5\,\)s(약 37시간).</li>
-<li>\(\Delta T=T_0(1-\sqrt{1-\beta^2})\approx\tfrac12\beta^2T_0\). \(\beta=10^{-6}\) → \(\Delta T\approx\tfrac12\cdot10^{-12}\cdot1.33\times10^5\approx66\,\)ns. 측정 오차보다 크다.</li>
-<li>실제 결과(ns): 동쪽 예측 \(-40\pm23\), 관측 \(-59\pm10\); 서쪽 예측 \(275\pm21\), 관측 \(273\pm7\). 동서 비대칭은 지구 자전(지구 중심 관성계에서 동쪽 비행기가 더 빠름), 전체 양(+) 이동은 중력(일반상대론) 효과.</li>
-<li>주의: "움직이는 시계가 느리다" = 움직인 시계는 <b>틱 수가 적다</b> → 읽는 시간(초)이 더 작다.</li>
+<li>\(\Delta T=T_0(1-\sqrt{1-\beta^2})\approx\tfrac12\beta^2T_0\). \(\beta=10^{-6}\) → \(\Delta T\approx\tfrac12\cdot10^{-12}\cdot1.33\times10^5\approx66.5\,\)ns. 이 양은 지상 기준 경과시간에서 비행 시계의 경과시간을 뺀 <b>지연량</b>이므로 양수이다. 아래 표의 부호는 반대로 비행 시계 − 지상 시계다.</li>
+<li>실제 결과(ns): 동쪽 예측 \(-40\pm23\), 관측 \(-59\pm10\); 서쪽 예측 \(275\pm21\), 관측 \(273\pm7\). 자전 때문에 동·서 비행의 지구 중심 관성계 속도가 다르며, 고도 차에 의한 중력 시간변화도 함께 들어간다. 따라서 앞의 단순한 66.5 ns 추정만으로 표의 값과 부호를 예측하면 안 된다. 실제 항공기 실험은 특수·일반상대론 보정을 함께 검증한다. [[M1207.p4]]</li>
+<li>주의: "움직이는 시계가 느리다" = 움직인 시계는 <b>틱 수가 적다</b> → 동일한 비교 조건에서 축적된 고유시간이 더 작다는 뜻이다. 시계 장치의 결함이 아니라 서로 다른 세계선을 따라 경과한 고유시간의 차이이다. [[M1207.p4]]</li>
 </ol></div>
 
 <h4>14.5 상대론적 Doppler 효과 <span class="en">relativistic Doppler effect</span></h4>
@@ -51,4 +53,4 @@
 
 <div class="qz" data-q="u41-2"><div class="qq">어떤 퀘이사의 Hα선(656 nm)이 1312 nm로 관측되었다. 특수상대론 Doppler만으로 해석한 후퇴 속도는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\lambda/\lambda_0=2=\sqrt{(1+\beta_r)/(1-\beta_r)}\) (\(\beta_r\) = 후퇴 속도/c) → \(4(1-\beta_r)=1+\beta_r\) → \(\beta_r=0.6\). (고전식 \(\lambda/\lambda_0=1+\beta\)라면 \(\beta=1\)이 되어 말이 안 된다. 실제 우주론적 적색편이는 공간 팽창으로 해석해야 한다.)</p></div></div>
 
-<div class="qz" data-q="u41-3"><div class="qq">뮤온 반감기 1.5 μs, \(v=0.999c\). 지구 관측자가 재는 반감기는? (문제 14-13)</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\gamma=1/\sqrt{1-0.998}=1/\sqrt{0.001999}\approx22.4\). 반감기 \(\approx22.4\times1.5\approx33.5\,\mu\)s.</p></div></div>
+<div class="qz" data-q="u41-3"><div class="qq">뮤온 반감기 1.5 μs, \(v=0.999c\). 지구 관측자가 재는 반감기는? (문제 14-13)</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\gamma=1/\sqrt{1-0.999^2}=1/\sqrt{0.001999}\approx22.4\). 반감기 \(\approx22.4\times1.5\approx33.5\,\mu\)s.</p></div></div>
