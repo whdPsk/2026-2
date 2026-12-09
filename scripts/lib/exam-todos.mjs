@@ -1,20 +1,20 @@
 // Source-based exam checklist. Dates below identify materials, not study slots.
 const config = {
   advmech: {
-    first: 23, preview: 35,
-    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['dm1116'], ['dm1123'], ['dm1125'], ['m1130'], ['m1207']],
+    first: 23, preview: 43,
+    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['dm1116'], ['dm1123'], ['dm1125'], ['m1130'], ['m1207'], ['dm1207'], ['dm1209'], ['m1209']],
     homework: [['HW3', '2026-11-24']],
     goal: '가정과 좌표를 적고 운동방정식부터 결과까지 백지 유도. 경계조건·초기조건을 바꾼 문제를 다시 풀고 오류를 메모한다.',
   },
   emwaves: {
-    first: 20, preview: 29,
-    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202'], ['de1207']],
+    first: 20, preview: Infinity,
+    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202'], ['de1207'], ['de1209'], ['hn1209']],
     homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30'], ['eh1202', '2026-12-02'], ['eh1207', '2026-12-07']],
-    goal: '가정·근사·좌표계를 먼저 쓰고 시작 식부터 마지막 식까지 유도한다. 해당 단원 예제를 답 없이 풀고 차원·극한·물리적 의미를 확인한다. 중간고사 복기는 출제 방식만 참고한다.',
+    goal: '가정·근사·좌표계를 먼저 쓰고 시작 식부터 마지막 식까지 유도한다. 해당 단원 예제를 답 없이 풀고 차원·극한·물리적 의미를 확인한다. 12/9 공지에 따라 중간고사 실제 문제 1문제 재출제도 대비한다(문항 미공개).',
   },
   astro1: {
-    first: 22, preview: 34,
-    lectures: [['1022'], ['a15', 'da1029'], ['a16', 'da1103'], ['a17'], ['a18', 'da1110'], ['a19'], ['da1117', 'a20'], ['a21'], ['da1124', 'a22'], ['da1126', 'a23'], ['da1201', 'a24'], ['da1203', 'a25']],
+    first: 22, preview: Infinity,
+    lectures: [['1022'], ['a15', 'da1029'], ['a16', 'da1103'], ['a17'], ['a18', 'da1110'], ['a19'], ['da1117', 'a20'], ['a21'], ['da1124', 'a22'], ['da1126', 'a23'], ['da1201', 'a24'], ['da1203', 'a25'], ['da1208', 'a26']],
     homework: [['HW5', '2026-11-10'], ['HW6', '2026-11-19'], ['HW7', '2026-12-01']],
     goal: '가정과 지배방정식을 적고 핵심 유도·극한·안정 조건을 설명한다. 사이트 예제의 조건을 바꿔 계산하고 물리적 해석까지 쓴다.',
   },
@@ -39,17 +39,31 @@ export function buildExamTodos(courses) {
       return l;
     };
     for (const u of d.units.filter((u) => Number(u.id.slice(1)) >= c.first)) {
-      const partialEM = slug === 'emwaves' && ['u29', 'u30'].includes(u.id);
+      const partialEM = slug === 'emwaves' && u.id === 'u30';
+      const optional = slug === 'advmech' && Number(u.ch) < 12;
+      const videoPending = slug === 'advmech' && ['u35', 'u36', 'u37'].includes(u.id);
       const planned = Number(u.id.slice(1)) >= c.preview;
       const examples = slug === 'mechexp' ? [] : d.examples.filter((e) => e.unit === u.id);
       add(`unit:${u.id}`, {
-        category: '교재·사이트 노트', units: [u.id],
-        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${slug === 'astro1' && u.id === 'u34' ? ' [일부 진행·후속 예습]' : partialEM ? ' [일부 진행·후속 예습]' : planned ? ' [예정 범위]' : ''}`,
-        reading: slug === 'astro1' && u.id === 'u34' ? '12/3 유체 비리얼·질량 추정·균일 등온구 안정성까지 · Lecture25 전체 · 조석은 12/8 예습' : partialEM ? '12/7 장 텐서 구성·4전류·게이지 변환 확인. Maxwell·Lorentz 힘의 공변식 전체 전개와 U30 나머지는 보충·예습' : planned ? '기말 계획상 범위 · 실제 강의 완료 미확인' : '',
+        category: optional ? '선택 연결 복습' : '교재·사이트 노트', units: [u.id],
+        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${optional ? ' [Ch.12 이전·선택]' : videoPending ? ' [영상 전체 대조 대기]' : partialEM ? ' [강의 핵심+교재 보충]' : planned ? ' [예정 범위]' : ''}`,
+        reading: optional ? '12/7 확정 범위는 Ch.12부터. 이 항목은 기존 기록 보존용 선택 연결 복습' : videoPending ? '교재 Ch.13 · Wave2·3 실제 영상 전체 대조 미완료. 12/7 파동묶음 정정은 U38과 별도 녹음 참조' : slug === 'astro1' && u.id === 'u34' ? 'Lecture24 PDF p.7–13 + Lecture25 전9쪽 + Lecture26 전3쪽 · 12/1·3·8 실제 수업 · 조석 근사의 계수 구분' : partialEM ? '최신 기말필기 p.7 우상(12/7) · Aμ·Lorenz 조건·게이지 불변. 상세 지연해는 교재 보충' : slug === 'emwaves' && u.id === 'u29' ? '최신 기말필기 p.7–8(12/7·9) · 4전류·F/G·Maxwell 4식·Minkowski 힘 성분 전개' : planned ? '12/9 Ch.14 개정안 p.8–9 및 이후 교재 · 실제 강의 완료 미확인' : '',
         details: `${c.goal}${planned ? ' 현재 단원 전체의 강의 완료로 체크하지 않은 예정 단원이다. 추후 진도·시험 공지에 따라 범위를 확인한다.' : ''}${examples.length ? ' 연결 예제: ' + examples.map((e) => e.num).join(', ') + '.' : ''}`,
         sources: examples.map((e) => link('examples', e.num, `예제 ${e.num} · ${clean(e.title)}`)),
       });
     }
+    if (slug === 'emwaves') add('notice:en1209:midterm', {
+      category: '공지에 따른 시험 대비', title: '중간고사 실제 문제 재풀이 · 기말에 1문제 출제',
+      reading: '12/9 eTL 「몇 가지 안내」 · 중간고사 실제 문항 또는 본인 복기',
+      details: '어떤 문항인지는 미공개다. 실제 문제를 확인해 풀이를 가리고 재현하고, 기억이 불확실한 복기는 표시한다. 기존 중간 범위 전체를 새 기말 범위로 확대하지 않는다.',
+      sources: [link('lecture', 'en1209', '12/9 기말 공지')],
+    });
+    if (slug === 'advmech') add('notice:dm1209:last-hw', {
+      category: '게시 확인 필요', title: '마지막 숙제 게시 확인 · 두 단원 문항 공개 대기',
+      reading: '12/9 강의 00:02–00:50 · eTL 과제 게시 대기',
+      details: '교수는 두 단원 약6문항, 시험 날/시험 시간까지 제출 예정이라고 안내했다. 점검 당시 번호·문항·정확한 마감은 미게시이므로 임의 문항을 배치하지 않았다. 게시 후 지정 문제를 확인한다.',
+      sources: [link('lecture', 'dm1209', '12/9 수업 안내')],
+    });
     for (const ids of c.lectures) {
       const ls = ids.map(findLecture), first = ls[0];
       const title = clean(first.title).replace(/^\d{1,2}\/\d{1,2}\s*/, '');

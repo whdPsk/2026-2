@@ -620,5 +620,19 @@
     "kind": "notice",
     "date": "2026-12-03",
     "url": "https://myetl.snu.ac.kr/courses/305248/discussion_topics/409027"
+  },
+  "A26": {
+    "title": "Lecture26 · 조석력과 비리얼 평형",
+    "short": "A26",
+    "kind": "pdf",
+    "date": "2026-12-08",
+    "url": "https://myetl.snu.ac.kr/courses/305248/modules/items/1731992"
+  },
+  "DA1208": {
+    "title": "12/8 종강 · 외부 조석장 속 구름 평형",
+    "short": "DA1208",
+    "kind": "transcript",
+    "date": "2026-12-08",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/iSQTPK5I8POfalcf?fileMetaId=7955817b-7b54-4db9-be5a-bc621857247d"
   }
 }

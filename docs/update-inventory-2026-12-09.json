@@ -1,0 +1,1667 @@
+{
+  "checkedAt": "2026-12-09T14:45:00+09:00",
+  "folders": {
+    "em": [
+      {
+        "id": "1kAG7TbuGu4J-aNVzorioF9m-5d0zm9VA",
+        "title": "기말필기.pdf",
+        "modified": "2026-12-09T05:34:34.415Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1kAG7TbuGu4J-aNVzorioF9m-5d0zm9VA/view?usp=drivesdk",
+        "status": "반영",
+        "location": "HN1209 · U20–30 · 8쪽 시각 대조"
+      },
+      {
+        "id": "1WXRer0OgSaIPAnaSr-d6c0XFAykqGOfK",
+        "title": "전자기파와 광학 연습",
+        "modified": "2026-11-07T12:53:37.773Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1WXRer0OgSaIPAnaSr-d6c0XFAykqGOfK",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1mQppzSfVeV4rtTv8Xhp-aZFHhBbl9C9d",
+        "title": "기출",
+        "modified": "2026-10-27T08:12:00.908Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1mQppzSfVeV4rtTv8Xhp-aZFHhBbl9C9d",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1cqPGVLFN3NR-r2ZopjhSe6fnQ5faVbSh",
+        "title": "HW",
+        "modified": "2026-09-05T22:33:44.706Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1cqPGVLFN3NR-r2ZopjhSe6fnQ5faVbSh",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1iNtmw-gdkvwqRUMvBTodS4HqfRTYTViQ",
+        "title": "guide.html",
+        "modified": "2026-09-05T22:06:19.923Z",
+        "mime": "text/html",
+        "url": "https://drive.google.com/file/d/1iNtmw-gdkvwqRUMvBTodS4HqfRTYTViQ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1r3y8oK32h6NSYE6eWrO4UnMKT3TcKBs1",
+        "title": "전자기파와광학_2026년2학기.pdf",
+        "modified": "2026-09-05T21:45:48.352Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1r3y8oK32h6NSYE6eWrO4UnMKT3TcKBs1/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1K9BHmSKsFmtI_F4aCmu3kEJRnc_1Uyiw",
+        "title": "Introduction to Electrodynamics, Fourth Edition (David J. Griffiths) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+        "modified": "2026-04-07T09:04:32.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1K9BHmSKsFmtI_F4aCmu3kEJRnc_1Uyiw/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Y5KxDmQyWGaOt0lJZN2kcJ6r-6H92SwU",
+        "title": "Introduction to Electrodynamics 5th Edition (Griffiths David J.).pdf",
+        "modified": "2026-03-23T18:45:40.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Y5KxDmQyWGaOt0lJZN2kcJ6r-6H92SwU/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1dpaaErPEaJgFgZfhfsRLW3Veaa0Nwudo",
+        "title": "Instructor's Solution Manual_Introduction to Electrodynamics_4th Edition.pdf",
+        "modified": "2026-03-04T13:00:35.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1dpaaErPEaJgFgZfhfsRLW3Veaa0Nwudo/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "emhw": [
+      {
+        "id": "19vqbfZp32EexC8i36537tsX8DQ7UunjM",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-12-08T13:09:34.810Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/19vqbfZp32EexC8i36537tsX8DQ7UunjM/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1aGBxC-RZ7XtLSwTVN1kXDTQyd4v1UDtW",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-12-06T13:47:06.046Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1aGBxC-RZ7XtLSwTVN1kXDTQyd4v1UDtW/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "10Ectv2KPy5_mzLsbOI1VfTCmzIS7-yro",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-12-01T10:23:57.383Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/10Ectv2KPy5_mzLsbOI1VfTCmzIS7-yro/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1e107o-rfKLRB3vRnQ0IbDi0rJgekXBS4",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-29T12:49:41.861Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1e107o-rfKLRB3vRnQ0IbDi0rJgekXBS4/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "128jwdZtGoJxHGIXesLxHOdMz0HPYi0_p",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-24T13:40:29.799Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/128jwdZtGoJxHGIXesLxHOdMz0HPYi0_p/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1JDbr23KDmMRTqf2KfFTrHCzU4d_oqFd1",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-22T13:33:17.618Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1JDbr23KDmMRTqf2KfFTrHCzU4d_oqFd1/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1gTjl86nnKwfcqPnxWq1PXcW14ID24FRZ",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-17T10:37:22.195Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1gTjl86nnKwfcqPnxWq1PXcW14ID24FRZ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1vdLk6H8woiEB5KWzzHQoXPIHqOPSh31R",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-15T13:22:52.589Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1vdLk6H8woiEB5KWzzHQoXPIHqOPSh31R/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1cND8vUZpWlLTgiEp1MgymDgeUHimmw7_",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-08T13:10:39.964Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1cND8vUZpWlLTgiEp1MgymDgeUHimmw7_/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1EzlhkRpop8KEcYWXWNeewpqwTxpKs5af",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-03T08:08:07.034Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1EzlhkRpop8KEcYWXWNeewpqwTxpKs5af/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1NZMoHaUmvoEbH4posWoEBPKnk9B2ZskR",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-25T07:58:42.297Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1NZMoHaUmvoEbH4posWoEBPKnk9B2ZskR/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1pDjOp9QFyWoZa8yKxcCj0kVY-lfTwpaZ",
+        "title": "모범답안",
+        "modified": "2026-10-24T07:45:55.757Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1pDjOp9QFyWoZa8yKxcCj0kVY-lfTwpaZ",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Su6bwiZRKgoG-7kmfn_ZZe3ByjGnq1Gq",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-20T14:24:16.937Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Su6bwiZRKgoG-7kmfn_ZZe3ByjGnq1Gq/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "12Oddy3576u93y_Xh-pbCaKw_v3hAO3S7",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-18T10:30:13.533Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/12Oddy3576u93y_Xh-pbCaKw_v3hAO3S7/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1n-2zqSBYAUNzM5RE6HBXcvCPWZB4gyLX",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-13T13:48:04.605Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1n-2zqSBYAUNzM5RE6HBXcvCPWZB4gyLX/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1qeOlPAu6w4wKPcKA2uCgFSGmDYbmIfdE",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-11T08:52:08.195Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1qeOlPAu6w4wKPcKA2uCgFSGmDYbmIfdE/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1NpJi0IU3qg-2U2FTatDha7cbOP7CZvWj",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-06T13:12:59.370Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1NpJi0IU3qg-2U2FTatDha7cbOP7CZvWj/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1c3Pi_Kp7Oj4roX10NGDYUlb10YzSXsj-",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-29T11:28:11.255Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1c3Pi_Kp7Oj4roX10NGDYUlb10YzSXsj-/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1MWGVCz10rambf1YFb7oXgiVIsYQ1XOaH",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-27T12:52:31.790Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1MWGVCz10rambf1YFb7oXgiVIsYQ1XOaH/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1hExuFJ1VrEDVpVI4tfyG0qSxkw5ARXAi",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-22T14:23:42.328Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1hExuFJ1VrEDVpVI4tfyG0qSxkw5ARXAi/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "19iokc27FIJQjR1MOHbAbWzaJDiJaSGmm",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-20T12:59:31.562Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/19iokc27FIJQjR1MOHbAbWzaJDiJaSGmm/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1ttgobzjApx3oNEuRmwuhxS7gyQA7wfEd",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-15T09:02:23.780Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1ttgobzjApx3oNEuRmwuhxS7gyQA7wfEd/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1IbFDwHY6Kc0AYQ8lJ1VoCUpJ4HX5Q-za",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-13T12:28:46.002Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1IbFDwHY6Kc0AYQ8lJ1VoCUpJ4HX5Q-za/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1tRVeU2EQqK_WYXuW_pFLGE7O4dX6Yt6h",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-08T12:58:17.841Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1tRVeU2EQqK_WYXuW_pFLGE7O4dX6Yt6h/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1cQ7o0EwgLLSqVawAyB__seJ0WGKMTEqu",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-05T22:34:02.552Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1cQ7o0EwgLLSqVawAyB__seJ0WGKMTEqu/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "astroPPT": [
+      {
+        "id": "1jRl2NAuuZOPHvJ_B1egfLhEuI-iAncu6",
+        "title": "Lecture26_VirialTheorem.pdf",
+        "modified": "2026-12-08T04:49:03.718Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jRl2NAuuZOPHvJ_B1egfLhEuI-iAncu6/view?usp=drivesdk",
+        "status": "반영",
+        "location": "A26 · U34 · 3쪽6슬라이드 시각 대조"
+      },
+      {
+        "id": "1jsW6F2s3OZUWkHT5JkQW7qEmKYFTUhSs",
+        "title": "Lecture25_VirialTheorem.pdf",
+        "modified": "2026-12-03T03:38:29.518Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jsW6F2s3OZUWkHT5JkQW7qEmKYFTUhSs/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1YB_9R_IYitVOk-cEVcZbFAGIhOXg4U9R",
+        "title": "Lecture24_SNR_VirialTheorem.pdf",
+        "modified": "2026-12-01T05:14:31.012Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1YB_9R_IYitVOk-cEVcZbFAGIhOXg4U9R/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "11wj3ryg8sRLIlAIG0zuzR1FjRhi65J_P",
+        "title": "Lecture23_SNR.pdf",
+        "modified": "2026-11-27T02:12:19.527Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/11wj3ryg8sRLIlAIG0zuzR1FjRhi65J_P/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1ZAKrsoOR5VuVYjx3tvPJV_9qD66i7acx",
+        "title": "Lecture22_GravInstability.pdf",
+        "modified": "2026-11-24T05:03:54.992Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1ZAKrsoOR5VuVYjx3tvPJV_9qD66i7acx/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1XXhoYkSGxANG4ynuTRj8y9SJhqCidgtM",
+        "title": "Lecture21_HD_GravInstability.pdf",
+        "modified": "2026-11-23T02:14:35.443Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1XXhoYkSGxANG4ynuTRj8y9SJhqCidgtM/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "14jqbluBhUKgR8_Mxy8CUgpyku73n5kVM",
+        "title": "Lecture20_Shocks_HDInstabilities.pdf",
+        "modified": "2026-11-17T04:47:36.089Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/14jqbluBhUKgR8_Mxy8CUgpyku73n5kVM/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1KDSx8S8XXNcsBI-X1_gNIAjsNBilA-7F",
+        "title": "Lecture19_HDShocks.pdf",
+        "modified": "2026-11-15T13:24:12.440Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1KDSx8S8XXNcsBI-X1_gNIAjsNBilA-7F/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1ixyfRki-EWR1mD8GVCyphKuxx8jNEFf6",
+        "title": "Lecture18_HDWaves.pdf",
+        "modified": "2026-11-10T04:57:54.246Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1ixyfRki-EWR1mD8GVCyphKuxx8jNEFf6/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1LPe5UnDjWxCPbXm1ZXOojh-i2J7ahGI2",
+        "title": "Lecture17_HSE.pdf",
+        "modified": "2026-11-05T04:37:23.853Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1LPe5UnDjWxCPbXm1ZXOojh-i2J7ahGI2/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1vgNTqBj4x_wDdzcuba076YU0yxOrhNd4",
+        "title": "Lecture16_HSE.pdf",
+        "modified": "2026-11-05T04:37:05.056Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1vgNTqBj4x_wDdzcuba076YU0yxOrhNd4/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1XS6XwlkUjAizNtRuSLf07Umr_ujHdmGw",
+        "title": "Lecture15_HDEquations_HSE.pdf",
+        "modified": "2026-10-29T03:35:04.814Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1XS6XwlkUjAizNtRuSLf07Umr_ujHdmGw/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1plCbuHGKy4rN0tmtAQBmgdH4pfwYaGuZ",
+        "title": "Lecture14_HDEquations.pdf",
+        "modified": "2026-10-22T04:56:32.445Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1plCbuHGKy4rN0tmtAQBmgdH4pfwYaGuZ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1PipkYSt2rB6WH4oFybzgcRn_FrqBvrH3",
+        "title": "Lecture13_FaradayRotation.pdf",
+        "modified": "2026-10-20T04:30:35.135Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1PipkYSt2rB6WH4oFybzgcRn_FrqBvrH3/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1rxGGD_o5EY5ttcA7ygn0KPyTfFojSWA8",
+        "title": "Lecture12_PlasmaEffects_FlippedLearning.pdf",
+        "modified": "2026-10-13T10:47:05.500Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1rxGGD_o5EY5ttcA7ygn0KPyTfFojSWA8/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1xajWzGRMQHr1rCxkeHCDtijc_Wc3UEMj",
+        "title": "Lecture10_Synchro_Compton_FlippedLearning.pdf",
+        "modified": "2026-10-13T10:47:02.848Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1xajWzGRMQHr1rCxkeHCDtijc_Wc3UEMj/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "15WjbrPGCEZCxKks2YKzSiP8JOpTj89uR",
+        "title": "Lecture11_FlippedLearning.pdf",
+        "modified": "2026-10-13T10:46:55.697Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/15WjbrPGCEZCxKks2YKzSiP8JOpTj89uR/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1lD7r2zX1ay7x3be01qbRovyDT9jmk0GW",
+        "title": "Lecture11_Compton_FlippedLearning.pdf",
+        "modified": "2026-10-08T04:43:23.985Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1lD7r2zX1ay7x3be01qbRovyDT9jmk0GW/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1iogritDv2V9LoBdCVZWgTsfhFopBWL3t",
+        "title": "Lecture09_Synchrotron_FlippedLearning.pdf",
+        "modified": "2026-10-01T09:13:38.044Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1iogritDv2V9LoBdCVZWgTsfhFopBWL3t/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "11CnmhTaodYbqr1xqbrLneBvcsfl9c1MX",
+        "title": "Lecture08_Bremsstrahlung_FlippedLearning.pdf",
+        "modified": "2026-09-30T00:10:47.024Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/11CnmhTaodYbqr1xqbrLneBvcsfl9c1MX/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1dkTArTElJftYuWGHJdTUN8_EekVby0IC",
+        "title": "Lecture07_MovingCharges_Bremsstrahlung_FlippedLearning.pdf",
+        "modified": "2026-09-26T06:09:46.991Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1dkTArTElJftYuWGHJdTUN8_EekVby0IC/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "193_66wKxjQe2Sk7uzRM0aZJLqXwkji3E",
+        "title": "Lecture06_MovingCharges_FlippedLearning.pdf",
+        "modified": "2026-09-26T06:09:30.948Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/193_66wKxjQe2Sk7uzRM0aZJLqXwkji3E/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1fubk_xzIoxQ4TwtXZccMriK1-Uo8E_77",
+        "title": "Lecture05_EMWaves_FlippedLearning.pdf",
+        "modified": "2026-09-16T05:05:31.902Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1fubk_xzIoxQ4TwtXZccMriK1-Uo8E_77/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1O3OXvDeu-FHZliMc9HTbHUA3KMmeReSD",
+        "title": "Lecture04_LineRadiation_FlippedLearning.pdf",
+        "modified": "2026-09-16T05:05:16.567Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1O3OXvDeu-FHZliMc9HTbHUA3KMmeReSD/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1E3-KLxdHuL9rfDaSWLjhW7wQU8KwmeTJ",
+        "title": "Lecture03_Radiation_FlippedLearning.pdf",
+        "modified": "2026-09-08T16:40:06.653Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1E3-KLxdHuL9rfDaSWLjhW7wQU8KwmeTJ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1gPGLOHRbmOkz3DM_AEOMZW4xXfqxUepY",
+        "title": "Lecture02_FlippedLearning.pdf",
+        "modified": "2026-09-06T03:45:20.125Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1gPGLOHRbmOkz3DM_AEOMZW4xXfqxUepY/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1LAAzQHDUNC5YArQZmeAELe2TPmzbyvup",
+        "title": "Lecture01_Radiation Basics.pdf",
+        "modified": "2026-09-06T01:02:35.456Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1LAAzQHDUNC5YArQZmeAELe2TPmzbyvup/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1m5qAFtVqV_GCGjzBEfkVdo6zGqw3Oqlg",
+        "title": "Lecture00_Introduction.pdf",
+        "modified": "2026-09-06T01:01:39.625Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1m5qAFtVqV_GCGjzBEfkVdo6zGqw3Oqlg/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "astroSTT": [
+      {
+        "id": "10PuDaEVKWwgstzVo8dTkSURuo5Dhrzho",
+        "title": "[천체물리학개론1]2026-09-29.txt",
+        "modified": "2026-12-09T02:56:11.051Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/10PuDaEVKWwgstzVo8dTkSURuo5Dhrzho/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1qgFktVZkeAYCSn2GGRqOWyjD8iOe0AYp",
+        "title": "[천체물리학개론1]2026-10-01.txt",
+        "modified": "2026-12-09T02:56:05.361Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1qgFktVZkeAYCSn2GGRqOWyjD8iOe0AYp/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1aklip626FmWn7P4K-UR4Jcq36oY30DvX",
+        "title": "[천체물리학개론1]2026-10-01 17. 단일 전자에 의한 복사.txt",
+        "modified": "2026-12-09T02:55:58.833Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1aklip626FmWn7P4K-UR4Jcq36oY30DvX/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1oWkEx29zMlgpTGa4iiYo4Sc9_-OamAQF",
+        "title": "[천체물리학개론1]2026-10-01 18. 제동복사 파워.txt",
+        "modified": "2026-12-09T02:55:50.620Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1oWkEx29zMlgpTGa4iiYo4Sc9_-OamAQF/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1vz-mnBAe_eetMZwSWcbOA-Ra7hsDImiI",
+        "title": "[천체물리학개론1]2026-10-01 19. 나선운동.txt",
+        "modified": "2026-12-09T02:55:43.482Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1vz-mnBAe_eetMZwSWcbOA-Ra7hsDImiI/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1lkp3qSIGck0B_jZSyWkp4LLP04J8mdJ-",
+        "title": "[천체물리학개론1]2026-10-01 20. 단일 전자의 파워.txt",
+        "modified": "2026-12-09T02:55:36.392Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1lkp3qSIGck0B_jZSyWkp4LLP04J8mdJ-/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1nEROqdzo7Ua_TBphOxn1giwSxuYnz3Lk",
+        "title": "[천체물리학개론1]2026-10-06 21. 복사스펙트럼.txt",
+        "modified": "2026-12-09T02:55:28.720Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1nEROqdzo7Ua_TBphOxn1giwSxuYnz3Lk/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1NEBeFXrf5CYUEz44C6YwIm-bTg4Fau24",
+        "title": "[천체물리학개론1]2026-10-06 22. 컴프톤 산란.txt",
+        "modified": "2026-12-09T02:55:21.141Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1NEBeFXrf5CYUEz44C6YwIm-bTg4Fau24/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1OF1BrygeX7oo1SJSOU7E608pFvI6d-Mv",
+        "title": "[천체물리학개론1]2026-10-06.txt",
+        "modified": "2026-12-09T02:55:13.612Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1OF1BrygeX7oo1SJSOU7E608pFvI6d-Mv/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1C0SWUFaE-sNLs0kdOZtc72CRupj4ofWI",
+        "title": "[천체물리학개론1]2026-10-08 23. 역컴프톤 진동수 변화.txt",
+        "modified": "2026-12-09T02:55:06.760Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1C0SWUFaE-sNLs0kdOZtc72CRupj4ofWI/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1A8p9EJAWHx23cWa-6Tr_cFL97tA8Ls4S",
+        "title": "[천체물리학개론1]2026-10-08 24. 역컴프톤 파워.txt",
+        "modified": "2026-12-09T02:54:59.494Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1A8p9EJAWHx23cWa-6Tr_cFL97tA8Ls4S/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1mwAPl2nexyDpmAj6gtcrU-1VlZI36y_C",
+        "title": "[천체물리학개론1]2026-10-08.txt",
+        "modified": "2026-12-09T02:54:51.741Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1mwAPl2nexyDpmAj6gtcrU-1VlZI36y_C/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "17Zx4_6rHngfIDDOFuiXIG925DCTLxpM4",
+        "title": "[천체물리학개론1]2026-10-12.txt",
+        "modified": "2026-12-09T02:54:44.527Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/17Zx4_6rHngfIDDOFuiXIG925DCTLxpM4/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1XKVw8-OdSUxKj-hYPlcIgD7cgyMdqUor",
+        "title": "[천체물리학개론1]2026-10-13 25. 플라즈마 진동.txt",
+        "modified": "2026-12-09T02:54:37.678Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1XKVw8-OdSUxKj-hYPlcIgD7cgyMdqUor/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1j8Z2fENDP9ac3Jwqr9fbUkpqYDCOorJq",
+        "title": "[천체물리학개론1]2026-10-13 26. 분산관계식.txt",
+        "modified": "2026-12-09T02:54:24.036Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1j8Z2fENDP9ac3Jwqr9fbUkpqYDCOorJq/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "13Ow8e_xpntB36vEwtcApzyFVYMDaIH03",
+        "title": "[천체물리학개론1]2026-10-13 27. 분산측도.txt",
+        "modified": "2026-12-09T02:54:16.687Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/13Ow8e_xpntB36vEwtcApzyFVYMDaIH03/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1Ie38U7C-udkWYez9ksyOewSen8aeTIBR",
+        "title": "[천체물리학개론1]2026-10-13.txt",
+        "modified": "2026-12-09T02:54:12.053Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1Ie38U7C-udkWYez9ksyOewSen8aeTIBR/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1niSOX3Dw_fN07vvTJ818mFl9Y_Lki0BT",
+        "title": "[천체물리학개론1]2026-10-20.txt",
+        "modified": "2026-12-09T02:54:05.757Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1niSOX3Dw_fN07vvTJ818mFl9Y_Lki0BT/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1AwvtIb8Bz7tg7dR7rJSP8g9hR0kkwoFj",
+        "title": "[천체물리학개론1]2026-10-22.txt",
+        "modified": "2026-12-09T02:53:57.549Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1AwvtIb8Bz7tg7dR7rJSP8g9hR0kkwoFj/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1Q9g718GoLha7N2gnJMn99tYdPnQj4kIE",
+        "title": "[천체물리학개론1]2026-10-29.txt",
+        "modified": "2026-12-09T02:53:51.563Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1Q9g718GoLha7N2gnJMn99tYdPnQj4kIE/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "17ETKgr6ZEC_e0kJrfHoXHA6c6Wm8c9Ym",
+        "title": "[천체물리학개론1]2026-11-03.txt",
+        "modified": "2026-12-09T02:53:46.144Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/17ETKgr6ZEC_e0kJrfHoXHA6c6Wm8c9Ym/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1o4hgD8mttwNdtNvYq1Mcq58lyys5SZ1C",
+        "title": "[천체물리학개론1]2026-11-10.txt",
+        "modified": "2026-12-09T02:53:24.440Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1o4hgD8mttwNdtNvYq1Mcq58lyys5SZ1C/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1kyMg144e-OaehnhclTAmd-jC6UAyYba3",
+        "title": "[천체물리학개론1]2026-11-17.txt",
+        "modified": "2026-12-09T02:53:18.761Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1kyMg144e-OaehnhclTAmd-jC6UAyYba3/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1HeK9DsMHhPD_7lFISk2I5NvZYwztZ4Vp",
+        "title": "[천체물리학개론1]2026-11-24.txt",
+        "modified": "2026-12-09T02:53:10.751Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1HeK9DsMHhPD_7lFISk2I5NvZYwztZ4Vp/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1iU8kDNMzz_ApI97ZUhGljZbfjlZOTjxC",
+        "title": "[천체물리학개론1]2026-11-26.txt",
+        "modified": "2026-12-09T02:53:02.361Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1iU8kDNMzz_ApI97ZUhGljZbfjlZOTjxC/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1kdQK05HtP3SVGp6foSM_nO1l8r3mKBhg",
+        "title": "[천체물리학개론1]2026-12-01.txt",
+        "modified": "2026-12-09T02:52:53.778Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1kdQK05HtP3SVGp6foSM_nO1l8r3mKBhg/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1XWHMKpRulYCp-0R_5t0hiTuBZQJgetv1",
+        "title": "[천체물리학개론1]2026-12-03.txt",
+        "modified": "2026-12-09T02:52:46.000Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1XWHMKpRulYCp-0R_5t0hiTuBZQJgetv1/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1D_KKPpw6NA9cjw-gZNWNCZxcCsqim1i-",
+        "title": "[천체물리학개론1]2026-12-08.txt",
+        "modified": "2026-12-09T02:52:37.956Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1D_KKPpw6NA9cjw-gZNWNCZxcCsqim1i-/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1MHCbY26Ao4HOyXlso5x4UjgSoDniUfxo",
+        "title": "[천체물리학개론1]2026-10-19.txt",
+        "modified": "2026-12-09T02:51:25.686Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1MHCbY26Ao4HOyXlso5x4UjgSoDniUfxo/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1oQi7sm8baixTwvRatHisL0ujZv6qBum4",
+        "title": "[천체물리학개론1]2026-09-22.txt",
+        "modified": "2026-12-09T02:50:30.675Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1oQi7sm8baixTwvRatHisL0ujZv6qBum4/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1RAuvHqD5vRnKA-j-OPnwy59n4iVuE_36",
+        "title": "[천체물리학개론1]2026-09-17.txt",
+        "modified": "2026-12-09T02:50:30.653Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1RAuvHqD5vRnKA-j-OPnwy59n4iVuE_36/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1HF7gfyUdjYxqa2cj-sgletGeDvPdNtdX",
+        "title": "[천체물리학개론1]2026-09-15.txt",
+        "modified": "2026-12-09T02:50:30.631Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1HF7gfyUdjYxqa2cj-sgletGeDvPdNtdX/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1dYRCjed0wJeDZjTxUAhPn840gY7UpD8Z",
+        "title": "[천체물리학개론1]2026-09-10.txt",
+        "modified": "2026-12-09T02:50:30.612Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1dYRCjed0wJeDZjTxUAhPn840gY7UpD8Z/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1dfjnZGiNFWL5CxWjgqlWurCKeJu6K2z2",
+        "title": "[천체물리학개론1]2026-09-08.txt",
+        "modified": "2026-12-09T02:50:30.592Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1dfjnZGiNFWL5CxWjgqlWurCKeJu6K2z2/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1Kdk5ivLTpPT15N5zVThsneIQb87Tdf1d",
+        "title": "[천체물리학개론1]2026-09-03.txt",
+        "modified": "2026-12-09T02:50:30.569Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1Kdk5ivLTpPT15N5zVThsneIQb87Tdf1d/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1DITEFSqjGP68P9Lcc9zYv8XIWWvA9orm",
+        "title": "[천체물리학개론1]2026-09-01.txt",
+        "modified": "2026-12-09T02:50:30.541Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1DITEFSqjGP68P9Lcc9zYv8XIWWvA9orm/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      }
+    ],
+    "advNotes": [
+      {
+        "id": "1FJUnpZhiJL33EcHIZkRv2frXzKv44oM7",
+        "title": "Lecture_Note_Chapter_14_20261209.pdf",
+        "modified": "2026-12-09T02:34:25.729Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1FJUnpZhiJL33EcHIZkRv2frXzKv44oM7/view?usp=drivesdk",
+        "status": "반영",
+        "location": "M1209 · U39–43 · 전9쪽 텍스트+p.9 시각 대조"
+      },
+      {
+        "id": "1hEqm87fp5zJyjc09zHSVIOXtov1lIAse",
+        "title": "Lecture_Note_Chapter_12_20261123 (Revised).pdf",
+        "modified": "2026-12-07T02:06:32.600Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1hEqm87fp5zJyjc09zHSVIOXtov1lIAse/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1r2eqljot5HBG3s489T2CWXeOtNO--c31",
+        "title": "Lecture_Note_Chapter_13_20261130.pdf",
+        "modified": "2026-12-07T02:01:41.025Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1r2eqljot5HBG3s489T2CWXeOtNO--c31/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1xOtCn2umbApKl7CQx-i0uAnEPFNjbrk7",
+        "title": "Lecture_Note_Chapter_14_20261207.pdf",
+        "modified": "2026-12-07T02:01:23.600Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1xOtCn2umbApKl7CQx-i0uAnEPFNjbrk7/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1QW-ISiKPOaSCmU6UszAAIwEtatP18MCK",
+        "title": "Lecture_Note_Chapter_13_20261125.pdf",
+        "modified": "2026-11-25T01:59:57.136Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1QW-ISiKPOaSCmU6UszAAIwEtatP18MCK/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1rJ8QUb3qrM1Jz_uRbYcg2l7aUCbJcRJf",
+        "title": "Lecture_Note_Chapter_12_20261116.pdf",
+        "modified": "2026-11-15T13:23:39.362Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1rJ8QUb3qrM1Jz_uRbYcg2l7aUCbJcRJf/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "18vSUJ0aN1CR66jGuU59gEmPXf1Ue1K0A",
+        "title": "Lecture_Note_Chapter_12_20261109.pdf",
+        "modified": "2026-11-11T07:25:38.833Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/18vSUJ0aN1CR66jGuU59gEmPXf1Ue1K0A/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1mAyzvsgBIrcysmEtWmmHvU0IHZN9-1ze",
+        "title": "Lecture_Note_Chapter_12_20261111.pdf",
+        "modified": "2026-11-11T07:25:23.012Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1mAyzvsgBIrcysmEtWmmHvU0IHZN9-1ze/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1O10FkAH-zOyuUZVUqflzjifPu_Bn57Wc",
+        "title": "Lecture_Note_Chapter_12_20261103.pdf",
+        "modified": "2026-11-05T04:37:47.914Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1O10FkAH-zOyuUZVUqflzjifPu_Bn57Wc/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1-IJ7gKS08GBOhYizx-Ap_YPkzfmslABE",
+        "title": "Lecture_Note_Chapter_11_20261102.pdf",
+        "modified": "2026-11-02T19:02:21.022Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1-IJ7gKS08GBOhYizx-Ap_YPkzfmslABE/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Divxjh-GDhFMQHcwDLU8bhKYinVT12xw",
+        "title": "Lecture_Note_Chapter_11_20261026.pdf",
+        "modified": "2026-10-26T02:53:58.096Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Divxjh-GDhFMQHcwDLU8bhKYinVT12xw/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1qp1GFOdCl5fg-TlN8WaRmuhItir9tooy",
+        "title": "Lecture_Note_Chapter_11_20261021.pdf",
+        "modified": "2026-10-21T02:02:56.267Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1qp1GFOdCl5fg-TlN8WaRmuhItir9tooy/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Jht3ydcV0DsGPykNUFxT8jblq-l7osgW",
+        "title": "Lecture_Note_Chapter_11_20261014.pdf",
+        "modified": "2026-10-14T02:01:19.552Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Jht3ydcV0DsGPykNUFxT8jblq-l7osgW/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1f5lQ6RSMBM4p6zUqPnb_kJzRvdhxwUlF",
+        "title": "Lecture_Note_Chapter_10_20261012.pdf",
+        "modified": "2026-10-14T02:00:54.843Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1f5lQ6RSMBM4p6zUqPnb_kJzRvdhxwUlF/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1WRnuJvT3wi90qIs6bajHH_9RncLOT6p3",
+        "title": "Lecture_Note_Chapter_10_20261007.pdf",
+        "modified": "2026-10-07T02:01:03.459Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1WRnuJvT3wi90qIs6bajHH_9RncLOT6p3/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1bdzN1-ifSUWDGwKjBVD5qFSjf5gOndtL",
+        "title": "Lecture_Note_Chapter_09_20260928.pdf",
+        "modified": "2026-09-29T07:53:25.502Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1bdzN1-ifSUWDGwKjBVD5qFSjf5gOndtL/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1yNSoxJTnnjSK5yqbmQtfX6MIa3mHr4v7",
+        "title": "Lecture_Note_Chapter_09_20260923.pdf",
+        "modified": "2026-09-29T07:53:18.735Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1yNSoxJTnnjSK5yqbmQtfX6MIa3mHr4v7/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "130bbNfa3CLkBpCi80XmasQhubqsoqoXY",
+        "title": "20260923 Inelastic Scattering.pdf",
+        "modified": "2026-09-29T07:53:13.668Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/130bbNfa3CLkBpCi80XmasQhubqsoqoXY/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1jegDpV_5P-s1vm6D84HDKJKtXg-6mfyv",
+        "title": "Lecture_Note_Chapter_09_20260909.pdf",
+        "modified": "2026-09-29T07:53:08.579Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jegDpV_5P-s1vm6D84HDKJKtXg-6mfyv/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1otqGKwhxNVqTJCYOjldzI6lx93A92kPE",
+        "title": "Lecture_Note_Chapter_09_20260907.pdf",
+        "modified": "2026-09-29T07:53:03.906Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1otqGKwhxNVqTJCYOjldzI6lx93A92kPE/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1HF-5tG3Gw42y_lp-HNKnF8xsitdwkv6B",
+        "title": "Course_Introduction_20260902.pdf",
+        "modified": "2026-09-29T07:52:45.357Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1HF-5tG3Gw42y_lp-HNKnF8xsitdwkv6B/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "advHW": [
+      {
+        "id": "1ZRJlGG4ZW0vxRkiNG9Dcq-VZwJkdgDAD",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-12-06T19:08:24.679Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1ZRJlGG4ZW0vxRkiNG9Dcq-VZwJkdgDAD/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "13gV5v1u8E6GUfsOKgasvqK-p7qyb5Mfm",
+        "title": "HW3_problems_full.pdf",
+        "modified": "2026-12-06T15:28:01.759Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/13gV5v1u8E6GUfsOKgasvqK-p7qyb5Mfm/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1hlvtDC0ZzE9qSCh1sl8dpKHLxjdD35EN",
+        "title": "HW3-1.pdf",
+        "modified": "2026-12-06T13:04:50.600Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1hlvtDC0ZzE9qSCh1sl8dpKHLxjdD35EN/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1zeZCrPsco4Val3PcmsO-ucqd-vVtg0kR",
+        "title": "HW1.pdf",
+        "modified": "2026-10-18T14:25:16.061Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1zeZCrPsco4Val3PcmsO-ucqd-vVtg0kR/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "advSTT": [
+      {
+        "id": "1jN9MQL60nfnDHax4MA-xqXo1LeOairjX",
+        "title": "[고급역학]2026-09-02.txt",
+        "modified": "2026-12-09T02:49:40.370Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1jN9MQL60nfnDHax4MA-xqXo1LeOairjX/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1909WXqKokaWMzXMc7y4hBGTXy6kN81ZF",
+        "title": "[고급역학]2026-09-07.txt",
+        "modified": "2026-12-09T02:49:40.360Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1909WXqKokaWMzXMc7y4hBGTXy6kN81ZF/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1z1I7rQn75bKD4FSX_Pd6BfhoJfvb5X-h",
+        "title": "[고급역학]2026-09-09.txt",
+        "modified": "2026-12-09T02:49:40.350Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1z1I7rQn75bKD4FSX_Pd6BfhoJfvb5X-h/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1vWCuO2cEFmD3HqQ4Dbq3WJpd4DjK6KOY",
+        "title": "[고급역학]2026-09-23.txt",
+        "modified": "2026-12-09T02:49:40.340Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1vWCuO2cEFmD3HqQ4Dbq3WJpd4DjK6KOY/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1FgDdoIGvJDhOVCeEXKnwW9fQx3lj-Y4m",
+        "title": "[고급역학]2026-09-28.txt",
+        "modified": "2026-12-09T02:49:40.330Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1FgDdoIGvJDhOVCeEXKnwW9fQx3lj-Y4m/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1d_NV77hz7rGqPzAuGxmiNzogPDJn0TRA",
+        "title": "[고급역학]2026-09-30.txt",
+        "modified": "2026-12-09T02:49:40.320Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1d_NV77hz7rGqPzAuGxmiNzogPDJn0TRA/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1nGXLrVzCtFrPk3WM-_jlARuGybnPtlju",
+        "title": "[고급역학]2026-10-07.txt",
+        "modified": "2026-12-09T02:49:40.310Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1nGXLrVzCtFrPk3WM-_jlARuGybnPtlju/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1mvKT4BBu1cEhe5cu4mD2gOfPy8iEiX27",
+        "title": "[고급역학]2026-10-12.txt",
+        "modified": "2026-12-09T02:49:40.299Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1mvKT4BBu1cEhe5cu4mD2gOfPy8iEiX27/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "16ALPf-dGPbiuaeLg7yvPsNj-yhaodClI",
+        "title": "[고급역학]2026-10-14.txt",
+        "modified": "2026-12-09T02:49:40.289Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/16ALPf-dGPbiuaeLg7yvPsNj-yhaodClI/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1jY6PD3-sxglhulXYhJo9iS1C_wM-w9jq",
+        "title": "[고급역학]2026-10-19.txt",
+        "modified": "2026-12-09T02:49:40.279Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1jY6PD3-sxglhulXYhJo9iS1C_wM-w9jq/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1h2nyJXvvYZrAc5Ck2Gv5BEaW-XzwbmTM",
+        "title": "[고급역학]2026-10-21.txt",
+        "modified": "2026-12-09T02:49:40.270Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1h2nyJXvvYZrAc5Ck2Gv5BEaW-XzwbmTM/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "11DLPi92DtcBOoDgVat7gRlut3LOVxIMe",
+        "title": "[고급역학]2026-10-26.txt",
+        "modified": "2026-12-09T02:49:40.260Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/11DLPi92DtcBOoDgVat7gRlut3LOVxIMe/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1rDgOBlvlttOVxDGryUSajcKh7LE2K7tM",
+        "title": "[고급역학]2026-10-28.txt",
+        "modified": "2026-12-09T02:49:40.250Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1rDgOBlvlttOVxDGryUSajcKh7LE2K7tM/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1UCMb9FLGET_GHh_VBMt0lmUQgmPHRHMF",
+        "title": "[고급역학]2026-11-02.txt",
+        "modified": "2026-12-09T02:49:40.239Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1UCMb9FLGET_GHh_VBMt0lmUQgmPHRHMF/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1rfnLflfxypECkN2mZ0VxRWknh263krw3",
+        "title": "[고급역학]2026-11-04.txt",
+        "modified": "2026-12-09T02:49:40.229Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1rfnLflfxypECkN2mZ0VxRWknh263krw3/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "17RqkN_Zcdre7vPvzT47FYhrNAPIlPqh9",
+        "title": "[고급역학]2026-11-09.txt",
+        "modified": "2026-12-09T02:49:40.219Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/17RqkN_Zcdre7vPvzT47FYhrNAPIlPqh9/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1E640tZ-rbOs4R4CNP8VYHhF1Ur-EuB0u",
+        "title": "[고급역학]2026-11-16.txt",
+        "modified": "2026-12-09T02:49:40.209Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1E640tZ-rbOs4R4CNP8VYHhF1Ur-EuB0u/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1ssXroTwmKs5VTlNATQZpsHyafaCE2NU2",
+        "title": "[고급역학]2026-11-23.txt",
+        "modified": "2026-12-09T02:49:40.198Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1ssXroTwmKs5VTlNATQZpsHyafaCE2NU2/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1lf0dgJBMiN4X-e1Yv0akspIpoUFk4F8z",
+        "title": "[고급역학]2026-11-25.txt",
+        "modified": "2026-12-09T02:49:40.185Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1lf0dgJBMiN4X-e1Yv0akspIpoUFk4F8z/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      },
+      {
+        "id": "1Z7PAuO_ANvKRcD24r6dXf3iJ7T-KsugU",
+        "title": "[고급역학]2026-12-07.txt",
+        "modified": "2026-12-09T02:49:40.114Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1Z7PAuO_ANvKRcD24r6dXf3iJ7T-KsugU/view?usp=drivesdk",
+        "status": "확인 필요 · 새 TXT 본문 차이 대조 미완료"
+      }
+    ],
+    "mechPast": [
+      {
+        "id": "1y07liBbL6k39xIfkw1qB-EuAmFobKP4Z",
+        "title": "동B.docx",
+        "modified": "2026-09-16T13:12:24.666Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1y07liBbL6k39xIfkw1qB-EuAmFobKP4Z/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1StsIGK1RoKn1JrGwEua6FNzudzKA7LsK",
+        "title": "동A.docx",
+        "modified": "2026-09-16T13:12:15.990Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1StsIGK1RoKn1JrGwEua6FNzudzKA7LsK/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1SX5SEybvSKWHJ9GOSb5_pg-Pi5U7xFU8",
+        "title": "2022기공실 Quiz 복기.docx",
+        "modified": "2026-09-16T13:12:07.776Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1SX5SEybvSKWHJ9GOSb5_pg-Pi5U7xFU8/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1cE6_k_lWuyVg9skrbPm2_KrMQ-I5gUz4",
+        "title": "열C.docx",
+        "modified": "2026-09-16T13:11:59.193Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1cE6_k_lWuyVg9skrbPm2_KrMQ-I5gUz4/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1r1VhTMGMmm8EkF2gUAkKjL7NV-ntJWXw",
+        "title": "동C.docx",
+        "modified": "2026-09-16T13:11:52.177Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1r1VhTMGMmm8EkF2gUAkKjL7NV-ntJWXw/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1hFn4hnX8c0t2OQLwPP_Fesows1B1hzo6",
+        "title": "유B.docx",
+        "modified": "2026-09-16T13:11:45.359Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1hFn4hnX8c0t2OQLwPP_Fesows1B1hzo6/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1CjPWptFmEC7TTFmVVy_c42Nh8cfwSMQH",
+        "title": "유C.docx",
+        "modified": "2026-09-16T13:11:30.976Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/1CjPWptFmEC7TTFmVVy_c42Nh8cfwSMQH/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1HKnzGz8Qcu47x0DlLI9w-h8l2lFeRRFj",
+        "title": "열A.pdf",
+        "modified": "2026-09-16T13:11:10.591Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1HKnzGz8Qcu47x0DlLI9w-h8l2lFeRRFj/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "10ky7PJrSakykUUV7s0udSWu8m582JKUu",
+        "title": "고A.pdf",
+        "modified": "2026-09-16T13:11:02.827Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/10ky7PJrSakykUUV7s0udSWu8m582JKUu/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1f1AYTPOihBw7PqWNoXbueTXvN5uEwx_H",
+        "title": "고C.pdf",
+        "modified": "2026-09-16T13:10:55.858Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1f1AYTPOihBw7PqWNoXbueTXvN5uEwx_H/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1DuuHawnJDSlUe502MfjtRu60rkUo1kb5",
+        "title": "유A.pdf",
+        "modified": "2026-09-16T13:10:37.835Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1DuuHawnJDSlUe502MfjtRu60rkUo1kb5/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1m9EsJsc9WGrRcAyrymV9bHKu_2hxBYw_",
+        "title": "열B.pdf",
+        "modified": "2026-09-16T13:10:27.801Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1m9EsJsc9WGrRcAyrymV9bHKu_2hxBYw_/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1yaz1HX5_N0eAIuQDwAvbUGJeP8UGT1ks",
+        "title": "고B.pdf",
+        "modified": "2026-09-16T13:10:19.356Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1yaz1HX5_N0eAIuQDwAvbUGJeP8UGT1ks/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1xmpvf_oiiA_sol-pmIJMetKL26qpJARL",
+        "title": "기공실기출모음1 (1).pdf",
+        "modified": "2026-09-04T07:37:42.815Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1xmpvf_oiiA_sol-pmIJMetKL26qpJARL/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "astroRoot": [
+      {
+        "id": "1NdY6yORVl5ikxU-TahcMCBkvhOS93jF5",
+        "title": "guide-v2.html",
+        "modified": "2026-09-26T11:15:19.233Z",
+        "mime": "text/html",
+        "url": "https://drive.google.com/file/d/1NdY6yORVl5ikxU-TahcMCBkvhOS93jF5/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "11TtKWPHBy64b56DgO85Sp3JCi_ohloEj",
+        "title": "속기",
+        "modified": "2026-09-26T08:53:53.004Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/11TtKWPHBy64b56DgO85Sp3JCi_ohloEj",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1ggfmcWoFRnKOtFlR1XzMtsYgdwii4T7Y",
+        "title": "HW",
+        "modified": "2026-09-15T01:08:36.915Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1ggfmcWoFRnKOtFlR1XzMtsYgdwii4T7Y",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1hrfJJ_X5WxgmobE5BBQOxTTrwaKT9rEK",
+        "title": "PPT",
+        "modified": "2026-09-06T01:01:46.499Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1hrfJJ_X5WxgmobE5BBQOxTTrwaKT9rEK",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "astroHW": [
+      {
+        "id": "10w1Mg7kQkWyFU8yPugjge6CAlImcu-Sj",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-12-08T02:42:31.742Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/10w1Mg7kQkWyFU8yPugjge6CAlImcu-Sj/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1laegSdgcA-kDyfiAnqJlBQu7yj1Vih5Y",
+        "title": "HW7_solutions.html",
+        "modified": "2026-12-07T12:04:28.310Z",
+        "mime": "text/html",
+        "url": "https://drive.google.com/file/d/1laegSdgcA-kDyfiAnqJlBQu7yj1Vih5Y/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1dK2i_2DSGN5ZF5PdG1zdBekPyZc8vuvZ",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-25T17:46:09.389Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1dK2i_2DSGN5ZF5PdG1zdBekPyZc8vuvZ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1App9kLTV0YrXHrD-hKJR4CmQcQZ-ouvz",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-16T19:05:48.918Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1App9kLTV0YrXHrD-hKJR4CmQcQZ-ouvz/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1aCmrqQUX6CQJ8CHTzrPAoZVcikJ7WJQN",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-01T19:19:09.650Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1aCmrqQUX6CQJ8CHTzrPAoZVcikJ7WJQN/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1wWM_99q41wGVTneej_Rp_ELnHI_DzWAM",
+        "title": "hw4.pdf",
+        "modified": "2026-11-01T18:34:52.390Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1wWM_99q41wGVTneej_Rp_ELnHI_DzWAM/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1RB9H-tclHZ5DH2Xxf9aS3PxpgO2yGj6Y",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-10-14T20:13:00.713Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1RB9H-tclHZ5DH2Xxf9aS3PxpgO2yGj6Y/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1CWMT97X8u_IXgf-atTkdelruoGiIoIf_",
+        "title": "HW3.pdf",
+        "modified": "2026-10-14T06:47:23.161Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1CWMT97X8u_IXgf-atTkdelruoGiIoIf_/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1eYO_bPPijkwT_iyqNZilSBxhgc6z8bfV",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-28T23:39:49.852Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1eYO_bPPijkwT_iyqNZilSBxhgc6z8bfV/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1cN0PN4M6BXbHTQouQBRFzaE9DVRXYeOH",
+        "title": "hw2.pdf",
+        "modified": "2026-09-22T07:01:31.143Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1cN0PN4M6BXbHTQouQBRFzaE9DVRXYeOH/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1_1FEwyjM0yguX6ao_ks-HhKiBbjL-riS",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-09-15T01:08:45.397Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1_1FEwyjM0yguX6ao_ks-HhKiBbjL-riS/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "advRoot": [
+      {
+        "id": "1F37VYI56QnOYP0QZKXhw2poKaAL-z43g",
+        "title": "속기",
+        "modified": "2026-09-29T07:57:40.084Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1F37VYI56QnOYP0QZKXhw2poKaAL-z43g",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1BEFL_zoN-eiCklDL4kpLmR9j590HAV7L",
+        "title": "HW",
+        "modified": "2026-09-29T07:55:31.223Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1BEFL_zoN-eiCklDL4kpLmR9j590HAV7L",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1-ZaHYy42OXzUY6tF16CFs1xY2Y4RAIWv",
+        "title": "LectureNote",
+        "modified": "2026-09-29T07:52:56.247Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1-ZaHYy42OXzUY6tF16CFs1xY2Y4RAIWv",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1jEaTILHauRwFta4oOw2t8Xugx4Qr_3Nz",
+        "title": "Thornton_Marion_typos.pdf",
+        "modified": "2026-04-16T18:59:04.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jEaTILHauRwFta4oOw2t8Xugx4Qr_3Nz/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1-KGsd24uenfSFLuVs7lcD8g-5Kk42l7I",
+        "title": "Classical-Dynamics-of-Particles-and-Systems.pdf",
+        "modified": "2025-06-09T03:06:47.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1-KGsd24uenfSFLuVs7lcD8g-5Kk42l7I/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1_P0snh19XVZk4sH8PIwKmPvQH7NvLB7F",
+        "title": "Marion-solution-5ed.pdf",
+        "modified": "2025-06-09T03:06:47.000Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1_P0snh19XVZk4sH8PIwKmPvQH7NvLB7F/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "emPractice": [
+      {
+        "id": "1JXNw6AqkmS5TwWkBgGFK-9ll0JzFV8f2",
+        "title": "[제출본 · 사용자 직접 확인]",
+        "modified": "2026-11-12T22:03:01.530Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1JXNw6AqkmS5TwWkBgGFK-9ll0JzFV8f2/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1lio_Au_qzhUkRKJLOaLNIKakVnR9Plsi",
+        "title": "results",
+        "modified": "2026-11-12T21:20:04.582Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1lio_Au_qzhUkRKJLOaLNIKakVnR9Plsi",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1x5HXvEg9NSI5f96EvGz00SzgrJ2n7vJa",
+        "title": "전자기파와_광학_연습_프로젝트_2026년_2학기.pdf",
+        "modified": "2026-10-22T13:18:35.831Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1x5HXvEg9NSI5f96EvGz00SzgrJ2n7vJa/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "emPast": [
+      {
+        "id": "1s_cWcl8Jpuz-YRz__drtdUmjEo2rP3wL",
+        "title": "EandM1_2026S_midterm_v2 (1).pdf",
+        "modified": "2026-10-27T08:12:08.390Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1s_cWcl8Jpuz-YRz__drtdUmjEo2rP3wL/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1mV5Avk7M3B0jwwDVdn1iNjoUGMpn79Pp",
+        "title": "EandM1_2026S_final_v3.pdf",
+        "modified": "2026-10-27T08:12:05.444Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1mV5Avk7M3B0jwwDVdn1iNjoUGMpn79Pp/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1I2ngtaFlPYWzbh_eV51KbZyRe67HiDlQ",
+        "title": "EandM1_2026S_midterm_v2.pdf",
+        "modified": "2026-10-27T08:11:55.978Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1I2ngtaFlPYWzbh_eV51KbZyRe67HiDlQ/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ],
+    "mechRoot": [
+      {
+        "id": "1hQCFANALUQg3Kp7mUkVFV5-6JnKFOz5i",
+        "title": "프롬프트.txt",
+        "modified": "2026-12-08T03:43:56.207Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1hQCFANALUQg3Kp7mUkVFV5-6JnKFOz5i/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1-u2L7QitQAIWiBzLKXNUcFZhG0X4n2uC",
+        "title": "2025-2복기.txt",
+        "modified": "2026-11-17T04:56:54.193Z",
+        "mime": "text/plain",
+        "url": "https://drive.google.com/file/d/1-u2L7QitQAIWiBzLKXNUcFZhG0X4n2uC/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1CcogCW5gDDjIQLTOuSKRgoWJWJvcQgf9",
+        "title": "tools",
+        "modified": "2026-11-03T13:46:24.055Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1CcogCW5gDDjIQLTOuSKRgoWJWJvcQgf9",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1ivL81iZ0v7aNQLeYoQq9JMkCPN1CeS90",
+        "title": "고체역학",
+        "modified": "2026-10-30T16:38:58.389Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1ivL81iZ0v7aNQLeYoQq9JMkCPN1CeS90",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1SyUL--PUgTH2Nfry1jsS8kBB-CoPt9-x",
+        "title": "유체역학",
+        "modified": "2026-10-30T16:38:53.799Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1SyUL--PUgTH2Nfry1jsS8kBB-CoPt9-x",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Ic6M-xlvK-Nz4PwnCEWPjTEewYciA6nw",
+        "title": "동역학",
+        "modified": "2026-10-14T20:05:59.045Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1Ic6M-xlvK-Nz4PwnCEWPjTEewYciA6nw",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1c1yzpC_6KGP9y9ASsHRg1TQcmDdZxh9q",
+        "title": "족보",
+        "modified": "2026-09-16T13:10:06.319Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1c1yzpC_6KGP9y9ASsHRg1TQcmDdZxh9q",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1rbgiqFRjKhxUdDXfUkiQwWAIYT5O1-Q0",
+        "title": "열역학",
+        "modified": "2026-09-10T07:51:40.520Z",
+        "mime": "application/vnd.google-apps.folder",
+        "url": "https://drive.google.com/drive/folders/1rbgiqFRjKhxUdDXfUkiQwWAIYT5O1-Q0",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1lbs2pbC6L33PROCRFGnoSMdy8BMHYbvA",
+        "title": "기공실_교재.pdf",
+        "modified": "2026-09-10T07:49:50.567Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1lbs2pbC6L33PROCRFGnoSMdy8BMHYbvA/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "18iunqbM4DqCUnL0H1767pgdwDUS4ipyL",
+        "title": "기공실_보고서_서식.docx",
+        "modified": "2026-09-10T07:48:19.925Z",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "url": "https://docs.google.com/document/d/18iunqbM4DqCUnL0H1767pgdwDUS4ipyL/edit?usp=drivesdk&ouid=104874751927635663434&rtpof=true&sd=true",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1woLKo_DioOM1A2wYYomo_YpcquCf5PiC",
+        "title": "[26-2] 기공실 OT.pdf",
+        "modified": "2026-09-07T14:04:41.329Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1woLKo_DioOM1A2wYYomo_YpcquCf5PiC/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      },
+      {
+        "id": "1Spcnd27vgDx-y6ynwuAqR26-nhN5uLvo",
+        "title": "오전반_ver2.pdf",
+        "modified": "2026-09-04T09:12:04.235Z",
+        "mime": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Spcnd27vgDx-y6ynwuAqR26-nhN5uLvo/view?usp=drivesdk",
+        "status": "목록 확인 · 기존 자료 또는 내용 검토 제외"
+      }
+    ]
+  },
+  "scope": "12/7 성공 점검 이후 eTL·다글로·Drive 변경. 12/9 14:34 전파광 필기 포함. 목록 확인과 내용 대조를 구분.",
+  "etl": {
+    "advmech": {
+      "course": 305140,
+      "announcements": 14,
+      "newNotice": 410610,
+      "newModule": 1733091,
+      "homework": "마지막 약6문항 예정 발언·게시 대기"
+    },
+    "emwaves": {
+      "course": 305132,
+      "announcements": 40,
+      "newNotice": 411571,
+      "lastHomework": "12/7 P12.59, 추가 과제 없음"
+    },
+    "astro1": {
+      "course": 305248,
+      "announcements": 11,
+      "newModule": 1731992,
+      "lastHomework": "HW7, 채점 공지는 메타데이터만"
+    },
+    "mechexp": {
+      "courses": [
+        302449,
+        306595
+      ],
+      "announcements": [
+        7,
+        3
+      ],
+      "status": "새 퀴즈 자료 없음"
+    }
+  },
+  "daglo": [
+    {
+      "course": "advmech",
+      "date": "2026-12-07",
+      "id": "LQwOync32sprCluD",
+      "range": "00:01–1:12:12 / 녹음1:15:04",
+      "status": "제공 스크립트 전 페이지 대조; 학습 강의 노트 생성 완료 확인"
+    },
+    {
+      "course": "advmech",
+      "date": "2026-12-09",
+      "id": "u4MAWfIHQL46QcJk",
+      "range": "00:02–1:08:21 / 녹음1:09:27",
+      "status": "제공 스크립트 전 페이지 대조; 학습 강의 노트 생성 완료 확인"
+    },
+    {
+      "course": "emwaves",
+      "date": "2026-12-09",
+      "id": "I80szoJRStDLBeD7",
+      "range": "00:03–1:06:43",
+      "status": "제공 스크립트 전 페이지 대조; 학습 강의 노트 생성 완료 확인"
+    },
+    {
+      "course": "astro1",
+      "date": "2026-12-08",
+      "id": "iSQTPK5I8POfalcf",
+      "range": "00:13–35:35 / 녹음37:02",
+      "status": "제공 스크립트 전 페이지 대조; 학습 강의 노트 생성 완료 확인"
+    }
+  ]
+}

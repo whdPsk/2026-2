@@ -19,7 +19,7 @@
 <li><b>\(\mu=1,\nu=2\) 확인.</b>
 \[ F^{12}=\partial^{1}A^{2}-\partial^{2}A^{1}=\frac{\partial A_y}{\partial x}-\frac{\partial A_x}{\partial y}=(\curl\vb{A})_z=B_z\ \ \checkmark \]
 \(F^{23}=B_x\), \(F^{31}=B_y\)도 마찬가지 — 두 번째 관계식 전체를 재현한다.</li>
-<li><b>결론.</b> \(F^{\mu\nu}\)가 텐서이고 \(\partial^{\mu}\)가 (반변) 4-vector 연산자이므로, 위 관계를 만족하는 \(A^{\mu}\)는 4-vector여야 한다. <b>\(V\)와 \(\vb{A}\)가 별개의 양이라는 인상은 3차원 언어의 착시</b>였다. 그래서 10장에서 두 파동방정식이 같은 꼴이었던 것이다.</li>
+<li><b>결론.</b> 퍼텐셜을 \(A^\mu=(V/c,\mathbf A)\)인 4벡터로 택하면 위 관계가 장의 텐서 변환을 보장한다. 역으로 F의 변환만으로 A의 변환을 유일하게 결정할 수는 없다. 장을 바꾸지 않는 게이지 항이 남기 때문이다.</li>
 <li><b>즉각적 응용.</b> 4-vector임을 알았으니 변환 규칙이 공짜다:
 \[ \bar V=\gamma(V-vA_x),\qquad \bar A_x=\gamma\Big(A_x-\frac{v}{c^{2}}V\Big),\qquad \bar A_y=A_y,\ \ \bar A_z=A_z . \]
 정지 전하의 \(V_0=q/4\pi\eps r_0\), \(\vb{A}_0=0\)에서 출발하면, 등속 운동 전하의 퍼텐셜(Liénard–Wiechert)이 계산 두 줄로 나온다.</li>
@@ -101,7 +101,7 @@
 \[ \text{점전하: }\ A^{\mu}=-\frac{q}{4\pi\eps c}\frac{\eta^{\mu}}{\eta^{\nu}\ell_{\nu}},\qquad \ell^{\mu}=x^{\mu}-w^{\mu}(t_r) \]
 <p class="note">10장의 결과 전부(지연 퍼텐셜, Liénard–Wiechert, 등속 전하의 장)가 이 두 줄의 성분 전개일 뿐이다. 시험에서 "10장과 12장의 관계를 논하라"가 나오면 이 압축 구조를 설명하는 것이 정답이다.</p></div>
 
-<div class="callout"><b class="head">Coulomb 게이지는 왜 상대론적으로 나쁜가.</b> Coulomb 게이지의 정의 \(\divg\vb{A}=0\)은 순수한 <b>3차원</b> 조건이라 Lorentz 스칼라가 아니다. 한 계에서 성립하도록 맞춰 놓아도, 부스트하면 깨진다. 새 계에서 다시 성립시키려면 <b>계를 바꿀 때마다 추가 게이지 변환을 수행</b>해야 한다. 이런 사정 때문에 Coulomb 게이지에서의 \(A^{\mu}\)는 엄밀히 말해 진짜 4-vector가 아니다. 반면 Lorenz 게이지 \(\partial_\mu A^\mu=0\)은 스칼라 방정식이라 한 번 걸면 모든 계에서 유지된다. 정전기 문제에서는 Coulomb 게이지가 편하지만, <b>상대론·복사·양자장론에서는 Lorenz 게이지</b>가 표준인 이유다.</div>
+<div class="callout"><b class="head">Coulomb 게이지는 왜 상대론적으로 나쁜가.</b> Coulomb 게이지의 정의 \(\divg\vb{A}=0\)은 순수한 <b>3차원</b> 조건이라 Lorentz 스칼라가 아니다. 한 계에서 성립하도록 맞춰 놓아도, 부스트하면 깨진다. 새 계에서 다시 성립시키려면 <b>계를 바꿀 때마다 추가 게이지 변환을 수행</b>해야 한다. 각 관성계에서 Coulomb 조건을 다시 강제한 퍼텐셜들은 순수한 4벡터 변환에 추가 게이지 변환까지 포함해 연결된다. 반면 Lorenz 게이지 \(\partial_\mu A^\mu=0\)은 스칼라 방정식이라 한 번 걸면 모든 계에서 유지된다. 정전기 문제에서는 Coulomb 게이지가 편하지만, <b>상대론·복사·양자장론에서는 Lorenz 게이지</b>가 표준인 이유다.</div>
 
 <h4>체크포인트 <span class="en">closed-book checkpoints</span> <span class="exam-tag">기출 스타일</span></h4>
 
@@ -117,7 +117,7 @@
 \[ \vb{A}=\frac{\vb{v}}{c^{2}}V\ne0 \]
 이고 \(V\)가 위치에 의존하므로 \(\divg\vb{A}=\dfrac{\vb{v}}{c^{2}}\cdot\nabla V\ne0\). Coulomb 게이지가 깨졌다.</p>
 <p><b>Lorenz 게이지는 어떤가.</b> 반대로 참이다. \(\partial_\mu A^\mu\)는 위·아래 지표가 짝지어진 <b>Lorentz 스칼라</b>이므로, 한 계에서 0이면 모든 계에서 0이다. 이것이 상대론적 전기동역학에서 Lorenz 게이지를 쓰는 결정적 이유다.</p>
-<p><b>귀결.</b> Coulomb 게이지에서는 계를 바꿀 때마다 별도의 게이지 변환을 덧붙여야 하므로, 그 게이지에서의 \(A^\mu\)는 "진짜 4-vector"가 아니다. 게이지 조건이 물리를 바꾸지는 않지만, <b>어떤 대칭성이 명백해 보이는가</b>는 바꾼다.</p>
+<p><b>귀결.</b> Coulomb 게이지에서는 계를 바꿀 때마다 별도의 게이지 변환을 덧붙여야 하므로, 각 계에서 Coulomb 조건을 강제한 퍼텐셜 사이의 관계에는 4벡터 변환 외에 게이지 보정이 포함된다. 게이지 조건이 물리를 바꾸지는 않지만, <b>어떤 대칭성이 명백해 보이는가</b>는 바꾼다.</p>
 </div></div>
 
 <div class="qz" data-q="u30-2"><div class="qq">[계산·증명] 임의로 주어진 퍼텐셜 \(A^{\mu}\)에 대해 Lorenz 게이지 조건을 만족시키는 게이지 함수 \(\lambda\)가 항상 존재함을 보여라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div>
@@ -184,3 +184,5 @@ Lorenz 게이지에서 좌변은 0이므로 \(\partial_\mu J^\mu=0\)이 <b>필�
 <p>제공 스크립트 60:18–66:16에서 Lorenz 조건의 공변성, 4퍼텐셜과 스칼라 게이지 함수, 두 미분의 상쇄를 확인했다. 이 단원의 파동방정식·지연해 전체가 이날 끝난 것은 아니다. [[DE1207.6]]</p>
 <p>현재 규약으로 \(F^{01}=\partial^0A^1-\partial^1A^0=E_x/c\), \(F^{12}=\partial^1A^2-\partial^2A^1=B_z\)를 직접 검산한다. \(A^\mu\to A^\mu+\partial^\mu\chi\)에서 \(\partial^\mu\partial^\nu\chi-\partial^\nu\partial^\mu\chi=0\)이므로 장은 변하지 않는다. Lorenz 조건은 4발산이어서 관성계 변환 아래 유지된다. Coulomb 게이지 역시 유효한 선택이지만 그 조건 자체가 같은 형태로 보존되지는 않는다. [[DE1207.6]]</p>
 
+
+<h4>최신 필기 p.7 · 수업 범위와 보충 설명</h4><p>12/7 필기의 \(A^\mu\), Lorenz 조건, 파동방정식 및 게이지 불변을 대조했다. \(\Box=\nabla^2-c^{-2}\partial_t^2\)를 사용하면 \(\partial_\mu A^\mu=0\)에서 \(\Box A^\mu=-\mu_0J^\mu\)다. 교재의 \(\Box^2\) 표기도 같은 이계 연산자를 가리키는지 먼저 확인한다. 이 페이지의 지연해·상세 보충 풀이 전체가 12/9에 새로 강의된 것은 아니다. [[HN1209.p7c, DE1207.6]]</p>

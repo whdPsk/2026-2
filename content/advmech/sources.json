@@ -201,5 +201,33 @@
     "kind": "notice",
     "date": "2026-12-06",
     "url": "https://myetl.snu.ac.kr/courses/305140/discussion_topics/410310"
+  },
+  "DM1207": {
+    "title": "12/7 실제 강의 · 파동묶음 정정과 Lorentz 변환",
+    "short": "DM1207",
+    "kind": "transcript",
+    "date": "2026-12-07",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/LQwOync32sprCluD?fileMetaId=be3741fe-669b-43ea-814f-27b5ed1c30c5"
+  },
+  "DM1209": {
+    "title": "12/9 실제 강의 · 공변성·속도 변환·쌍둥이·Doppler",
+    "short": "DM1209",
+    "kind": "transcript",
+    "date": "2026-12-09",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/u4MAWfIHQL46QcJk?fileMetaId=5e209c05-8f50-4121-8e7f-a9d3053955e0"
+  },
+  "M1209": {
+    "title": "Ch.14 12/9 개정 강의안 · 9쪽",
+    "short": "M1209",
+    "kind": "pdf",
+    "date": "2026-12-09",
+    "url": "https://myetl.snu.ac.kr/courses/305140/modules/items/1733091"
+  },
+  "MN1207": {
+    "title": "기말 장소·범위 확정",
+    "short": "MN1207",
+    "kind": "notice",
+    "date": "2026-12-07",
+    "url": "https://myetl.snu.ac.kr/courses/305140/discussion_topics/410610"
   }
 }

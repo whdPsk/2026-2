@@ -90,6 +90,30 @@
     }
   ],
   "last_attempt": {
+    "cutoff_at_kst": "2026-12-09T14:29:42+09:00",
+    "scope": "12/7 성공 점검 이후 신규 강의와 12/9 14:34 최신 전파광 필기 포함",
+    "sources": {
+      "etl": "6개 운영 과목 공지·모듈·과제 확인",
+      "drive": "14개 폴더 목록; 신규 PDF 3건 대조; 일괄 TXT 대조 남음",
+      "daglo": "신규4개 원본 스크립트 및 학습 강의 노트 완료"
+    },
+    "pending": [
+      "고역 Wave2·3 실제 영상 전체 대조",
+      "고역20·천물개36개 Drive TXT 재업로드의 내용 차이 대조",
+      "고역 마지막 숙제 번호·문항·정확한 마감 게시",
+      "기존 결석·녹음 공백·교재 전수 대조 미확인 유지"
+    ],
+    "manual_review": [
+      "제출본·모범답안은 사용자 직접 확인"
+    ],
+    "audit": "docs/update-audit-2026-12-09.md",
+    "inventory": "docs/update-inventory-2026-12-09.json",
+    "publication": {
+      "status": "pending",
+      "site_url": "https://whdpsk.github.io/2026-2/"
+    }
+  },
+  "previous_attempt": {
     "cutoff_at_kst": "2026-12-07T11:09:33+09:00",
     "status": "deployed_with_pending_sources",
     "sources": {
@@ -119,138 +143,6 @@
         "공개 공부계획12/8 23:59 마감카드 확인",
         "고역U40 새 강의안 안내 및 모바일 수식 오류0 확인(전체 모바일 UX 감사 아님)"
       ]
-    }
-  },
-  "previous_attempt": {
-    "cutoff_at_kst": "2026-11-15T22:24:38+09:00",
-    "status": "deployed_with_pending_sources",
-    "sources": {
-      "etl": "미확인. 브라우저 제어가 중단됨.",
-      "daglo": "미확인. 브라우저 제어가 중단됨.",
-      "drive": "등록 루트와 강의안, 문제지, 속기 및 전파광 연습 폴더 확인."
-    },
-    "manual_review": [
-      "제출본과 모범답안 PDF는 사용자 직접 확인."
-    ],
-    "items": [
-      {
-        "course": "advmech",
-        "id": "1-IJ7gKS08GBOhYizx-Ap_YPkzfmslABE",
-        "date": "2026-11-02",
-        "title": "Ch.11 대칭 팽이와 강체 회전 안정성",
-        "modified_at": "2026-11-02T19:02:21.022Z",
-        "status": "강의안 반영",
-        "ledger": 4
-      },
-      {
-        "course": "advmech",
-        "id": "1O10FkAH-zOyuUZVUqflzjifPu_Bn57Wc",
-        "date": "2026-11-03",
-        "title": "Ch.12 결합 진동의 시작과 맥놀이",
-        "modified_at": "2026-11-05T04:37:47.914Z",
-        "status": "강의안 반영",
-        "ledger": 3
-      },
-      {
-        "course": "advmech",
-        "id": "18vSUJ0aN1CR66jGuU59gEmPXf1Ue1K0A",
-        "date": "2026-11-09",
-        "title": "Ch.12 일반화 고유값 문제",
-        "modified_at": "2026-11-11T07:25:38.833Z",
-        "status": "강의안 반영",
-        "ledger": 3
-      },
-      {
-        "course": "advmech",
-        "id": "1mAyzvsgBIrcysmEtWmmHvU0IHZN9-1ze",
-        "date": "2026-11-11",
-        "title": "결합 진동 · 질량 가중 직교성과 정규좌표",
-        "modified_at": "2026-11-11T07:25:23.012Z",
-        "status": "강의안 반영",
-        "ledger": 6
-      },
-      {
-        "course": "advmech",
-        "id": "1rJ8QUb3qrM1Jz_uRbYcg2l7aUCbJcRJf",
-        "date": "2026-11-15",
-        "title": "다음 강의 예습 · 분자 진동과 축퇴",
-        "modified_at": "2026-11-15T13:23:39.362Z",
-        "status": "예습 반영",
-        "ledger": 3
-      },
-      {
-        "course": "astro1",
-        "id": "1XS6XwlkUjAizNtRuSLf07Umr_ujHdmGw",
-        "date": "2026-10-29",
-        "title": "Lecture 15 · 기체의 운동량·에너지와 정역학",
-        "modified_at": "2026-10-29T03:35:04.814Z",
-        "status": "강의안 반영",
-        "ledger": 4
-      },
-      {
-        "course": "astro1",
-        "id": "1vgNTqBj4x_wDdzcuba076YU0yxOrhNd4",
-        "date": "2026-11-03",
-        "title": "Lecture 16 · 정역학 평형과 폴리트로프",
-        "modified_at": "2026-11-05T04:37:05.056Z",
-        "status": "강의안 반영",
-        "ledger": 4
-      },
-      {
-        "course": "astro1",
-        "id": "1LPe5UnDjWxCPbXm1ZXOojh-i2J7ahGI2",
-        "date": "2026-11-05",
-        "title": "Lecture 17 · 등온 기체구·정상 유동·순환",
-        "modified_at": "2026-11-05T04:37:23.853Z",
-        "status": "강의안 반영",
-        "ledger": 4
-      },
-      {
-        "course": "astro1",
-        "id": "1ixyfRki-EWR1mD8GVCyphKuxx8jNEFf6",
-        "date": "2026-11-10",
-        "title": "Lecture 18 · 음파·엔트로피/소용돌이 모드·부력파",
-        "modified_at": "2026-11-10T04:57:54.246Z",
-        "status": "강의안 반영",
-        "ledger": 3
-      },
-      {
-        "course": "astro1",
-        "id": "1KDSx8S8XXNcsBI-X1_gNIAjsNBilA-7F",
-        "date": "2026-11-12",
-        "title": "Lecture 19 · 파형 가팔라짐과 단열·경사 충격파",
-        "modified_at": "2026-11-15T13:24:12.440Z",
-        "status": "강의안 반영",
-        "ledger": 6
-      },
-      {
-        "course": "astro1",
-        "id": "1wWM_99q41wGVTneej_Rp_ELnHI_DzWAM",
-        "date": "2026-10-29",
-        "title": "천체물리학개론 HW4",
-        "modified_at": "2026-11-01T18:34:52.390Z",
-        "status": "문제지와 자체 풀이 반영",
-        "ledger": 2
-      },
-      {
-        "course": "emwaves",
-        "date": "2026-11-11",
-        "status": "휴강",
-        "ledger": 1
-      }
-    ],
-    "pending": [
-      "전파광 10/28 이후 강의·과제·연습 공지 및 녹음 대조",
-      "고역·천물개 eTL 공지 및 강의안과 실제 강의 범위 대조",
-      "다글로 신규 스크립트와 템플릿 결과 확인",
-      "천물개 HW3 해설 TXT 전체 대조"
-    ],
-    "audit": "docs/update-audit-2026-11-15.md",
-    "publication": {
-      "status": "success",
-      "commit": "99b5e723644ef680b9b7a161691fb0fe764125e1",
-      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/43719604220",
-      "site_url": "https://whdpsk.github.io/2026-2/"
     }
   },
   "attempt_history": [

@@ -232,3 +232,34 @@ G^{\mu\nu}=\begin{pmatrix}
 <p>12/8 23:59까지 제출. 식 (12.111)의 장 변환, 4전류 변환과 미분 연산자 변환을 <b>모두</b> 적용해서 네 Maxwell 방정식을 확인한다. 좌표만 바꾸거나 ‘텐서니까 된다’고만 쓰는 것은 문제의 성분 계산 요구를 대체하지 않는다. 강의 범위 Example도 답 없이 재풀이한다. [[EH1207.1,EH1207.2,EH1207.3]]</p>
 <p>예를 들어 \(x'=\gamma(x-vt)\), \(t'=\gamma(t-vx/c^2)\)에서 \(\partial_t=\gamma(\partial_{t'}-v\partial_{x'})\), \(\partial_x=\gamma(\partial_{x'}-v\partial_{t'}/c^2)\). 역변환은 \(v\to-v\). 먼저 변환 방향을 고정하고 Gauss·자기 Gauss·Faraday·Ampère–Maxwell의 각 성분을 확인한 뒤, 텐서 표기로 검산한다.</p>
 
+
+<h3>12/9 종강 · 필기로 확인한 지표와 부호</h3>
+<p>최신 필기 p.7 좌하·우상은 12/7의 미분·4전류·퍼텐셜, p.7 우중·우하와 p.8은 12/9의 Maxwell 방정식과 힘이다. 날짜를 섞지 않고 아래 순서로 백지 유도한다. [[HN1209.p7b, HN1209.p7c, HN1209.p7d, HN1209.p7e, HN1209.p8]]</p>
+<div class="derive"><div class="dtitle">① 비동차 Maxwell 방정식</div>
+<p>이 사이트의 계량은 \((-+++ )\), \(x^0=ct\), \(F^{01}=E_x/c\), \(F^{12}=B_z\)이다. 미분의 아래 지표와 수축하는 두 번째 장 지표를 유지한다.</p>
+\[\partial_\nu F^{\mu\nu}=\mu_0J^\mu,\qquad J^\mu=(c\rho,\mathbf J).\]
+\[\mu=0:\quad\frac{\nabla\cdot\mathbf E}{c}=\mu_0c\rho
+\quad\Longrightarrow\quad\nabla\cdot\mathbf E=\frac{\rho}{\epsilon_0}.\]
+\[\mu=1:\quad-\frac{1}{c^2}\frac{\partial E_x}{\partial t}
++\frac{\partial B_z}{\partial y}-\frac{\partial B_y}{\partial z}=\mu_0J_x.\]
+<p>나머지 공간 성분도 순환해서 Ampère–Maxwell 법칙을 복원한다. \(F^{10}=-E_x/c\) 때문에 시간 미분항의 부호가 음수다. Lorentz 행렬은 상수이고 미분과 장의 수축 지표 변환이 상쇄되므로 좌변은 4벡터다. [[DE1209.1, HN1209.p7d]]</p></div>
+<div class="derive"><div class="dtitle">② Lorentz 힘과 Minkowski 힘</div>
+<p>입자 속도를 \(\mathbf u\), 4속도를 \(\eta^\mu=\gamma_u(c,\mathbf u)\)라 하면 아래 지표는 \(\eta_\mu=\gamma_u(-c,\mathbf u)\)다.</p>
+\[K^\mu=\frac{dp^\mu}{d\tau}=qF^{\mu\nu}\eta_\nu
+=\gamma_u\left(\frac{\mathbf F\cdot\mathbf u}{c},\mathbf F\right),\quad
+\mathbf F=q(\mathbf E+\mathbf u\times\mathbf B).\]
+\[K^0=\frac{q\gamma_u}{c}\mathbf E\cdot\mathbf u,\quad
+K^1=q\gamma_u(E_x+u_yB_z-u_zB_y).\]
+<p>\(F^{10}\eta_0\)에는 음수가 두 번 들어가 \(+\gamma_uE_x\)가 된다. \(K^0\)는 \(dE/(c\,d\tau)\)이며 \(dE/(c\,dt)\)와 혼동하지 않는다. 자기력은 일하지 않아 \(\mathbf F\cdot\mathbf u=q\mathbf E\cdot\mathbf u\). [[DE1209.2, HN1209.p7e]]</p></div>
+<div class="derive"><div class="dtitle">③ 동차 Maxwell 방정식</div>
+<p>\(\mathbf E\mapsto c\mathbf B\), \(\mathbf B\mapsto-\mathbf E/c\)가 장 변환을 같은 꼴로 보존하므로 이 규약의 이중 텐서는 \(G^{01}=B_x\), \(G^{12}=-E_z/c\)로 구성한다.</p>
+\[\partial_\nu G^{\mu\nu}=0,\qquad
+\mu=0:\ \nabla\cdot\mathbf B=0,\qquad
+\mu=1:\ -\frac{1}{c}\left(\partial_t B_x+(\nabla\times\mathbf E)_x\right)=0.\]
+<p>따라서 Faraday 법칙이 복원된다. F와 G의 전체 행렬을 외우는 것에 그치지 않고 μ=0과 한 공간 성분을 직접 전개하는 것이 마지막 수업의 확인 과제다. 새 제출 과제가 생겼다는 의미는 아니다. [[DE1209.3, DE1209.4, HN1209.p8]]</p></div>
+::qz u29-12
+왜 힘의 식에서 위 지표 4속도를 그대로 대입하면 안 되는가?
+::a
+수축은 \(F^{\mu\nu}\eta_\nu\)다. (-+++)에서 \(\eta_0=-\gamma_uc\)이므로 이를 빠뜨리면 공간 성분의 전기력 부호가 뒤집힌다. 고유시간 미분의 \(\gamma_u\)도 함께 확인한다.
+::end
+<p class="note">시험 대비: 12/9 eTL은 중간고사 문제 1문제 출제를 명시했다. 어떤 문항인지는 미공개다. 지정 강의·Example·과제를 제한 시간에 정확히 풀고, 실제 중간 문제도 다시 확인한다. [[EN1209.1, DE1209.5]]</p>

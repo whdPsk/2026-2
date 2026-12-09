@@ -339,5 +339,26 @@
     "kind": "notice",
     "date": "2026-12-07",
     "url": "https://myetl.snu.ac.kr/courses/305132/assignments/394401"
+  },
+  "DE1209": {
+    "title": "12/9 종강 · Maxwell·Lorentz 힘의 텐서 표현",
+    "short": "DE1209",
+    "kind": "transcript",
+    "date": "2026-12-09",
+    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/I80szoJRStDLBeD7?fileMetaId=29521406-b31d-4042-9088-616de2f00427"
+  },
+  "EN1209": {
+    "title": "기말에 중간고사 문제 1문제 출제",
+    "short": "EN1209",
+    "kind": "notice",
+    "date": "2026-12-09",
+    "url": "https://myetl.snu.ac.kr/courses/305132/discussion_topics/411571"
+  },
+  "HN1209": {
+    "title": "전파광 기말필기 최신본 · 11/2–12/9",
+    "short": "HN1209",
+    "kind": "note",
+    "date": "2026-12-09",
+    "url": "https://drive.google.com/file/d/1kAG7TbuGu4J-aNVzorioF9m-5d0zm9VA/view"
   }
 }
