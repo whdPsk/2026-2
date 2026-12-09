@@ -109,8 +109,18 @@
     "audit": "docs/update-audit-2026-12-09.md",
     "inventory": "docs/update-inventory-2026-12-09.json",
     "publication": {
-      "status": "pending",
-      "site_url": "https://whdpsk.github.io/2026-2/"
+      "status": "success",
+      "commit": "e514ebc6d0233d761672267c61fc92451d4524fd",
+      "run_url": "https://github.com/whdPsk/2026-2/actions/runs/48240156256",
+      "site_url": "https://whdpsk.github.io/2026-2/",
+      "verified_at_kst": "2026-12-09T15:01:40+09:00",
+      "verified": [
+        "GitHub Actions build/deploy success",
+        "공개 최신 전파광8쪽 색인 표시",
+        "공개 astro12/8·adv12/9 강의 자료 및 TODO144개",
+        "43개 게시 파일 Git blob 해시 일치",
+        "기존TODO136개·퀴즈ID 보존"
+      ]
     }
   },
   "previous_attempt": {
