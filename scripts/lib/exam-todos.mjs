@@ -8,9 +8,9 @@ const config = {
   },
   emwaves: {
     first: 20, preview: Infinity,
-    lectures: [['hn1102'], ['hn1104'], ['hn1109'], ['de1116', 'hn1116'], ['de1123a', 'de1123b', 'hn1123'], ['de1125', 'hn1125'], ['de1130'], ['de1202'], ['de1207'], ['de1209'], ['hn1209']],
+    lectures: [],
     homework: [['eh1102', '2026-11-02'], ['eh1104', '2026-11-04'], ['eh1109', '2026-11-09'], ['eh1116', '2026-11-16'], ['eh1118', '2026-11-18'], ['eh1123', '2026-11-23'], ['eh1125', '2026-11-25'], ['eh1130', '2026-11-30'], ['eh1202', '2026-12-02'], ['eh1207', '2026-12-07']],
-    goal: '가정·근사·좌표계를 먼저 쓰고 시작 식부터 마지막 식까지 유도한다. 해당 단원 예제를 답 없이 풀고 차원·극한·물리적 의미를 확인한다. 12/9 공지에 따라 중간고사 실제 문제 1문제 재출제도 대비한다(문항 미공개).',
+    goal: '풀이를 가리고 처음부터 풀어 본다.',
   },
   astro1: {
     first: 22, preview: Infinity,
@@ -51,26 +51,36 @@ export function buildExamTodos(courses, labChecklist) {
         }
       }
     }
+    if (slug === 'emwaves') add('notice:en1209:midterm', {
+      category: '중간기출', title: '중간고사 1–7번 · 기말에 1문제 재출제',
+      reading: '중간고사 문제지와 모범답안',
+      details: '풀이를 가리고 실제 중간 문항을 다시 푼다.',
+      sources: [link('lecture', 'en1209', '12/9 기말 공지')],
+    });
     for (const u of d.units.filter((u) => c.first != null && Number(u.id.slice(1)) >= c.first)) {
-      const partialEM = slug === 'emwaves' && u.id === 'u30';
+      const examples = d.examples.filter((e) => e.unit === u.id);
+      if (slug === 'emwaves') {
+        for (const e of examples) {
+          add(`example:${e.num}`, {
+            category: '교재 예제', units: [u.id],
+            title: `예제 ${e.num} · ${clean(e.title)}`,
+            reading: `Griffiths p.${e.page}`, details: c.goal,
+            sources: [link('examples', e.num, `예제 ${e.num} · 문제와 풀이`)],
+          });
+        }
+        continue;
+      }
       const optional = slug === 'advmech' && Number(u.ch) < 12;
       const videoPending = slug === 'advmech' && ['u35', 'u36', 'u37'].includes(u.id);
       const planned = Number(u.id.slice(1)) >= c.preview;
-      const examples = d.examples.filter((e) => e.unit === u.id);
       add(`unit:${u.id}`, {
         category: optional ? '선택 연결 복습' : '교재·사이트 노트', units: [u.id],
-        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${optional ? ' [Ch.12 이전·선택]' : videoPending ? ' [영상 전체 대조 대기]' : partialEM ? ' [강의 핵심+교재 보충]' : planned ? ' [예정 범위]' : ''}`,
-        reading: optional ? '12/7 확정 범위는 Ch.12부터. 이 항목은 기존 기록 보존용 선택 연결 복습' : videoPending ? '교재 Ch.13 · Wave2·3 실제 영상 전체 대조 미완료. 12/7 파동묶음 정정은 U38과 별도 녹음 참조' : slug === 'astro1' && u.id === 'u34' ? 'Lecture24 PDF p.7–13 + Lecture25 전9쪽 + Lecture26 전3쪽 · 12/1·3·8 실제 수업 · 조석 근사의 계수 구분' : partialEM ? '최신 기말필기 p.7 우상(12/7) · Aμ·Lorenz 조건·게이지 불변. 상세 지연해는 교재 보충' : slug === 'emwaves' && u.id === 'u29' ? '최신 기말필기 p.7–8(12/7·9) · 4전류·F/G·Maxwell 4식·Minkowski 힘 성분 전개' : planned ? '12/9 Ch.14 개정안 p.8–9 및 이후 교재 · 실제 강의 완료 미확인' : '',
+        title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${optional ? ' [Ch.12 이전·선택]' : videoPending ? ' [영상 전체 대조 대기]' : planned ? ' [예정 범위]' : ''}`,
+        reading: optional ? '12/7 확정 범위는 Ch.12부터. 이 항목은 기존 기록 보존용 선택 연결 복습' : videoPending ? '교재 Ch.13 · Wave2·3 실제 영상 전체 대조 미완료. 12/7 파동묶음 정정은 U38과 별도 녹음 참조' : slug === 'astro1' && u.id === 'u34' ? 'Lecture24 PDF p.7–13 + Lecture25 전9쪽 + Lecture26 전3쪽 · 12/1·3·8 실제 수업 · 조석 근사의 계수 구분' : planned ? '12/9 Ch.14 개정안 p.8–9 및 이후 교재 · 실제 강의 완료 미확인' : '',
         details: `${c.goal}${planned ? ' 현재 단원 전체의 강의 완료로 체크하지 않은 예정 단원이다. 추후 진도·시험 공지에 따라 범위를 확인한다.' : ''}${examples.length ? ' 연결 예제: ' + examples.map((e) => e.num).join(', ') + '.' : ''}`,
         sources: examples.map((e) => link('examples', e.num, `예제 ${e.num} · ${clean(e.title)}`)),
       });
     }
-    if (slug === 'emwaves') add('notice:en1209:midterm', {
-      category: '공지에 따른 시험 대비', title: '중간고사 실제 문제 재풀이 · 기말에 1문제 출제',
-      reading: '12/9 eTL 「몇 가지 안내」 · 중간고사 실제 문항 또는 본인 복기',
-      details: '어떤 문항인지는 미공개다. 실제 문제를 확인해 풀이를 가리고 재현하고, 기억이 불확실한 복기는 표시한다. 기존 중간 범위 전체를 새 기말 범위로 확대하지 않는다.',
-      sources: [link('lecture', 'en1209', '12/9 기말 공지')],
-    });
     if (slug === 'advmech') add('notice:dm1209:last-hw', {
       category: '게시 확인 필요', title: '마지막 숙제 게시 확인 · 두 단원 문항 공개 대기',
       reading: '12/9 강의 00:02–00:50 · eTL 과제 게시 대기',
@@ -85,7 +95,7 @@ export function buildExamTodos(courses, labChecklist) {
       const label = /결석/.test(title) ? '결석 보충 자료' : recorded || handwritten ? '수업 필기' : '강의자료';
       add(`lecture:${first.id}`, {
         category: '수업 필기·강의자료', sourceDate: first.date,
-        title: `${md(first.date)} ${label} · ${first.id === 'de1123a' ? '전·후반 · Lorentz 변환·속도 합성·4-벡터' : title.replace(/^(실제 강의|결석 보충)\s*·\s*/, '')}`,
+        title: `${md(first.date)} ${label} · ${title.replace(/^(실제 강의|결석 보충)\s*·\s*/, '')}`,
         units: [...new Set(ls.flatMap((l) => Object.keys(l.unitNotes || {})))],
         reading: ls.map((l) => `${md(l.date)} ${clean(l.file || '강의자료')}`).filter((v, i, a) => a.indexOf(v) === i).join(' + '),
         details: `${recorded || handwritten ? '수업에서 다룬 유도와 예제를 필기를 가리고 재현한다.' : '해당 날짜의 자료를 읽고 핵심 유도·예제를 재현한다. 자료 날짜가 실제 수업일·완료 진도를 보장하지 않는다.'} ${ls.flatMap((l) => l.summary || []).map(clean).join(' ')}`,
@@ -108,7 +118,7 @@ export function buildExamTodos(courses, labChecklist) {
       }
       for (const p of h.probs) {
         add(`hw:${id}:${p.num}`, {
-          category: p.tag === 'opt' ? '선택 문제 연습' : '지정 과제 재풀이', sourceDate: date,
+          category: slug !== 'emwaves' && p.tag === 'opt' ? '선택 문제 연습' : '지정 과제 재풀이', sourceDate: date,
           title: `${prefix} · ${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.112-proof' ? '식 (12.112) 장 변환 유도' : p.num === '12.160-proof' ? '식 (12.160) 직교성 증명' : '문제 ' + p.num}${p.tag === 'opt' ? ' [선택]' : ''}`,
           units: p.unit ? [p.unit] : [],
           reading: `${md(date)} 출제 · ${/^HW/.test(id) ? id + ' · ' : ''}${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.112-proof' ? '교재 식 (12.112) 유도' : p.num === '12.160-proof' ? '교재 식 (12.160) 증명' : '교재 문제 ' + p.num}${p.tag === 'opt' ? ' · 선택 문제' : ''}`,
