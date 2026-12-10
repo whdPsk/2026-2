@@ -181,7 +181,7 @@ export function compileAll({ only = null, strict = true, log = console.log } = {
       examTodos: buildExamTodos(results.map(({ slug, data }) => ({ slug, data,
         lectures: readJson(path.join(CONTENT, slug, 'lectures.json'), []),
         homework: readJson(path.join(CONTENT, slug, 'hw.json'), []),
-      }))),
+      })), readJson(path.join(CONTENT, 'mechexp', 'quiz-checklist.json'))),
       courses: results.map(({ slug, data: d }) => ({
         slug, title: d.title, studyMode: d.studyMode, planStart: d.planStart, exam: d.exams.find((e) => e.name === '기말고사') || d.exams.find((e) => e.name === '퀴즈'),
         scope: d.rangeLabel['2'],

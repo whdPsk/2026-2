@@ -19,15 +19,14 @@ const config = {
     goal: '가정과 지배방정식을 적고 핵심 유도·극한·안정 조건을 설명한다. 사이트 예제의 조건을 바꿔 계산하고 물리적 해석까지 쓴다.',
   },
   mechexp: {
-    first: 1, preview: Infinity, lectures: [['dx1204']], homework: [],
-    goal: '실험 원리·장치 역할·측정량·식의 가정을 설명하고 그래프 해석과 계산을 연습한다. 12/12 단 한 번의 4대역학 통합 퀴즈 대비용이며 집중 학습 시점은 퀴즈 직전이다.',
+    lectures: [['dx1204']], homework: [],
   },
 };
 const clean = (text = '') => text.replace(/\[\[[^\]]+\]\]/g, '').replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const md = (date) => `${Number(date.slice(5, 7))}/${Number(date.slice(8))}`;
 const link = (route, key, label) => ({ route, key, label });
 
-export function buildExamTodos(courses) {
+export function buildExamTodos(courses, labChecklist) {
   const rows = [];
   for (const { slug, data: d, lectures, homework } of courses) {
     const c = config[slug];
@@ -38,12 +37,26 @@ export function buildExamTodos(courses) {
       if (!l) throw new Error(`Missing exam lecture ${slug}/${id}`);
       return l;
     };
-    for (const u of d.units.filter((u) => Number(u.id.slice(1)) >= c.first)) {
+    if (slug === 'mechexp') {
+      for (const { category, items } of labChecklist) {
+        for (const { id, title, section, details } of items) {
+          const [type, key] = id.split(':');
+          const example = type === 'quiz' ? d.examples.find((e) => e.num === key) : null;
+          if (type === 'quiz' && !example) throw new Error(`Missing lab quiz ${key}`);
+          add(id, {
+            category, title, details, reading: `기계공학실험_기말정리.html · ${category} ${section}`,
+            units: example ? [example.unit] : type === 'unit' ? [key] : [],
+            sources: example ? [link('examples', key, `사이트 예상 퀴즈 ${key} · 문제·풀이`)] : [],
+          });
+        }
+      }
+    }
+    for (const u of d.units.filter((u) => c.first != null && Number(u.id.slice(1)) >= c.first)) {
       const partialEM = slug === 'emwaves' && u.id === 'u30';
       const optional = slug === 'advmech' && Number(u.ch) < 12;
       const videoPending = slug === 'advmech' && ['u35', 'u36', 'u37'].includes(u.id);
       const planned = Number(u.id.slice(1)) >= c.preview;
-      const examples = slug === 'mechexp' ? [] : d.examples.filter((e) => e.unit === u.id);
+      const examples = d.examples.filter((e) => e.unit === u.id);
       add(`unit:${u.id}`, {
         category: optional ? '선택 연결 복습' : '교재·사이트 노트', units: [u.id],
         title: `${u.ch}장 §${u.secs} · ${clean(u.title)}${optional ? ' [Ch.12 이전·선택]' : videoPending ? ' [영상 전체 대조 대기]' : partialEM ? ' [강의 핵심+교재 보충]' : planned ? ' [예정 범위]' : ''}`,
@@ -101,15 +114,6 @@ export function buildExamTodos(courses) {
           reading: `${md(date)} 출제 · ${/^HW/.test(id) ? id + ' · ' : ''}${/^HW/.test(p.num) || p.num === 'D1118' ? clean(p.title) : p.num === '12.112-proof' ? '교재 식 (12.112) 유도' : p.num === '12.160-proof' ? '교재 식 (12.160) 증명' : '교재 문제 ' + p.num}${p.tag === 'opt' ? ' · 선택 문제' : ''}`,
           details: `문항은 아래 지정 과제 링크에서 확인하고 풀이를 가린 채 처음부터 다시 푼다. 틀린 단계와 적용 조건을 메모한다. 제출 완료와 별도의 시험 공부 체크다.${!p.unit ? ' 문항 원문과 단원 연결은 미확인: 임의로 단원을 배정하지 않았다.' : ''}`,
           sources: [link('hw', p.num, `${prefix} · ${p.num}`)],
-        });
-      }
-    }
-    if (slug === 'mechexp') {
-      for (const e of d.examples.filter((e) => /^Q\d+$/.test(e.num))) {
-        add(`quiz:${e.num}`, { category: '예상 퀴즈 풀이', units: [e.unit],
-          title: `${e.num} · ${clean(e.title)}`, reading: `${e.num === 'Q12' ? '교재 기반 보충 예상문항' : '기출·복기 경향을 반영한 예상문항'} · 12/12 통합 퀴즈`,
-          details: '퀴즈 직전 집중 풀이. 풀이를 가리고 서술·계산을 완성한 뒤 예상 풀이와 비교한다. 실제 기출 원문이 아닌 사이트 예상문항이다.',
-          sources: [link('examples', e.num, `예상 퀴즈 ${e.num} · 문제·풀이`)],
         });
       }
     }
