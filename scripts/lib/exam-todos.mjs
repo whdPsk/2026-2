@@ -55,7 +55,7 @@ export function buildExamTodos(courses, labChecklist) {
       }
     }
     if (slug === 'emwaves') {
-      const midtermOrder = [1, 4, 7, 2, 3, 6, 5];
+      const midtermOrder = [1, 4, 2, 3, 7, 6, 5];
       for (const [index, number] of midtermOrder.entries()) {
         add('midterm:q' + number, {
           category: '중간고사 재출제 예상 순위',
