@@ -54,12 +54,21 @@ export function buildExamTodos(courses, labChecklist) {
         }
       }
     }
-    if (slug === 'emwaves') add('notice:en1209:midterm', {
-      category: '중간기출', title: '중간고사 1–7번 · 기말에 1문제 재출제',
-      reading: '중간고사 문제지와 모범답안',
-      details: '풀이를 가리고 실제 중간 문항을 다시 푼다.',
-      sources: [link('lecture', 'en1209', '12/9 기말 공지')],
-    });
+    if (slug === 'emwaves') {
+      const midtermOrder = [1, 4, 7, 2, 3, 6, 5];
+      for (const [index, number] of midtermOrder.entries()) {
+        add('midterm:q' + number, {
+          category: '중간고사 재출제 예상 순위',
+          title: (index + 1) + '위 · 중간 ' + number + '번',
+          reading: '중간고사 ' + number + '번',
+        });
+      }
+      add('notice:en1209:midterm', {
+        savedOnly: true, category: '기존 중간고사 복습 기록',
+        title: '중간고사 1–7번 · 기말에 1문제 재출제',
+        reading: '중간고사 전체 복습',
+      });
+    }
     for (const u of d.units.filter((u) => c.first != null && Number(u.id.slice(1)) >= c.first)) {
       const examples = d.examples.filter((e) => e.unit === u.id);
       if (slug === 'emwaves') {

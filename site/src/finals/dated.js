@@ -18,7 +18,10 @@ export function mountDatedPlan(root, data) {
   let customTodos = [], todoEdits = {}, deletedTodos = [], editingId = null, deletedTodo = null;
   let todoSource = new URLSearchParams(location.search).get('source') === 'schedule' ? 'schedule' : 'exam';
   const state = (includeDeleted = false) => ({ customTodos, todoEdits, deletedTodos, includeDeleted });
-  const examTasks = (includeDeleted = false) => examTodos(data.examTodos || [], state(includeDeleted));
+  const examTasks = (includeDeleted = false) => examTodos(
+    (data.examTodos || []).filter((row) => !row.savedOnly || records[row.id] || todoEdits[row.id] || deletedTodos.includes(row.id)),
+    state(includeDeleted),
+  );
   const tasks = (includeDeleted = false) => [...editableTodos(schedule, state(includeDeleted)), ...examTasks(includeDeleted).filter((r) => !r.custom)];
   const visibleTasks = (includeDeleted = false) => todoSource === 'exam' ? examTasks(includeDeleted) : editableTodos(schedule, state(includeDeleted));
   const initialSubject = new URLSearchParams(location.search).get('subject');
