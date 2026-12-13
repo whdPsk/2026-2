@@ -1,3 +1,5 @@
+import { rankEmwavesTodos } from './emwaves-priorities.mjs';
+
 // Source-based exam checklist. Dates below identify materials, not study slots.
 const config = {
   advmech: {
@@ -31,7 +33,8 @@ export function buildExamTodos(courses, labChecklist) {
   for (const { slug, data: d, lectures, homework } of courses) {
     const c = config[slug];
     if (!c) continue;
-    const add = (key, fields) => rows.push({ id: `dated:exam:${slug}:${key}`, slug, date: '', kind: 'study', units: [], reading: '', details: '', sources: [], ...fields });
+    const courseRows = [];
+    const add = (key, fields) => courseRows.push({ id: `dated:exam:${slug}:${key}`, slug, date: '', kind: 'study', units: [], reading: '', details: '', sources: [], ...fields });
     const findLecture = (id) => {
       const l = lectures.find((l) => l.id === id);
       if (!l) throw new Error(`Missing exam lecture ${slug}/${id}`);
@@ -126,6 +129,24 @@ export function buildExamTodos(courses, labChecklist) {
           sources: [link('hw', p.num, `${prefix} · ${p.num}`)],
         });
       }
+    }
+    if (slug === 'emwaves') {
+      const optionalDerivations = [
+        ['eh1116', '11.75-proof', 'u22', '식 (11.75) · 부분적분으로 평행 가속 전하의 총 복사출력 유도'],
+        ['eh1123', 'lorentz-proof', 'u25', 'Lorentz 변환에서 동시성·시간 지연·길이 수축 유도'],
+        ['eh1125', '12.46-proof', 'u26', '식 (12.46) · 속도의 평행·수직 성분 변환 유도'],
+      ];
+      for (const [set, key, unit, title] of optionalDerivations) {
+        const date = c.homework.find(([id]) => id === set)[1];
+        add('hw:' + set + ':' + key, {
+          title, category: '선택 문제 연습', sourceDate: date, units: [unit],
+          reading: md(date) + ' 선택 과제', details: c.goal,
+          sources: [link('hw', '', md(date) + ' 지정 과제 목록')],
+        });
+      }
+      rows.push(...rankEmwavesTodos(courseRows));
+    } else {
+      rows.push(...courseRows);
     }
   }
   return rows;
