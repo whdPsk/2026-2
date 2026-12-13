@@ -12,6 +12,7 @@ export function mountDatedPlan(root, data) {
   const schedule = data.schedule;
   validateSchedule(schedule);
   const courses = new Map(data.courses.map((c) => [c.slug, c]));
+  const examInView = (slug) => !courses.get(slug)?.exam?.completed || todoSubject === slug;
   const allRows = schedule.days.flatMap((day) => day.rows);
   let records = {}, message = '', view = new URLSearchParams(location.search).get('view') === 'todo' ? 'todo' : 'day', showRoutine = true;
   let customTodos = [], todoEdits = {}, deletedTodos = [], editingId = null, deletedTodo = null;
@@ -97,7 +98,7 @@ export function mountDatedPlan(root, data) {
   }
   function renderTotals() {
     if (view === 'todo' && todoSource === 'exam') {
-      const rows = examTasks(), done = rows.filter((r) => records[r.id]?.done).length;
+      const rows = examTasks().filter((r) => examInView(r.slug)), done = rows.filter((r) => records[r.id]?.done).length;
       root.querySelector('#dated-progress').innerHTML = `<h2>시험 자료 체크 ${done}/${rows.length}</h2><progress value="${done}" max="${rows.length || 1}" aria-label="시험 자료 완료"></progress><p>단원 학습 → 수업 필기 확인 → 지정 문제 재풀이. 기존 시간표의 완료 기록과 별도로 체크합니다.</p>`;
       return;
     }
@@ -109,12 +110,13 @@ export function mountDatedPlan(root, data) {
   }
   function todoHTML() {
     const today = kstToday();
-    const groups = subjectTodos(schedule, data.courses, records, { period: todoPeriod, today, subject: todoSubject, hideDone, rows: visibleTasks(), sourceOrder: todoSource === 'exam' });
+    const groups = subjectTodos(schedule, data.courses, records, { period: todoPeriod, today, subject: todoSubject, hideDone, rows: visibleTasks(), sourceOrder: todoSource === 'exam' })
+      .filter((g) => todoSource !== 'exam' || examInView(g.slug));
     const count = groups.reduce((n, g) => n + g.total, 0), done = groups.reduce((n, g) => n + g.done, 0);
     return `<div class="td-heading"><div><p class="fp-eyebrow">SUBJECT TO-DO</p><h2>${todoSource === 'exam' ? '시험 자료별 체크리스트' : '기존 시간표의 할 일'}</h2></div><strong id="todo-count" role="status">${done} / ${count}<small>선택한 범위 완료</small></strong></div>
       <div class="td-source-tabs" role="group" aria-label="할 일 목록 선택"><button class="tool" data-todo-source="exam" aria-pressed="${todoSource === 'exam'}">시험 공부</button><button class="tool" data-todo-source="schedule" aria-pressed="${todoSource === 'schedule'}">기존 시간표 TODO</button></div>
-      <p class="td-source-note">${todoSource === 'exam' ? '공부 날짜는 수정에서 지정할 수 있어요. ⋯에서 범위와 자료 링크를 확인하세요.' : '기존 날짜별 공부·과제 목록과 완료 기록을 그대로 보관합니다.'}</p>
-      <div class="td-filters"><label>공부 날짜<select id="todo-period"><option value="all" ${todoPeriod === 'all' ? 'selected' : ''}>전체 (날짜 미정 포함)</option><option value="today" ${todoPeriod === 'today' ? 'selected' : ''}>오늘</option><option value="upcoming" ${todoPeriod === 'upcoming' ? 'selected' : ''}>오늘 이후</option></select></label><label>과목<select id="todo-subject"><option value="all">모든 과목</option>${[...data.courses, { slug: 'project', title: '발표·프로젝트·기타' }].map((c) => `<option value="${c.slug}" ${todoSubject === c.slug ? 'selected' : ''}>${esc(c.title)}</option>`).join('')}</select></label><label class="td-hide"><input type="checkbox" id="todo-hide" ${hideDone ? 'checked' : ''}>완료한 일 숨기기</label></div>
+      <p class="td-source-note">${todoSource === 'exam' ? `종료한 퀴즈의 체크 기록은 과목을 선택하면 볼 수 있어요.` : '기존 날짜별 공부·과제 목록과 완료 기록을 그대로 보관합니다.'}</p>
+      <div class="td-filters"><label>공부 날짜<select id="todo-period"><option value="all" ${todoPeriod === 'all' ? 'selected' : ''}>전체 (날짜 미정 포함)</option><option value="today" ${todoPeriod === 'today' ? 'selected' : ''}>오늘</option><option value="upcoming" ${todoPeriod === 'upcoming' ? 'selected' : ''}>오늘 이후</option></select></label><label>과목<select id="todo-subject"><option value="all">모든 과목</option>${[...data.courses, { slug: 'project', title: '발표·프로젝트·기타' }].map((c) => `<option value="${c.slug}" ${todoSubject === c.slug ? 'selected' : ''}>${esc(c.title)}${c.exam?.completed ? ' (종료)' : ''}</option>`).join('')}</select></label><label class="td-hide"><input type="checkbox" id="todo-hide" ${hideDone ? 'checked' : ''}>완료한 일 숨기기</label></div>
       <p class="td-storage">이 기기·브라우저에 자동 저장 · 다른 기기로 옮길 때는 기록 백업/가져오기 사용</p>
       <div class="td-actions"><button class="fp-primary" id="todo-add">+ 할 일 추가</button><p id="todo-status" role="status">${esc(message)}</p>${deletedTodo ? '<button class="tool" id="todo-undo">삭제 취소</button>' : ''}</div>
       <div class="td-board">${groups.map((g) => `<section class="td-subject" data-subject="${g.slug}" aria-label="${esc(g.title)} 할 일"><div class="td-subject-head"><h3>${esc(g.title)}</h3><span>${g.done}/${g.total}</span><button class="td-mini" data-add-subject="${g.slug}" aria-label="${esc(g.title)} 할 일 추가">+</button></div><progress value="${g.done}" max="${g.total || 1}" aria-label="${esc(g.title)} 할 일 완료"></progress>${g.rows.length ? todoGroupRows(g.rows) : `<p class="td-empty">${g.total && g.done === g.total ? '이 범위의 할 일을 모두 마쳤어요.' : '이 범위에 예정된 할 일이 없어요.'}</p>`}</section>`).join('')}</div>${trashHTML()}`;
