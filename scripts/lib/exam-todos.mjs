@@ -4,7 +4,7 @@ import { rankEmwavesTodos } from './emwaves-priorities.mjs';
 const config = {
   advmech: {
     first: 23, preview: 43,
-    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['dm1116'], ['dm1123'], ['dm1125'], ['m1130'], ['m1207'], ['dm1207'], ['dm1209'], ['m1209']],
+    lectures: [['m1102'], ['m1103'], ['m1109'], ['m1111'], ['m1116'], ['dm1116'], ['m1123'], ['dm1123'], ['m1125'], ['dm1125'], ['m1130'], ['m1207'], ['dm1207'], ['m1209'], ['dm1209']],
     homework: [['HW3', '2026-11-24']],
     goal: '가정과 좌표를 적고 운동방정식부터 결과까지 백지 유도. 경계조건·초기조건을 바꾼 문제를 다시 풀고 오류를 메모한다.',
   },
@@ -113,6 +113,13 @@ export function buildExamTodos(courses, labChecklist) {
         details: `${recorded || handwritten ? '수업에서 다룬 유도와 예제를 필기를 가리고 재현한다.' : '해당 날짜의 자료를 읽고 핵심 유도·예제를 재현한다. 자료 날짜가 실제 수업일·완료 진도를 보장하지 않는다.'} ${ls.flatMap((l) => l.summary || []).map(clean).join(' ')}`,
         sources: ls.map((l) => link('lecture', l.id, `${md(l.date)} · ${clean(l.title)}`)),
       });
+      if (slug === 'advmech') {
+        const row = courseRows.at(-1);
+        row.category = recorded ? '수업 필기 · 날짜별' : 'Lecture 노트 · 파일별';
+        if (!recorded) row.title = first.id === 'm1116'
+          ? '11/16 Lecture 노트 · 분자 진동·세 진자'
+          : `${md(first.date)} Lecture 노트 · ${title.replace(/^결석 보충\s*·\s*/, '')}`;
+      }
     }
     for (const [id, date] of c.homework) {
       const h = homework.find((h) => h.id === id);
@@ -137,6 +144,14 @@ export function buildExamTodos(courses, labChecklist) {
           details: `문항은 아래 지정 과제 링크에서 확인하고 풀이를 가린 채 처음부터 다시 푼다. 틀린 단계와 적용 조건을 메모한다. 제출 완료와 별도의 시험 공부 체크다.${!p.unit ? ' 문항 원문과 단원 연결은 미확인: 임의로 단원을 배정하지 않았다.' : ''}`,
           sources: [link('hw', p.num, `${prefix} · ${p.num}`)],
         });
+        if (slug === 'advmech') {
+          const problem = p.num === '12.160-proof' ? '식 (12.160) 직교성 증명' : `문제 ${p.num}`;
+          const row = courseRows.at(-1);
+          row.category = `${id} · 문제별`;
+          row.title = `${id} · ${problem}`;
+          row.reading = `T&M 5판 · ${problem} · ${md(date)} 출제`;
+          row.details = `${clean(p.title)} ${row.details}`;
+        }
         if (slug === 'astro1') {
           const problem = clean(p.title).replace(/^교재\s*/, '').replace(/\s*· 단원 배정은 원문 확인 후$/, '');
           Object.assign(courseRows.at(-1), {
@@ -162,6 +177,17 @@ export function buildExamTodos(courses, labChecklist) {
         });
       }
       rows.push(...rankEmwavesTodos(courseRows));
+    } else if (slug === 'advmech') {
+      // Preserve old IDs and saved records without duplicating chapter-level tasks.
+      const problems = courseRows.filter((row) => row.id.includes(':hw:'));
+      const notes = courseRows.filter((row) => row.id.includes(':lecture:') && !row.id.endsWith(':m1102'));
+      const notices = courseRows.filter((row) => row.id.includes(':notice:'));
+      const previous = courseRows.filter((row) => row.id.includes(':unit:') || row.id.endsWith(':lecture:m1102'));
+      for (const row of previous) {
+        row.savedOnly = true;
+        row.category = '기존 단원·범위 밖 복습 기록';
+      }
+      rows.push(...problems, ...notes, ...notices, ...previous);
     } else if (slug === 'astro1') {
       // Keep IDs for saved checks/notes while making assigned problems the default list.
       const problems = courseRows.filter((row) => row.id.includes(':hw:'));
