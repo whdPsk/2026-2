@@ -137,6 +137,14 @@ export function buildExamTodos(courses, labChecklist) {
           details: `문항은 아래 지정 과제 링크에서 확인하고 풀이를 가린 채 처음부터 다시 푼다. 틀린 단계와 적용 조건을 메모한다. 제출 완료와 별도의 시험 공부 체크다.${!p.unit ? ' 문항 원문과 단원 연결은 미확인: 임의로 단원을 배정하지 않았다.' : ''}`,
           sources: [link('hw', p.num, `${prefix} · ${p.num}`)],
         });
+        if (slug === 'astro1') {
+          const problem = clean(p.title).replace(/^교재\s*/, '').replace(/\s*· 단원 배정은 원문 확인 후$/, '');
+          Object.assign(courseRows.at(-1), {
+            category: `${id} · ${h.probs.length}문항`,
+            title: `${id} · ${problem}`,
+            reading: `교재 ${problem} · ${md(date)} 출제`,
+          });
+        }
       }
     }
     if (slug === 'emwaves') {
@@ -154,6 +162,15 @@ export function buildExamTodos(courses, labChecklist) {
         });
       }
       rows.push(...rankEmwavesTodos(courseRows));
+    } else if (slug === 'astro1') {
+      // Keep IDs for saved checks/notes while making assigned problems the default list.
+      const problems = courseRows.filter((row) => row.id.includes(':hw:'));
+      const previous = courseRows.filter((row) => !row.id.includes(':hw:'));
+      for (const row of previous) {
+        row.savedOnly = true;
+        row.category = '기존 단원·강의 복습 기록';
+      }
+      rows.push(...problems, ...previous);
     } else {
       rows.push(...courseRows);
     }
