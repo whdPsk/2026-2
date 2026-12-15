@@ -133,7 +133,7 @@ for (const [slug,prev,date,start] of focus) {
   const tasks = datedRows.filter(r => (r.date === prev && (slug !== 'astro1' || r.start >= 650) || r.date === date && r.start < start) && r.slug && ['study','assignment'].includes(r.kind));
   assert(tasks.every(r => r.slug === slug), 'Another subject in exam focus window: '+slug);
 }
-const astroExam = datedRows.find(r => r.kind === 'exam' && r.title === '천체물리학개론1 기말고사');
+const astroExam = datedRows.find(r => r.kind === 'exam' && r.title.startsWith('천체물리학개론1 기말고사'));
 assert.equal(astroExam.date,'2026-12-15'); assert.equal(astroExam.start,840); assert.equal(astroExam.end,915);
 const hw6 = datedRows.filter(r=>r.title.includes('HW6'));
 assert.equal(duration(hw6),300); assert(hw6.every(r=>r.date<'2026-11-26'||r.date==='2026-11-26'&&r.end<=840));
