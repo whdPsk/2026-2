@@ -1,27 +1,27 @@
-<div class="am-goal"><b>기말 4 / 21</b> 한 개의 좌표변환으로 두 에너지를 동시에 대각화하고 초기조건을 사영한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=12.9">HW3 3번</a> <a href="#/examples?e=12.2">예제 12.2</a> <a href="#/examples?e=12.3">예제 12.3</a> <a href="#/examples?e=12.4">예제 12.4</a></div></div>
-<div class="predict"><b>◈ 먼저 예측하기.</b> U20에서 대칭 실행렬의 고유벡터는 직교했다. 이번 문제 \(A\vb a=\omega^2m\vb a\)에서는 고유벡터가 보통의 의미(\(\vb a_r\cdot\vb a_s=0\))로 직교할까, 아니면 \(m\)이 끼어든 다른 의미로 직교할까? 그리고 고유벡터로 좌표를 바꾸면 \(T\)와 \(U\)가 <b>동시에</b> 대각이 되어 Lagrangian이 독립 진동자들의 합이 될 것이다 — 증명의 핵심 한 줄은?</div>
+<div class="am-goal"><b>기말 4 / 21</b> 한 개의 좌표변환으로 두 에너지를 동시에 대각화하고 initial conditions를 사영한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=12.9">HW3 3번</a> <a href="#/examples?e=12.2">예제 12.2</a> <a href="#/examples?e=12.3">예제 12.3</a> <a href="#/examples?e=12.4">예제 12.4</a></div></div>
+<div class="predict"><b>◈ 먼저 예측하기.</b> U20에서 대칭 실행렬의 eigenvector는 직교했다. 이번 문제 \(A\vb a=\omega^2m\vb a\)에서는 eigenvector가 보통의 의미(\(\vb a_r\cdot\vb a_s=0\))로 직교할까, 아니면 \(m\)이 끼어든 다른 의미로 직교할까? 그리고 eigenvector로 좌표를 바꾸면 \(T\)와 \(U\)가 <b>동시에</b> 대각이 되어 Lagrangian이 독립 진동자들의 합이 될 것이다 — 증명의 핵심 한 줄은?</div>
 
-<h4>12.5–12.6 고유벡터의 직교성과 정규 좌표 <span class="en">orthogonality & normal coordinates</span></h4>
+<h4>12.5–12.6 Orthogonality & normal coordinates</h4>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 1</span>\(m\)-가중 직교성 \(\sum_{jk}m_{jk}a_{jr}a_{ks}=\delta_{rs}\) — 교재 식 (12.51)–(12.58)</div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 1</span>\(m\)-가중 orthogonality \(\sum_{jk}m_{jk}a_{jr}a_{ks}=\delta_{rs}\) — 교재 식 (12.51)–(12.58)</div>
 <ol>
 <li>\(\omega_s^2\sum_jm_{jk}a_{js}=\sum_jA_{jk}a_{js}\), \(\omega_r^2\sum_km_{jk}a_{kr}=\sum_kA_{jk}a_{kr}\) (대칭성 사용).</li>
 <li>첫 식에 \(a_{kr}\)을 곱해 \(k\)로, 둘째에 \(a_{js}\)를 곱해 \(j\)로 합하면 우변이 같다. 빼면
 \[ (\omega_r^2-\omega_s^2)\sum_{jk}m_{jk}a_{jr}a_{ks}=0 . \]</li>
-<li>\(r\ne s\), 비축퇴 → \(\sum m_{jk}a_{jr}a_{ks}=0\). \(r=s\)이면 이 합은 운동에너지와 관련되어 양수(\(T&gt;0\)).</li>
-<li>비율만 정해져 있던 \(a_{jr}\)을 <b>정규화</b>: \(\sum_{jk}m_{jk}a_{jr}a_{kr}=1\). 합치면 \(\boxed{\sum_{jk}m_{jk}a_{jr}a_{ks}=\delta_{rs}}\), 행렬로 \(\mathsf a^{\mathsf T}m\,\mathsf a=\mathbb 1\).</li>
-<li>\(m=\mathbb 1\)(질량이 같고 직교 좌표)이면 보통의 직교성. 축퇴가 있으면 그 부분공간에서 직교하게 고를 수 있다(U31).</li>
+<li>\(r\ne s\), nondegenerate → \(\sum m_{jk}a_{jr}a_{ks}=0\). \(r=s\)이면 이 합은 kinetic energy와 관련되어 양수(\(T&gt;0\)).</li>
+<li>비율만 정해져 있던 \(a_{jr}\)을 <b>normalization</b>: \(\sum_{jk}m_{jk}a_{jr}a_{kr}=1\). 합치면 \(\boxed{\sum_{jk}m_{jk}a_{jr}a_{ks}=\delta_{rs}}\), 행렬로 \(\mathsf a^{\mathsf T}m\,\mathsf a=\mathbb 1\).</li>
+<li>\(m=\mathbb 1\)(질량이 같고 직교 좌표)이면 보통의 orthogonality. degeneracy가 있으면 그 부분공간에서 직교하게 고를 수 있다(U31).</li>
 </ol></div>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 2</span>정규 좌표와 Lagrangian의 분리 — Example 12.2 <b>(필수)</b></div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 2</span>normal coordinate와 Lagrangian의 분리 — Example 12.2 <b>(필수)</b></div>
 <ol>
-<li>정규화 때문에 잃은 진폭 자유도를 복소 척도 \(\beta_r\)로: \(q_j=\sum_r\beta_ra_{jr}e^{i\omega_rt}\). 정의
+<li>normalization 과정에서 빠진 진폭의 자유도를 복소 척도 \(\beta_r\)로: \(q_j=\sum_r\beta_ra_{jr}e^{i\omega_rt}\). 정의
 \[ \eta_r(t)\equiv\beta_re^{i\omega_rt},\qquad q_j=\sum_ra_{jr}\eta_r\quad(\vb q=\mathsf a\boldsymbol\eta). \]</li>
-<li>\(T=\tfrac12\sum_{jk}m_{jk}\dot q_j\dot q_k=\tfrac12\sum_{rs}\left(\sum_{jk}m_{jk}a_{jr}a_{ks}\right)\dot\eta_r\dot\eta_s=\tfrac12\sum_r\dot\eta_r^2\) (직교정규성).</li>
+<li>\(T=\tfrac12\sum_{jk}m_{jk}\dot q_j\dot q_k=\tfrac12\sum_{rs}\left(\sum_{jk}m_{jk}a_{jr}a_{ks}\right)\dot\eta_r\dot\eta_s=\tfrac12\sum_r\dot\eta_r^2\) (orthonormality).</li>
 <li>\(U=\tfrac12\sum_{rs}\left(\sum_{jk}A_{jk}a_{jr}a_{ks}\right)\eta_r\eta_s\), 괄호 \(=\omega_s^2\sum m_{jk}a_{jr}a_{ks}=\omega_r^2\delta_{rs}\) → \(U=\tfrac12\sum_r\omega_r^2\eta_r^2\).</li>
 <li>\[ \boxed{\ L=\tfrac12\sum_r\left(\dot\eta_r^2-\omega_r^2\eta_r^2\right)\ }\ \Rightarrow\ \ddot\eta_r+\omega_r^2\eta_r=0 . \]
-\(n\)개의 독립 조화진동자. \(\{m\}\)과 \(\{A\}\)가 <b>동시에</b> 대각화(Weierstrass, 1858).</li>
-<li>역변환 \(\boldsymbol\eta=\mathsf a^{\mathsf T}m\,\vb q\) — 초기조건에서 각 모드의 진폭을 뽑는 공식. <b>정규 모드</b>: 한 \(\eta_r\)만 0이 아닌 운동.</li>
+\(n\)개의 독립 harmonic oscillator. \(\{m\}\)과 \(\{A\}\)가 <b>동시에</b> 대각화(Weierstrass, 1858).</li>
+<li>역변환 \(\boldsymbol\eta=\mathsf a^{\mathsf T}m\,\vb q\) — initial conditions에서 각 mode의 진폭을 뽑는 공식. <b>normal mode</b>: 한 \(\eta_r\)만 0이 아닌 운동.</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 3</span>Example 12.4 — 용수철로 이은 두 진자</div>
@@ -30,40 +30,40 @@
 \[ T=\tfrac12mb^2(\dot\theta_1^2+\dot\theta_2^2),\quad U\approx\tfrac12mgb(\theta_1^2+\theta_2^2)+\tfrac12\kappa b^2(\theta_1-\theta_2)^2 . \]</li>
 <li>\(|A-\omega^2m|=0\) → \(mg+\kappa b-\omega^2mb=\pm\kappa b\):
 \[ \omega_1^2=\frac gb\ (\theta_1=\theta_2,\ \text{용수철 쉼}),\qquad \omega_2^2=\frac gb+\frac{2\kappa}m\ (\theta_1=-\theta_2). \]</li>
-<li>정규 좌표 \(\eta_1\propto\theta_1+\theta_2\), \(\eta_2\propto\theta_1-\theta_2\). 교실에서 쉽게 시연 가능.</li>
+<li>normal coordinate \(\eta_1\propto\theta_1+\theta_2\), \(\eta_2\propto\theta_1-\theta_2\). 교실에서 쉽게 시연 가능.</li>
 </ol></div>
 
-<div class="formula"><div class="ftitle">암기 — 정규 좌표</div>
+<div class="formula"><div class="ftitle">암기 — normal coordinate</div>
 \[ \mathsf a^{\mathsf T}m\mathsf a=\mathbb 1,\quad \mathsf a^{\mathsf T}A\mathsf a=\mathrm{diag}(\omega_r^2),\quad \vb q=\mathsf a\boldsymbol\eta,\quad L=\tfrac12\sum(\dot\eta_r^2-\omega_r^2\eta_r^2) \]</div>
 
-<div class="derive"><div class="dtitle">11/11 강의안 복습 · 초기조건에서 각 모드 꺼내기</div>
+<div class="derive"><div class="dtitle">11/11 강의안 복습 · initial conditions에서 각 mode 꺼내기</div>
 <p class="note">11/11 eTL 강의안 §12.5–12.6을 바탕으로 한 복습이다. 실제 수업에서 어디까지 다뤘는지는 확인되지 않았다. <a href="#/lecture?l=m1111">강의안과 확인 상태</a></p>
-<p>질량행렬을 \(M\), 복원력행렬을 \(K\)라 하고 \(K\mathbf a_r=\omega_r^2 M\mathbf a_r\)에서 시작한다. 두 식을 서로 곱해 빼면 \((\omega_r^2-\omega_s^2)\mathbf a_s^{\mathsf T}M\mathbf a_r=0\)이다. 축퇴한 경우에는 같은 고유공간에서 \(M\)-내적으로 직교화한다. [[M1111.3]]</p>
-<p>정규화한 열벡터를 \(S=(\mathbf a_1,\ldots,\mathbf a_n)\)에 모으면 \(S^{\mathsf T}MS=I\), \(S^{\mathsf T}KS=\mathrm{diag}(\omega_r^2)\). 원래 변위와 속도에서 모드별 초기값을 구한다. [[M1111.4, M1111.5]]</p>
+<p>mass matrix를 \(M\), stiffness matrix를 \(K\)라 하고 \(K\mathbf a_r=\omega_r^2 M\mathbf a_r\)에서 시작한다. 두 식을 서로 곱해 빼면 \((\omega_r^2-\omega_s^2)\mathbf a_s^{\mathsf T}M\mathbf a_r=0\)이다. degeneracy가 있는 경우에는 같은 eigenspace에서 \(M\)-내적으로 직교화한다. [[M1111.3]]</p>
+<p>정규화한 열벡터를 \(S=(\mathbf a_1,\ldots,\mathbf a_n)\)에 모으면 \(S^{\mathsf T}MS=I\), \(S^{\mathsf T}KS=\mathrm{diag}(\omega_r^2)\). 원래 변위와 속도에서 mode별 초기값을 구한다. [[M1111.4, M1111.5]]</p>
 \[\eta_r(0)=\mathbf a_r^{\mathsf T}M\mathbf q(0),\quad
 \dot\eta_r(0)=\mathbf a_r^{\mathsf T}M\dot{\mathbf q}(0),\quad
 \eta_r(t)=\eta_r(0)\cos\omega_rt+\frac{\dot\eta_r(0)}{\omega_r}\sin\omega_rt.\]
-<p>마지막 식은 \(\omega_r&gt;0\)에 적용한다. 영모드에서는 \(\ddot\eta_r=0\)이므로 \(\eta_r(t)=\eta_r(0)+\dot\eta_r(0)t\)다. Example 12.2의 분리 유도부터 보고, 12.3·12.4에서 행렬과 모드를 직접 구성해 확인한다. [[M1111.2, M1111.6]]</p></div>
+<p>마지막 식은 \(\omega_r&gt;0\)에 적용한다. zero mode에서는 \(\ddot\eta_r=0\)이므로 \(\eta_r(t)=\eta_r(0)+\dot\eta_r(0)t\)다. Example 12.2의 분리 유도부터 보고, 12.3·12.4에서 행렬과 mode를 직접 구성해 확인한다. [[M1111.2, M1111.6]]</p></div>
 
-<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>정규화하지 않은 고유벡터로도 푸는 법</div>
-\(S=(a_1,\ldots,a_n)\)에 고유벡터를 열로 놓고 \(q=S\eta\)로 정한다. \(M\)과 \(A\)를 서로 다른 기저에서 각각 대각화하면 두 에너지에 쓰인 좌표가 달라져 \(L=T-U\)를 한 좌표로 쓸 수 없다. [[B1116.1]]
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>정규화하지 않은 eigenvector로도 푸는 법</div>
+\(S=(a_1,\ldots,a_n)\)에 eigenvector를 열로 놓고 \(q=S\eta\)로 정한다. \(M\)과 \(A\)를 서로 다른 기저에서 각각 대각화하면 두 에너지에 쓰인 좌표가 달라져 \(L=T-U\)를 한 좌표로 쓸 수 없다. [[B1116.1]]
 <p>\(a_r^TMa_s=0\ (r\ne s)\)만 확보했다면 \(q=\sum a_r\eta_r\)에 \(a_s^TM\)을 곱해</p>
 \[\eta_s(0)=\frac{a_s^TMq(0)}{a_s^TMa_s},\qquad
 \dot\eta_s(0)=\frac{a_s^TM\dot q(0)}{a_s^TMa_s}.\]
 질량 규격화한 경우만 분모가 1이다. \(\omega_s=0\)이면 사인항에 0으로 나누지 말고 \(\eta_s(0)+t\dot\eta_s(0)\)를 쓴다.
-<p><b>진자 변형.</b> 추까지 길이가 \(b\), 용수철 부착점까지 거리가 \(h\)라면 늘어난 길이는 \(h(\theta_2-\theta_1)\). 역상 모드의 \(\omega^2\)는 \(g/b+2\kappa h^2/(mb^2)\)가 된다. 교재 예처럼 \(h=b\)인 경우와 비교한다.</p>
+<p><b>진자 변형.</b> 추까지 길이가 \(b\), 용수철 부착점까지 거리가 \(h\)라면 늘어난 길이는 \(h(\theta_2-\theta_1)\). 역상 mode의 \(\omega^2\)는 \(g/b+2\kappa h^2/(mb^2)\)가 된다. 교재 예처럼 \(h=b\)인 경우와 비교한다.</p>
 </div>
 
 <h4>체크포인트</h4>
 <div class="qz" data-q="u29-review"><div class="qq">질량 규격화한 \(S\)에서 \(S^{-1}=S^T\)라고 써도 되는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>일반적으로 \(S^{-1}=S^TM\)이다. \(S^TMS=I\) 양변에 오른쪽에서 \(S^{-1}\)을 곱하면 바로 나온다.</p></div></div>
 
-<div class="qz" data-q="u29-1"><div class="qq">(시험형) 고유벡터가 \(\sum m_{jk}a_{jr}a_{ks}=0\) (\(r\ne s\))을 만족함을 증명하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1. U20(주축 직교성)과 같은 구조 — \(m\)이 끼어 있을 뿐.</p></div></div>
+<div class="qz" data-q="u29-1"><div class="qq">(시험형) eigenvector가 \(\sum m_{jk}a_{jr}a_{ks}=0\) (\(r\ne s\))을 만족함을 증명하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1. U20(주축 orthogonality)과 같은 구조 — \(m\)이 끼어 있을 뿐.</p></div></div>
 
-<div class="qz" data-q="u29-2"><div class="qq">정규 좌표로 쓰면 \(T\)와 \(U\)가 동시에 대각이 됨을 보여라(Example 12.2).</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2의 2–4단계. 핵심 한 줄: \(\sum_{jk}A_{jk}a_{jr}a_{ks}=\omega_s^2\sum_{jk}m_{jk}a_{jr}a_{ks}\) (고유값 방정식을 대입).</p></div></div>
+<div class="qz" data-q="u29-2"><div class="qq">normal coordinate로 쓰면 \(T\)와 \(U\)가 동시에 대각이 됨을 보여라(Example 12.2).</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2의 2–4단계. 핵심 한 줄: \(\sum_{jk}A_{jk}a_{jr}a_{ks}=\omega_s^2\sum_{jk}m_{jk}a_{jr}a_{ks}\) (eigenvalue 방정식을 대입).</p></div></div>
 
-<div class="qz" data-q="u29-3"><div class="qq">두 결합 진동자(U26, 질량 \(M\))의 정규화된 고유벡터를 구하라. \(\mathsf a^{\mathsf T}m\mathsf a=\mathbb 1\)을 확인하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\vb a_1=\frac1{\sqrt{2M}}(1,-1)\), \(\vb a_2=\frac1{\sqrt{2M}}(1,1)\). \(\vb a_r^{\mathsf T}(M\mathbb 1)\vb a_r=M\cdot\frac{2}{2M}=1\) ✓, 교차 \(M\cdot\frac{1-1}{2M}=0\) ✓. (교재 식 12.80.)</p></div></div>
+<div class="qz" data-q="u29-3"><div class="qq">two coupled oscillators(U26, 질량 \(M\))의 정규화된 eigenvector를 구하라. \(\mathsf a^{\mathsf T}m\mathsf a=\mathbb 1\)을 확인하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\vb a_1=\frac1{\sqrt{2M}}(1,-1)\), \(\vb a_2=\frac1{\sqrt{2M}}(1,1)\). \(\vb a_r^{\mathsf T}(M\mathbb 1)\vb a_r=M\cdot\frac{2}{2M}=1\) ✓, 교차 \(M\cdot\frac{1-1}{2M}=0\) ✓. (교재 식 12.80.)</p></div></div>
 
-<div class="qz" data-q="u29-4"><div class="qq">Example 12.4에서 진자 하나만 \(\theta_0\) 당겼다 놓았다. \(\theta_1(t)\), \(\theta_2(t)\)를 쓰라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\theta_1+\theta_2=\theta_0\cos\omega_1t\), \(\theta_1-\theta_2=\theta_0\cos\omega_2t\) → \(\theta_1=\tfrac{\theta_0}2(\cos\omega_1t+\cos\omega_2t)\), \(\theta_2=\tfrac{\theta_0}2(\cos\omega_1t-\cos\omega_2t)\). \(\kappa\) 작으면 맥놀이(U27).</p></div></div>
+<div class="qz" data-q="u29-4"><div class="qq">Example 12.4에서 진자 하나만 \(\theta_0\) 당겼다 놓았다. \(\theta_1(t)\), \(\theta_2(t)\)를 쓰라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\theta_1+\theta_2=\theta_0\cos\omega_1t\), \(\theta_1-\theta_2=\theta_0\cos\omega_2t\) → \(\theta_1=\tfrac{\theta_0}2(\cos\omega_1t+\cos\omega_2t)\), \(\theta_2=\tfrac{\theta_0}2(\cos\omega_1t-\cos\omega_2t)\). \(\kappa\) 작으면 beats(U27).</p></div></div>
 
-<p>정규좌표의 에너지 식은 실제 변위인 실수 좌표로 계산한다. 복소 지수는 계산용 표기이며, 물리적 변위의 실수부를 취한 뒤 제곱해야 한다. 복소 진폭을 그대로 제곱한 값을 실제 에너지로 쓰지 않는다.</p>
-<div class="am-links am-nav"><a href="#/u28">← 이전 단원</a> <a href="#/hw?p=12.9">HW3 3번</a> <a href="#/u30">다음 · 분자 진동 →</a> </div>
+<p>normal coordinate의 에너지 식은 실제 변위인 실수 좌표로 계산한다. 복소 지수는 계산용 표기이며, 물리적 변위의 실수부를 취한 뒤 제곱해야 한다. 복소 진폭을 그대로 제곱한 값을 실제 에너지로 쓰지 않는다.</p>
+<div class="am-links am-nav"><a href="#/u28">← 이전 단원</a> <a href="#/hw?p=12.9">HW3 3번</a> <a href="#/u30">다음 · molecular vibrations →</a> </div>

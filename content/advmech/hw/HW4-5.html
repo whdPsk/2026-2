@@ -1,8 +1,8 @@
-<div class="stmt"><b>HW4 5번</b> · \(L=mc^2(1-\sqrt{1-\dot x^2/c^2})-kx^2/2\), 최대 변위 \(a\). 운동방정식과 에너지 적분을 얻고 \(\kappa=(a/2)\sqrt{k/(mc^2)}\)를 써서 주기의 첫 보정을 구하라. [[MHW4.5]]</div><!--/stmt-->
-<div class="sol"><div class="alabel">풀이 · 상대론적 조화진동자의 주기</div>
+<div class="stmt"><b>HW4 5번</b> · \(L=mc^2(1-\sqrt{1-\dot x^2/c^2})-kx^2/2\), 최대 변위 \(a\). equation of motion과 에너지 적분을 얻고 \(\kappa=(a/2)\sqrt{k/(mc^2)}\)를 써서 주기의 첫 보정을 구하라. [[MHW4.5]]</div><!--/stmt-->
+<div class="sol"><div class="alabel">풀이 · 상대론적 harmonic oscillator의 주기</div>
 \(p=\partial L/\partial\dot x=m\gamma\dot x\)이고 1차원에서 \(\dot p=m\gamma^3\ddot x\). 따라서 \(m\gamma^3\ddot x=-kx\). 양변에 \(\dot x\)를 곱하고 \(mc^2\dot\gamma=m\gamma^3\dot x\ddot x\)를 쓰면
 \[E=\gamma mc^2+\tfrac12kx^2=mc^2+\tfrac12ka^2.\]
-주어진 \(L\)에는 상수 \(+mc^2\)가 있으므로 정준 해밀토니안은 \(H=E-mc^2\). 회귀점에서 \(\dot x=0\)이다.
+주어진 \(L\)에는 상수 \(+mc^2\)가 있으므로 정준 Hamiltonian은 \(H=E-mc^2\). 회귀점에서 \(\dot x=0\)이다.
 <p>\(x=a\sin\phi\)라 두면 \(\gamma=1+2\kappa^2\cos^2\phi\). 사분 주기에서 \(|\dot x|=c\sqrt{\gamma^2-1}/\gamma\)이고 \(\sqrt{\gamma^2-1}=2\kappa\cos\phi\sqrt{1+\kappa^2\cos^2\phi}\).</p>
 \[\tau=4\int_0^a\frac{dx}{|\dot x|}=\frac{2a}{\kappa c}\int_0^{\pi/2}\frac{1+2\kappa^2\cos^2\phi}{\sqrt{1+\kappa^2\cos^2\phi}}\,d\phi.\]
 \(z=\kappa^2\cos^2\phi\)에 대해 \((1+2z)(1+z)^{-1/2}=1+3z/2+O(z^2)\). 코사인 제곱 적분은 \(\pi/4\)이므로

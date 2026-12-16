@@ -1,9 +1,9 @@
-<div class="am-goal"><b>기말 17 / 21</b> 왕복 여행의 고유시간, 동시라고 배정한 지구 시각, 망원경으로 보이는 지구 시각을 구분한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/examples?e=14.5">예제 14.5</a></div></div>
+<div class="am-goal"><b>기말 17 / 21</b> 왕복 여행의 proper time, 동시라고 배정한 지구 시각, 망원경으로 보이는 지구 시각을 구분한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/examples?e=14.5">예제 14.5</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> Mary(30세)는 \(0.8c\)로 8광년 떨어진 행성에 갔다 돌아오고, 쌍둥이 Frank는 지구에 남는다. Frank는 "Mary의 시계가 느리다"고 하고, Mary는 "Frank가 움직이니 Frank의 시계가 느리다"고 한다. 둘이 다시 만나 나이를 비교하면 결과는 하나뿐이다. 누가 더 젊을까? 대칭은 어디서 깨질까?</div>
 
-<h4>14.6 쌍둥이 역설 <span class="en">twin paradox</span></h4>
+<h4>14.6 Twin paradox</h4>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 1</span>Frank(관성계)의 계산 <b>(필수)</b></div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 1</span>Frank(inertial frame)의 계산 <b>(필수)</b></div>
 <ol>
 <li>편도 거리 8 ly, 속도 \(0.8c\) → 편도 10년, 왕복 20년. Frank는 50세.</li>
 <li>Mary의 시계는 \(\gamma=1/\sqrt{1-0.64}=5/3\)배 느리다 → 편도 \(10\times0.6=6\)년, 왕복 12년. Mary는 42세.</li>
@@ -12,38 +12,38 @@
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>대칭은 왜 깨지는가 — 동시선의 도약</div>
 <ol>
-<li>Frank는 줄곧 한 관성계에 있다. Mary는 반환점에서 <b>관성계를 바꾼다</b>(가속을 몸으로 느낀다). 두 사람은 대칭이 아니다.</li>
-<li>Mary의 편도(외행) 관성계에서, 도착 순간(Mary 시간 6년)과 "동시인" Frank의 시각은? Mary에게는 Frank의 시계가 느리므로 \(6\times0.6=3.6\)년.</li>
-<li>복귀 관성계로 갈아타면 동시선이 기울기를 바꾼다. 복귀 계에서 "지금"인 Frank의 시각은 \(20-3.6=16.4\)년. <b>도약 12.8년</b> — 반환으로 바꾼 동시성 기준에서 지구 시각의 배정이 12.8년 달라진다. 지구 시계가 실제로 순간 이동하거나 시간이 누락되는 것은 아니다.</li>
-<li>합계: \(3.6+12.8+3.6=20\)년 ✓. 각 관성 구간에서 "상대의 시계가 느리다"는 주장은 모두 옳고, 모순은 동시성의 상대성(U40 유도 3)이 흡수한다.</li>
+<li>Frank는 줄곧 한 inertial frame에 있다. Mary는 반환점에서 <b>inertial frame을 바꾼다</b>(가속을 몸으로 느낀다). 두 사람은 대칭이 아니다.</li>
+<li>Mary의 편도(외행) inertial frame에서, 도착 순간(Mary 시간 6년)과 "동시인" Frank의 시각은? Mary에게는 Frank의 시계가 느리므로 \(6\times0.6=3.6\)년.</li>
+<li>복귀 inertial frame으로 갈아타면 동시선이 기울기를 바꾼다. 복귀 계에서 "지금"인 Frank의 시각은 \(20-3.6=16.4\)년. <b>도약 12.8년</b> — 반환으로 바꾼 simultaneity 기준에서 지구 시각의 배정이 12.8년 달라진다. 지구 시계가 실제로 순간 이동하거나 시간이 누락되는 것은 아니다.</li>
+<li>합계: \(3.6+12.8+3.6=20\)년 ✓. 각 관성 구간에서 "상대의 시계가 느리다"는 주장은 모두 옳고, 모순은 relativity of simultaneity(U40 유도 3)이 흡수한다.</li>
 </ol></div>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 3</span>고유 시간 = 세계선의 "길이" (U44 예고)</div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 3</span>proper time = worldline의 "길이" (U44 예고)</div>
 <ol>
 <li>\(\dd\tau=\dd t\sqrt{1-u^2/c^2}\) → \(\tau=\int\sqrt{1-u^2/c^2}\,\dd t\).</li>
-<li>두 사건(출발·재회)을 잇는 세계선 중 <b>관성 운동(직선)이 고유 시간을 최대로</b> 한다 — Euclid 기하에서 직선이 가장 짧은 것과 반대 부호. 꺾인 세계선의 Mary가 더 젊다.</li>
-<li>변분 원리 관점: 자유 입자의 작용 \(S=-mc^2\int\dd\tau\)가 극값 → 관성 운동. 이것이 U45의 Lagrangian \(L=-mc^2/\gamma\)의 기원.</li>
+<li>두 사건(출발·재회)을 잇는 worldline 중 <b>관성 운동(직선)이 proper time을 최대로</b> 한다 — Euclid 기하에서 직선이 가장 짧은 것과 반대 부호. 꺾인 worldline의 Mary가 더 젊다.</li>
+<li>variational principle 관점: 자유 입자의 작용 \(S=-mc^2\int\dd\tau\)가 극값 → 관성 운동. 이것이 U45의 Lagrangian \(L=-mc^2/\gamma\)의 기원.</li>
 </ol></div>
 
 <div class="formula"><div class="ftitle">암기 — 쌍둥이</div>
 \[ \tau_{\rm Mary}=\frac{T_{\rm Frank}}{\gamma},\qquad \tau=\int\!\sqrt{1-u^2/c^2}\,\dd t\ \ (\text{직선 세계선에서 최대}) \]
 <p class="note">\(\beta=0.8\): \(\gamma=5/3\), 8 ly 편도 → Frank 20년, Mary 12년. 신호 분석은 Example 14.5.</p></div>
-<h4>12/9 실제 강의 확인</h4><p>8광년·0.8c 예를 직접 계산했다. 지구의 고유시간은20년, 우주선은12년이다. 반환 직전·직후 관성계에서 지구의 동시 시각을3.6년·16.4년으로 다르게 배정한다. 국소 시계의 틱이나 수신 광신호가 순간 도약한다는 뜻이 아니다. 두 세계선의 \(\tau=\int\sqrt{1-v^2/c^2}\,dt\)를 비교하면 가속 구간을 짧게 만드는 극한에서도 차이가 남는다. [[DM1209.8, DM1209.9, M1209.p7]]</p>
+<h4>12/9 실제 강의 확인</h4><p>8광년·0.8c 예를 직접 계산했다. 지구의 proper time은20년, 우주선은12년이다. 반환 직전·직후 inertial frame에서 지구의 동시 시각을3.6년·16.4년으로 다르게 배정한다. 국소 시계의 틱이나 수신 광신호가 순간 도약한다는 뜻이 아니다. 두 worldline의 \(\tau=\int\sqrt{1-v^2/c^2}\,dt\)를 비교하면 가속 구간을 짧게 만드는 극한에서도 차이가 남는다. [[DM1209.8, DM1209.9, M1209.p7]]</p>
 
 <div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>반환 사건 하나에 왜 지구 시각이 여러 개 붙을까</div>
 \(c=1\)인 광년·년 단위에서 반환 사건은 \(B=(x,t)=(8,10)\)이다. 지구 사건 \((0,t_E)\)와 B가 여행자 기준에서 동시가 되려면
 \[0=\Delta t'=\gamma[(t_E-10)-v(0-8)],\quad t_E=10-8v.\]
 출발 구간은 \(v=0.8\)이라 \(3.6\)년, 귀환 구간은 \(v=-0.8\)이라 \(16.4\)년이다. B에서 실제 받은 지구 신호는 8년을 날아왔으므로 지구 시각 2년에 출발한 빛이다. [[B1209.3]]
-<figure style="margin:1em auto;max-width:620px"><svg viewBox="0 0 540 352" role="img" aria-label="지구계의 시공간도. 반환점 B를 지나는 두 동시선이 지구의 세계선과 만나는 시각은 서로 다르다." style="width:100%;display:block" fill="currentColor" font-size="14" xmlns="http://www.w3.org/2000/svg"><path d="M118 15V322H480" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="none"/><text x="83" y="16" fill="currentColor">ct</text><text x="486" y="326" fill="currentColor">x</text><path d="M118 322L238 172L118 22" fill="none" stroke="#159a89" stroke-width="3" stroke-dasharray="none"/><path d="M118 268L238 172L118 76" fill="none" stroke="#ce8037" stroke-width="2" stroke-dasharray="6 3"/><path d="M118 172H238V322" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/><text x="66" y="27" fill="currentColor">20년</text><text x="66" y="81" fill="currentColor">16.4년</text><text x="66" y="177" fill="currentColor">10년</text><text x="66" y="273" fill="currentColor">3.6년</text><text x="66" y="327" fill="currentColor">0년</text><text x="224" y="341" fill="currentColor">8 ly</text><text x="248" y="176" fill="currentColor">B (8, 10)</text><text x="275" y="82" fill="#ce8037">귀환 구간의 동시선</text><text x="275" y="271" fill="#ce8037">출발 구간의 동시선</text><text x="260" y="41" fill="#159a89">우주선 세계선</text><circle cx="238" cy="172" r="4" fill="#159a89"/><circle cx="118" cy="76" r="4" fill="#ce8037"/><circle cx="118" cy="268" r="4" fill="#ce8037"/></svg><figcaption class="note">지구계의 시공간도. 반환점 B를 지나는 두 동시선이 지구의 세계선과 만나는 시각은 서로 다르다.</figcaption></figure>
+<figure style="margin:1em auto;max-width:620px"><svg viewBox="0 0 540 352" role="img" aria-label="지구계의 시공간도. 반환점 B를 지나는 두 동시선이 지구의 세계선과 만나는 시각은 서로 다르다." style="width:100%;display:block" fill="currentColor" font-size="14" xmlns="http://www.w3.org/2000/svg"><path d="M118 15V322H480" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="none"/><text x="83" y="16" fill="currentColor">ct</text><text x="486" y="326" fill="currentColor">x</text><path d="M118 322L238 172L118 22" fill="none" stroke="#159a89" stroke-width="3" stroke-dasharray="none"/><path d="M118 268L238 172L118 76" fill="none" stroke="#ce8037" stroke-width="2" stroke-dasharray="6 3"/><path d="M118 172H238V322" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/><text x="66" y="27" fill="currentColor">20년</text><text x="66" y="81" fill="currentColor">16.4년</text><text x="66" y="177" fill="currentColor">10년</text><text x="66" y="273" fill="currentColor">3.6년</text><text x="66" y="327" fill="currentColor">0년</text><text x="224" y="341" fill="currentColor">8 ly</text><text x="248" y="176" fill="currentColor">B (8, 10)</text><text x="275" y="82" fill="#ce8037">귀환 구간의 동시선</text><text x="275" y="271" fill="#ce8037">출발 구간의 동시선</text><text x="260" y="41" fill="#159a89">우주선 worldline</text><circle cx="238" cy="172" r="4" fill="#159a89"/><circle cx="118" cy="76" r="4" fill="#ce8037"/><circle cx="118" cy="268" r="4" fill="#ce8037"/></svg><figcaption class="note">지구계의 spacetime도. 반환점 B를 지나는 두 동시선이 지구의 worldline과 만나는 시각은 서로 다르다.</figcaption></figure>
 <p>지구가 매년 신호 하나를 보낸다면 여행자가 외행 6년 동안 받는 수는 \(6/3=2\), 귀행 6년 동안은 \(6\times3=18\). 수신 신호 수로도 지구의 20년을 복원한다.</p>
 </div>
 
 <h4>체크포인트</h4>
 <div class="qz" data-q="u42-review"><div class="qq">지구에서는 여행자의 반환 모습을 지구 시각 몇 년에 보는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>반환 사건의 지구 좌표시간은 10년, 거리 8광년이므로 18년에 본다. 그 뒤 2년 동안 접근하는 여행자의 6년치 신호가 도착한다.</p></div></div>
 
-<div class="qz" data-q="u42-1"><div class="qq">(시험형) 쌍둥이 역설이 "역설이 아님"을 설명하라. 어떤 쌍둥이가 관성계에 있는지 어떻게 판정하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>재회하는 두 세계선을 비교하므로 결과는 하나. 가속을 느끼는(가속도계가 반응하는) 쪽이 관성계를 바꾼 쪽이다 — Mary. 관성계 Frank의 계산(Mary 12년, Frank 20년)이 옳다. Mary가 자기 두 관성계에서 각각 계산하면 반환 순간 동시선이 도약해 Frank의 12.8년이 더해져 결국 같은 결과를 얻는다.</p></div></div>
+<div class="qz" data-q="u42-1"><div class="qq">(시험형) twin paradox가 "역설이 아님"을 설명하라. 어떤 쌍둥이가 inertial frame에 있는지 어떻게 판정하는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>재회하는 두 worldline을 비교하므로 결과는 하나. 가속을 느끼는(가속도계가 반응하는) 쪽이 inertial frame을 바꾼 쪽이다 — Mary. inertial frame Frank의 계산(Mary 12년, Frank 20년)이 옳다. Mary가 자기 두 inertial frame에서 각각 계산하면 반환 순간 동시선이 도약해 Frank의 12.8년이 더해져 결국 같은 결과를 얻는다.</p></div></div>
 
 <div class="qz" data-q="u42-2"><div class="qq">Mary가 \(0.6c\)로 같은 8 ly 행성에 다녀오면 두 사람의 나이 차는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\gamma=1.25\). Frank: 편도 \(8/0.6=13.3\)년, 왕복 26.7년. Mary: \(26.7/1.25=21.3\)년. 차 5.3년. (\(0.8c\)일 때 8년보다 작다.)</p></div></div>
 
-<div class="qz" data-q="u42-3"><div class="qq">외행 중 Mary의 관성계에서, Mary가 행성에 도착한 순간과 동시인 Frank의 나이를 구하라(출발 시 30세). 복귀 관성계로 바꾼 직후에는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>외행 계에서 Frank 시계는 느리다: Mary 6년 경과 → Frank 3.6년 경과, 33.6세. 복귀 계에서는 Frank가 \(30+20-3.6=46.4\)세. 반환 순간 "Frank의 지금"이 12.8년 도약한다.</p></div></div>
-<div class="am-links am-nav"><a href="#/u41">← 이전 단원</a> <a href="#/u43">다음 · 상대론적 운동량과 에너지 →</a> </div>
+<div class="qz" data-q="u42-3"><div class="qq">외행 중 Mary의 inertial frame에서, Mary가 행성에 도착한 순간과 동시인 Frank의 나이를 구하라(출발 시 30세). 복귀 inertial frame으로 바꾼 직후에는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>외행 계에서 Frank 시계는 느리다: Mary 6년 경과 → Frank 3.6년 경과, 33.6세. 복귀 계에서는 Frank가 \(30+20-3.6=46.4\)세. 반환 순간 "Frank의 지금"이 12.8년 도약한다.</p></div></div>
+<div class="am-links am-nav"><a href="#/u41">← 이전 단원</a> <a href="#/u43">다음 · relativistic momentum과 에너지 →</a> </div>

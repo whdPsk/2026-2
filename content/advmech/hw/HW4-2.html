@@ -1,9 +1,9 @@
-<div class="stmt"><b>HW4 2번</b> · 장력 \(\tau\)인 균일한 무한 줄의 원점에 질량 \(M\)을 단다. 왼쪽에서 각진동수 \(\omega\), 파수 \(k>0\)의 파가 입사한다. \(\tan\theta=M\omega^2/(2k\tau)\)로 에너지 반사율·투과율과 위상을 구하라. [[MHW4.2]]</div><!--/stmt-->
-<div class="sol"><div class="alabel">풀이 · 점질량에서 반사율·투과율과 위상</div>
+<div class="stmt"><b>HW4 2번</b> · 장력 \(\tau\)인 균일한 무한 줄의 원점에 질량 \(M\)을 단다. 왼쪽에서 angular frequency \(\omega\), wavenumber \(k>0\)의 파가 입사한다. \(\tan\theta=M\omega^2/(2k\tau)\)로 에너지 reflectance·transmittance와 위상을 구하라. [[MHW4.2]]</div><!--/stmt-->
+<div class="sol"><div class="alabel">풀이 · 점질량에서 reflectance·transmittance와 위상</div>
 시간 인자를 \(e^{i\omega t}\)로 통일한다. 입사 진폭을 1로 두면 좌우 공간함수는 \(Y_-=e^{-ikx}+r e^{ikx}\), \(Y_+=t e^{-ikx}\). 같은 질점에서 \(1+r=t\).
-<p>오른쪽 줄은 오른쪽 접선 방향으로, 왼쪽 줄은 왼쪽 접선 방향으로 당긴다. 질점의 수직 운동방정식은</p>
+<p>오른쪽 줄은 오른쪽 접선 방향으로, 왼쪽 줄은 왼쪽 접선 방향으로 당긴다. 질점의 수직 equation of motion은</p>
 \[\tau[Y'_+(0)-Y'_-(0)]=-M\omega^2t,\qquad -2ik\tau r=-M\omega^2t.\]
 \(\alpha=\tan\theta\)로 두면 \(r=-i\alpha t\)이므로
 \[t=\frac{1}{1+i\alpha}=\cos\theta\,e^{-i\theta},\quad r=\frac{-i\alpha}{1+i\alpha}=\sin\theta\,e^{-i(\pi/2+\theta)}.\]
-양쪽 줄이 같으므로 \(R=|r|^2=\sin^2\theta,\ T=|t|^2=\cos^2\theta\). 투과파는 \(\theta\), 반사파는 \(\pi/2+\theta\)만큼 위상이 늦다. \(e^{-i\omega t}\)를 택하면 두 복소계수도 켤레로 바뀐다.
-<div class="trap"><b>검산</b> · \(M\to0\)에서 \(r\to0,\ t\to1\). \(M\to\infty\)에서 \(r\to-1\)로 고정단 반사가 된다. 기울기를 처음부터 연속으로 두면 질량 효과를 잃는다.</div><p><a href="#/u36">관련 단원 U36로 돌아가기</a></p></div><!--/sol-->
+양쪽 줄이 같으므로 \(R=|r|^2=\sin^2\theta,\ T=|t|^2=\cos^2\theta\). transmitted wave는 \(\theta\), reflected wave는 \(\pi/2+\theta\)만큼 위상이 늦다. \(e^{-i\omega t}\)를 택하면 두 복소계수도 켤레로 바뀐다.
+<div class="trap"><b>검산</b> · \(M\to0\)에서 \(r\to0,\ t\to1\). \(M\to\infty\)에서 \(r\to-1\)로 fixed end 반사가 된다. 기울기를 처음부터 연속으로 두면 질량 효과를 잃는다.</div><p><a href="#/u36">관련 단원 U36로 돌아가기</a></p></div><!--/sol-->

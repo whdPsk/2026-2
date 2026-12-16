@@ -1,7 +1,7 @@
-<div class="am-goal"><b>기말 10 / 21</b> 외력의 시간 진동수와 공간 모양을 분리해 어떤 모드가 얼마나 응답하는지 구한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=HW4-1">HW4 1번</a> <a href="#/examples?e=13.2">예제 13.2</a></div></div>
-<div class="predict"><b>◈ 먼저 예측하기.</b> loaded string의 운동방정식 \(m\ddot q_j=\frac\tau d(q_{j-1}-2q_j+q_{j+1})\)에서 오른쪽 괄호는 \(d\to0\)에서 무엇의 이산 근사일까? 그리고 줄의 한가운데를 진동수 \(\omega\)로 흔들면 어떤 모드들이 크게 반응할까 — 가운데가 마디인 모드는?</div>
+<div class="am-goal"><b>기말 10 / 21</b> 외력의 시간 frequency와 공간 모양을 분리해 어떤 mode가 얼마나 응답하는지 구한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=HW4-1">HW4 1번</a> <a href="#/examples?e=13.2">예제 13.2</a></div></div>
+<div class="predict"><b>◈ 먼저 예측하기.</b> loaded string의 equation of motion \(m\ddot q_j=\frac\tau d(q_{j-1}-2q_j+q_{j+1})\)에서 오른쪽 괄호는 \(d\to0\)에서 무엇의 이산 근사일까? 그리고 줄의 한가운데를 frequency \(\omega\)로 흔들면 어떤 mode들이 크게 반응할까 — 가운데가 node인 mode는?</div>
 
-<h4>13.4 파동방정식 <span class="en">the wave equation</span></h4>
+<h4>13.4 The wave equation</h4>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 1</span>loaded string의 극한에서 <b>(필수)</b></div>
 <ol>
@@ -9,63 +9,63 @@
 <li>\(\frac{q_{j+1}-q_j}d\to\pd qx\big|_{x+d/2}\), \(\frac{q_j-q_{j-1}}d\to\pd qx\big|_{x-d/2}\). 그 차를 \(d\)로 나누면 \(x\)에서의 2계 미분 \(\frac{\partial^2q}{\partial x^2}\).</li>
 <li>\(m/d\to\rho\):
 \[ \boxed{\ \frac{\partial^2q}{\partial x^2}=\frac\rho\tau\frac{\partial^2q}{\partial t^2}\ } \]
-1차원 파동방정식, \(v=\sqrt{\tau/\rho}\).</li>
+1차원 wave equation, \(v=\sqrt{\tau/\rho}\).</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>줄 조각에 대한 힘으로 — 교재 식 (13.34)–(13.36)</div>
 <ol>
 <li>길이 \(\dd s\approx\dd x\)인 조각, 질량 \(\rho\,\dd x\). 양 끝 장력 크기 \(\tau\), 방향만 다르다(각 \(\theta_1,\theta_2\)). 수평 성분은 거의 상쇄(\(\cos\theta\approx1\)) → 줄에 수직인 횡방향 운동만.</li>
 <li>횡방향 힘: \(\tau\sin\theta_2-\tau\sin\theta_1\approx\tau(\tan\theta_2-\tan\theta_1)=\tau\left(\pd qx\big|_{x+\dd x}-\pd qx\big|_x\right)=\tau\frac{\partial^2q}{\partial x^2}\dd x\).</li>
-<li>\(\rho\,\dd x\,\ddot q=\tau q''\dd x\) → 같은 파동방정식. (정규 좌표 방법이 주는 정보(모드·진동수)는 주지 않지만 가장 빠른 유도.)</li>
+<li>\(\rho\,\dd x\,\ddot q=\tau q''\dd x\) → 같은 wave equation. (normal coordinate 방법이 주는 정보(mode·frequency)는 주지 않지만 가장 빠른 유도.)</li>
 </ol></div>
 
-<h4>13.5 강제·감쇠 운동 <span class="en">forced and damped motion</span></h4>
+<h4>13.5 Forced and damped motion</h4>
 
-<div class="derive"><div class="dtitle"><span class="tag">유도 3</span>정규 좌표로 분해된 구동 방정식 — 교재 식 (13.39)–(13.45)</div>
+<div class="derive"><div class="dtitle"><span class="tag">유도 3</span>normal coordinate로 분해된 구동 방정식 — 교재 식 (13.39)–(13.45)</div>
 <ol>
-<li>단위 길이당 외력 \(F(x,t)\), 속도에 비례하는 감쇠 \(D\):
+<li>단위 길이당 외력 \(F(x,t)\), 속도에 비례하는 damping \(D\):
 \[ \rho\ddot q+D\dot q-\tau q''=F(x,t) . \]</li>
 <li>\(q=\sum\eta_r\sin\frac{r\pi x}b\) (\(b\): 줄 길이)를 넣고 \(\sin\frac{s\pi x}b\)를 곱해 적분:
 \[ \ddot\eta_s+\frac D\rho\dot\eta_s+\omega_s^2\eta_s=\frac{2}{\rho b}f_s(t),\qquad f_s(t)=\int_0^bF(x,t)\sin\frac{s\pi x}b\dd x . \]
-<b>각 모드는 독립적인 감쇠 구동 진동자</b>(3장), 구동력은 외력의 \(s\)번째 Fourier 성분.</li>
+<b>각 mode는 독립적인 damped driven oscillator</b>(3장), 구동력은 외력의 \(s\)번째 Fourier 성분.</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 4</span>조화 구동의 대표 연습 — 가운데를 흔드는 줄</div>
 <ol>
-<li>\(x=b/2\)에 집중된 힘 \(F_0\cos\omega t\) (δ함수): \(f_s=F_0\cos\omega t\sin\frac{s\pi}2\) — <b>짝수 모드는 구동되지 않는다</b>(예측의 답).</li>
+<li>\(x=b/2\)에 집중된 힘 \(F_0\cos\omega t\) (δ함수): \(f_s=F_0\cos\omega t\sin\frac{s\pi}2\) — <b>짝수 mode는 구동되지 않는다</b>(예측의 답).</li>
 <li>정상 상태(3장 식 3.60):
 \[ \eta_s=\frac{2F_0\sin(s\pi/2)}{\rho b}\,\frac{\cos(\omega t-\delta_s)}{\sqrt{(\omega_s^2-\omega^2)^2+(D\omega/\rho)^2}},\quad \tan\delta_s=\frac{D\omega/\rho}{\omega_s^2-\omega^2} . \]</li>
-<li>구동 진동수가 어떤 홀수 모드의 \(\omega_s\)에 가까우면 그 모드가 공명으로 지배. 감쇠 무시 시 공명 조건 \(\omega^2=\omega_r^2=\frac{r^2\pi^2\tau}{\rho b^2}\), \(r\) 홀수.</li>
+<li>driving frequency가 어떤 홀수 mode의 \(\omega_s\)에 가까우면 그 mode가 resonance로 지배. damping 무시 시 resonance 조건 \(\omega^2=\omega_r^2=\frac{r^2\pi^2\tau}{\rho b^2}\), \(r\) 홀수.</li>
 </ol></div>
 
-<div class="formula"><div class="ftitle">암기 — 파동방정식과 구동된 줄</div>
+<div class="formula"><div class="ftitle">암기 — wave equation과 구동된 줄</div>
 \[ q''=\frac1{v^2}\ddot q,\ \ v=\sqrt{\tau/\rho};\qquad \ddot\eta_s+\frac D\rho\dot\eta_s+\omega_s^2\eta_s=\frac2{\rho b}\int_0^bF\sin\frac{s\pi x}b\dd x \]</div>
 
-<h4>공간 겹침으로 고르는 모드</h4>
+<h4>공간 겹침으로 고르는 mode</h4>
 <p>강의안은 길이를 L로 쓴다(위 식의 b와 같은 양). \(F(x,t)=\sum_r A_r(t)\sin(r\pi x/L)\)라면</p>
-<div class="derive"><div class="dtitle">구동력의 정규화 확인</div>
+<div class="derive"><div class="dtitle">구동력의 normalization 확인</div>
 \[f_s(t)=\int_0^LF(x,t)\sin\frac{s\pi x}{L}dx=\frac L2 A_s(t),\qquad \ddot\eta_s+\frac D\rho\dot\eta_s+\omega_s^2\eta_s=\frac{A_s(t)}\rho.\]
-<p>강의안의 fₛ는 2/L을 곱하지 않은 투영 적분이다. Fourier 계수 Aₛ와 같은 것으로 놓으면 L/2를 잃는다. 공간 겹침이 0이면 진동수가 공명값이어도 그 모드는 직접 구동되지 않는다. 일정한 D와 선밀도에 대한 이 전개에서 모드가 독립적이다. [[M1130.p5b]]</p></div>
-<p class="note">PDF는 Example 13.2를 ‘Harmonic driving force’로 지시하지만 문제 원문은 싣지 않는다. 따라서 위 집중력 예시는 명시한 가정 아래의 대표 연습으로 읽는다. 위상지연은 tan 값만으로 사분면을 정하지 말고 atan2(Dω/ρ, ωₛ²−ω²)로 고른다. 감쇠가 0이고 정확히 공명하면 유한한 정상상태 진폭식 대신 시간에 비례하는 성장해를 구해야 한다. [[M1130.p5c]]</p>
+<p>강의안의 fₛ는 2/L을 곱하지 않은 투영 적분이다. Fourier 계수 Aₛ와 같은 것으로 놓으면 L/2를 잃는다. 공간 겹침이 0이면 frequency가 resonance frequency여도 그 mode는 직접 구동되지 않는다. 일정한 D와 linear mass density에 대한 이 전개에서 mode가 독립적이다. [[M1130.p5b]]</p></div>
+<p class="note">PDF는 Example 13.2를 ‘Harmonic driving force’로 지시하지만 문제 원문은 싣지 않는다. 따라서 위 집중력 예시는 명시한 가정 아래의 대표 연습으로 읽는다. 위상지연은 tan 값만으로 사분면을 정하지 말고 atan2(Dω/ρ, ωₛ²−ω²)로 고른다. damping이 0이고 정확히 resonance가 일어나면 유한한 정상상태 진폭식 대신 시간에 비례하는 성장해를 구해야 한다. [[M1130.p5c]]</p>
 <div class="callout"><b>두 유도의 연결</b> · 이산 차분과 미소 구간 힘은 모두 양 끝 기울기의 차를 쓴다. [[W2.3,W2.4]] [[M1125.4, M1125.5, DM1125.5, M1130.p4a, M1130.p4b, M1130.p5a]]</div>
 
 <div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>구동 문제를 독립적인 진동자 문제로 바꾸기</div>
 <p><b>곡률의 부호.</b> 마루 꼭대기에서는 \(q_x=0\)이어도 \(q_{xx}&lt;0\)이면 아래로 가속한다. 반대로 국소적으로 곧은 구간은 기울어져 있어도 \(q_{xx}=0\)이면 장력에 의한 횡가속도가 없다. 가까운 두 이웃의 힘 차가 연속계에서도 곡률로 남는다. [[W2.4]]</p>
-파동방정식에 들어가는 \(F(x,t)\)는 길이당 힘이다. \(F_0\delta(x-a)\cos\Omega t\)의 \(\delta\)가 역길이 차원을 책임진다. \(D\)가 공간에 일정할 때 \(s\)번째 사인 모드를 곱해 적분하면
+wave equation에 들어가는 \(F(x,t)\)는 길이당 힘이다. \(F_0\delta(x-a)\cos\Omega t\)의 \(\delta\)가 역길이 차원을 책임진다. \(D\)가 공간에 일정할 때 \(s\)번째 사인 mode를 곱해 적분하면
 \[\frac{\rho L}2\ddot\eta_s+\frac{DL}2\dot\eta_s+\frac{\tau L}2 k_s^2\eta_s=F_0\sin(k_sa)\cos\Omega t.\]
-따라서 유효질량은 \(\rho L/2\). \(\Omega=\omega_s\)라도 \(\sin(k_sa)=0\)이면 이 모드를 밀 수 없다. [[W2.5,W2.6]]
-<p><b>무감쇠 공진에서 분모가 0이면?</b> 우변을 질량으로 나눈 진폭을 \(f\)라 하고 정지·무변위로 출발한다. 비공진 특수해에 자유진동을 더해 초기조건을 맞춘다.</p>
+따라서 유효질량은 \(\rho L/2\). \(\Omega=\omega_s\)라도 \(\sin(k_sa)=0\)이면 이 mode를 밀 수 없다. [[W2.5,W2.6]]
+<p><b>undamped resonance에서 분모가 0이면?</b> 우변을 질량으로 나눈 진폭을 \(f\)라 하고 정지·무변위로 출발한다. 비공진 특수해에 free oscillation을 더해 initial conditions를 맞춘다.</p>
 \[\eta_s=f\frac{\cos\Omega t-\cos\omega_s t}{\omega_s^2-\Omega^2}
 \xrightarrow{\Omega\to\omega_s}\frac{f}{2\omega_s}t\sin\omega_st.\]
-동차해를 버리는 정상상태 계산은 과도항이 사라질 때만 유효하다. \(D>0\)일 때는 감쇠로 유한한 정상상태 진폭이 정해진다.
+동차해를 버리는 정상상태 계산은 과도항이 사라질 때만 유효하다. \(D>0\)일 때는 damping으로 유한한 정상상태 진폭이 정해진다.
 </div>
 
 <h4>체크포인트</h4>
-<div class="qz" data-q="u35-review"><div class="qq">줄 전체를 공간적으로 균일하게 \(F_0\cos\Omega t\)로 민다. 기본음만 생기는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(\int_0^L\sin(k_sx)\,dx=[1-(-1)^s]/k_s\). 홀수 모드가 모두 구동된다. 원하는 한 모드만 만들려면 외력도 그 사인 모양으로 분포시킨다.</p></div></div>
+<div class="qz" data-q="u35-review"><div class="qq">줄 전체를 공간적으로 균일하게 \(F_0\cos\Omega t\)로 민다. 기본음만 생기는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(\int_0^L\sin(k_sx)\,dx=[1-(-1)^s]/k_s\). 홀수 mode가 모두 구동된다. 원하는 mode 하나만 만들려면 외력도 그 사인 모양으로 분포시킨다.</p></div></div>
 
-<div class="qz" data-q="u35-1"><div class="qq">줄 조각에 대한 Newton 법칙으로 파동방정식을 유도하라. 작은 진폭 근사를 어디서 쓰는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2. ① 장력 크기 일정(늘어남 무시) ② \(\sin\theta\approx\tan\theta=\partial q/\partial x\) ③ 수평 운동 무시(\(\cos\theta\approx1\)) ④ \(\dd s\approx\dd x\).</p></div></div>
+<div class="qz" data-q="u35-1"><div class="qq">줄 조각에 대한 Newton 법칙으로 wave equation을 유도하라. 작은 진폭 근사를 어디서 쓰는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2. ① 장력 크기 일정(늘어남 무시) ② \(\sin\theta\approx\tan\theta=\partial q/\partial x\) ③ 수평 운동 무시(\(\cos\theta\approx1\)) ④ \(\dd s\approx\dd x\).</p></div></div>
 
-<div class="qz" data-q="u35-2"><div class="qq">길이 65 cm, 선밀도 1.0 g/m, 기본 진동수 440 Hz인 줄의 장력은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_1=\frac{v}{2L}\) → \(v=2(0.65)(440)=572\) m/s. \(\tau=\rho v^2=10^{-3}\times572^2\approx327\) N.</p></div></div>
+<div class="qz" data-q="u35-2"><div class="qq">길이 65 cm, linear mass density 1.0 g/m, fundamental frequency 440 Hz인 줄의 장력은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_1=\frac{v}{2L}\) → \(v=2(0.65)(440)=572\) m/s. \(\tau=\rho v^2=10^{-3}\times572^2\approx327\) N.</p></div></div>
 
-<div class="qz" data-q="u35-3"><div class="qq">위 가운데 구동 연습에서 구동점을 \(x=b/4\)로 옮기면 구동되지 않는 모드는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_s\propto\sin\frac{s\pi}4\) = 0 ⟺ \(s=4,8,12,\ldots\) — 그 모드들은 \(b/4\)에 마디.</p></div></div>
-<div class="am-links am-nav"><a href="#/u34">← 이전 단원</a> <a href="#/hw?p=HW4-1">HW4 1번</a> <a href="#/u36">다음 · 진행파·정상파와 경계조건 →</a> </div>
+<div class="qz" data-q="u35-3"><div class="qq">위 가운데 구동 연습에서 구동점을 \(x=b/4\)로 옮기면 구동되지 않는 mode는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(f_s\propto\sin\frac{s\pi}4\) = 0 ⟺ \(s=4,8,12,\ldots\) — 그 mode들은 \(b/4\)에 node.</p></div></div>
+<div class="am-links am-nav"><a href="#/u34">← 이전 단원</a> <a href="#/hw?p=HW4-1">HW4 1번</a> <a href="#/u36">다음 · traveling wave·standing wave와 boundary conditions →</a> </div>

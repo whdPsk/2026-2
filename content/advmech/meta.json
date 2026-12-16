@@ -51,17 +51,17 @@
       "range": 1
     },
     "12": {
-      "ko": "결합 진동",
+      "ko": "Coupled Oscillations",
       "en": "Coupled Oscillations",
       "range": 2
     },
     "13": {
-      "ko": "연속계와 파동",
+      "ko": "Continuous Systems and Waves",
       "en": "Continuous Systems; Waves",
       "range": 2
     },
     "14": {
-      "ko": "특수상대론",
+      "ko": "Special Relativity",
       "en": "Special Theory of Relativity",
       "range": 2
     }
@@ -303,17 +303,17 @@
       "ch": 12,
       "secs": "12.1–12.2",
       "page": 468,
-      "title": "두 결합 조화진동자",
-      "en": "Two Coupled Harmonic Oscillators",
-      "sub": "정규 진동수와 정규 모드의 원형"
+      "title": "Two Coupled Harmonic Oscillators",
+      "en": "두 결합 조화진동자",
+      "sub": "eigenfrequency와 normal mode의 원형"
     },
     {
       "id": "u27",
       "ch": 12,
       "secs": "12.3",
       "page": 473,
-      "title": "약한 결합과 맥놀이",
-      "en": "Weak Coupling",
+      "title": "Weak Coupling and Beats",
+      "en": "약한 결합과 맥놀이",
       "sub": "에너지가 두 진동자 사이를 오가는 현상"
     },
     {
@@ -321,8 +321,8 @@
       "ch": 12,
       "secs": "12.4",
       "page": 475,
-      "title": "결합 진동의 일반 이론",
-      "en": "General Problem of Coupled Oscillations",
+      "title": "General Theory of Coupled Oscillations",
+      "en": "결합 진동의 일반 이론",
       "sub": "T = ½ m_jk q̇_j q̇_k, U = ½ A_jk q_j q_k → |A − ω²m| = 0",
       "star": true
     },
@@ -331,108 +331,108 @@
       "ch": 12,
       "secs": "12.5–12.6",
       "page": 481,
-      "title": "고유벡터의 직교성과 정규 좌표",
-      "en": "Orthogonality of Eigenvectors & Normal Coordinates",
-      "sub": "m-가중 직교성, 정규 좌표에서 Lagrangian의 분리"
+      "title": "Orthogonality and Normal Coordinates",
+      "en": "고유벡터의 직교성과 정규 좌표",
+      "sub": "mass-weighted orthogonality, normal coordinate에서 Lagrangian의 분리"
     },
     {
       "id": "u30",
       "ch": 12,
       "secs": "12.7",
       "page": 490,
-      "title": "분자 진동",
-      "en": "Molecular Vibrations",
-      "sub": "선형 3원자 분자와 0-진동수 모드"
+      "title": "Molecular Vibrations",
+      "en": "분자 진동",
+      "sub": "linear triatomic molecule과 zero mode"
     },
     {
       "id": "u31",
       "ch": 12,
       "secs": "12.8",
       "page": 495,
-      "title": "세 진자와 축퇴",
-      "en": "Three Linearly Coupled Plane Pendula",
-      "sub": "같은 고유값을 갖는 두 독립 모드와 기저 선택"
+      "title": "Coupled Pendula and Degeneracy",
+      "en": "세 진자와 축퇴",
+      "sub": "같은 eigenvalue를 갖는 두 독립 mode와 기저 선택"
     },
     {
       "id": "u32",
       "ch": 12,
       "secs": "12.9",
       "page": 498,
-      "title": "Loaded string — 이산에서 연속으로",
-      "en": "The Loaded String",
-      "sub": "n개 질점 줄의 정규 모드 ω_r = 2ω₀ sin(rπ/2(n+1))"
+      "title": "The Loaded String",
+      "en": "Loaded string — 이산에서 연속으로",
+      "sub": "n개 질점 줄의 normal mode ω_r = 2ω₀ sin(rπ/2(n+1))"
     },
     {
       "id": "u33",
       "ch": 13,
       "secs": "13.1–13.2",
       "page": 512,
-      "title": "연속 줄: loaded string의 극한",
-      "en": "Continuous String as a Limiting Case",
-      "sub": "n→∞ 극한에서 파동방정식과 정상파"
+      "title": "Continuum Limit of a Loaded String",
+      "en": "연속 줄: loaded string의 극한",
+      "sub": "n→∞ 극한에서 wave equation과 standing wave"
     },
     {
       "id": "u34",
       "ch": 13,
       "secs": "13.3",
       "page": 516,
-      "title": "진동하는 줄의 에너지",
-      "en": "Energy of a Vibrating String",
-      "sub": "모드별 에너지의 합, 뜯은 줄(Example 13.1)"
+      "title": "Energy of a Vibrating String",
+      "en": "진동하는 줄의 에너지",
+      "sub": "mode별 에너지의 합, 뜯은 줄(Example 13.1)"
     },
     {
       "id": "u35",
       "ch": 13,
       "secs": "13.4–13.5",
       "page": 520,
-      "title": "파동방정식과 강제·감쇠 운동",
-      "en": "Wave Equation; Forced and Damped Motion",
-      "sub": "1차원 파동방정식의 도출과 구동된 줄"
+      "title": "Wave Equation, Forcing and Damping",
+      "en": "파동방정식과 강제·감쇠 운동",
+      "sub": "1차원 wave equation의 도출과 구동된 줄"
     },
     {
       "id": "u36",
       "ch": 13,
       "secs": "13.6–13.7",
       "page": 524,
-      "title": "진행파·정상파와 경계조건",
-      "en": "General Solutions & Separation of the Wave Equation",
-      "sub": "달랑베르 해, 변수분리, 반사와 투과"
+      "title": "Traveling Waves, Standing Waves and Boundary Conditions",
+      "en": "진행파·정상파와 경계조건",
+      "sub": "d’Alembert solution, separation of variables, reflection and transmission"
     },
     {
       "id": "u37",
       "ch": 13,
       "secs": "13.8",
       "page": 533,
-      "title": "위상속도, 분산, 감쇠",
-      "en": "Phase Velocity, Dispersion, and Attenuation",
-      "sub": "복소 파수와 분산관계"
+      "title": "Phase Velocity, Dispersion and Attenuation",
+      "en": "위상속도, 분산, 감쇠",
+      "sub": "complex wavenumber와 dispersion relation"
     },
     {
       "id": "u38",
       "ch": 13,
       "secs": "13.9",
       "page": 538,
-      "title": "군속도와 파동묶음",
-      "en": "Group Velocity and Wave Packets",
-      "sub": "반복되는 맥놀이, 국소 포락선과 분산"
+      "title": "Group Velocity and Wave Packets",
+      "en": "군속도와 파동묶음",
+      "sub": "반복되는 beats, 국소 envelope와 dispersion"
     },
     {
       "id": "u39",
       "ch": 14,
       "secs": "14.1–14.2",
       "page": 546,
-      "title": "갈릴레이 변환과 공변성",
-      "en": "Galilean Invariance",
-      "sub": "뉴턴 방정식과 진공 파동방정식의 차이"
+      "title": "Galilean Transformations and Covariance",
+      "en": "갈릴레이 변환과 공변성",
+      "sub": "뉴턴 방정식과 진공 wave equation의 차이"
     },
     {
       "id": "u40",
       "ch": 14,
       "secs": "14.3",
       "page": 548,
-      "title": "Lorentz 변환",
-      "en": "Lorentz Transformation",
-      "sub": "두 가정에서 변환식까지, 시간 팽창·길이 수축",
+      "title": "Lorentz Transformation",
+      "en": "Lorentz 변환",
+      "sub": "두 가정에서 변환식까지, time dilation·length contraction",
       "star": true
     },
     {
@@ -440,8 +440,8 @@
       "ch": 14,
       "secs": "14.4–14.5",
       "page": 555,
-      "title": "상대론적 도플러 효과와 빛의 도달 시간",
-      "en": "Experimental Verification; Relativistic Doppler Effect",
+      "title": "Relativistic Doppler Effect and Light Travel Time",
+      "en": "상대론적 도플러 효과와 빛의 도달 시간",
       "sub": "§14.5 수업 · §14.4 실험은 보충"
     },
     {
@@ -449,17 +449,17 @@
       "ch": 14,
       "secs": "14.6",
       "page": 561,
-      "title": "쌍둥이 역설",
-      "en": "Twin Paradox",
-      "sub": "세계선별 고유시간과 반환점의 동시성"
+      "title": "Twin Paradox",
+      "en": "쌍둥이 역설",
+      "sub": "worldline별 proper time과 반환점의 simultaneity"
     },
     {
       "id": "u43",
       "ch": 14,
       "secs": "14.7–14.8",
       "page": 562,
-      "title": "상대론적 운동량과 에너지",
-      "en": "Relativistic Momentum and Energy",
+      "title": "Relativistic Momentum and Energy",
+      "en": "상대론적 운동량과 에너지",
       "sub": "p = γmu, E = γmc², E² = p²c² + m²c⁴",
       "star": true
     },
@@ -468,17 +468,17 @@
       "ch": 14,
       "secs": "14.9",
       "page": 569,
-      "title": "시공간과 4-벡터",
-      "en": "Spacetime and Four-Vectors",
-      "sub": "불변 간격, 광원뿔, 4-운동량"
+      "title": "Spacetime and Four-Vectors",
+      "en": "시공간과 4-벡터",
+      "sub": "invariant interval, light cone, four-momentum"
     },
     {
       "id": "u45",
       "ch": 14,
       "secs": "14.10",
       "page": 578,
-      "title": "특수상대론의 Lagrangian",
-      "en": "Lagrangian Function in Special Relativity",
+      "title": "Relativistic Lagrangian",
+      "en": "특수상대론의 Lagrangian",
       "sub": "L = −mc²/γ − U"
     },
     {
@@ -486,9 +486,9 @@
       "ch": 14,
       "secs": "14.11",
       "page": 579,
-      "title": "상대론적 운동학",
-      "en": "Relativistic Kinematics",
-      "sub": "운동량중심계, 동질량 충돌의 끼인각, 불변 질량과 문턱 에너지"
+      "title": "Relativistic Kinematics",
+      "en": "상대론적 운동학",
+      "sub": "center-of-momentum frame, 동질량 충돌의 끼인각, invariant mass와 threshold energy"
     }
   ]
 }
