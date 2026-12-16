@@ -1,7 +1,7 @@
 .handout{order:-3;font-family:var(--sans);min-width:0;line-height:1.65}
 .handout :is(.hn-index,.hn-part,.hn-review){scroll-margin-top:96px}
 .hn-index{border-block:1px solid var(--line);padding:15px 0 12px;margin:16px 0}
-.hn-title,.hn-id,.hn-tools,.hn-nav,.hn-links,.hn-sources,.hn-menu,.hn-links details div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.hn-title,.hn-id,.hn-nav,.hn-links,.hn-sources,.hn-menu,.hn-links details div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 .hn-title,.hn-id,.hn-nav{justify-content:space-between}
 .hn-title b,.hn-review{font-size:18px;font-weight:700;letter-spacing:-.04em}
 .hn-lecture{padding:14px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
@@ -23,14 +23,6 @@
 .hn-id{color:var(--ink2);font-size:13px}
 .hn-id b{color:var(--brand)}
 .hn-part h5{font:700 19px/1.45 var(--sans);color:var(--ink);margin:5px 0 9px;letter-spacing:-.035em}
-.hn-tools{gap:4px;margin-bottom:7px}
-.hn-tools button{min-width:38px;font-size:15px}
-.hn-tools button[data-zoom="0"]{font-size:12px;min-width:60px}
-.hn-open{margin-right:auto}
-.hn-sheet{width:100%;overflow:auto;overscroll-behavior-x:contain;border:1px solid var(--line);background:white;color:#172b44;max-height:none;border-radius:4px}
-.hn-paper{width:100%;aspect-ratio:612/792;position:relative}
-.hn-paper span{position:absolute;inset:36% 5% auto;text-align:center;font-size:14px}
-.hn-paper canvas{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none}
 .hn-aside{margin:15px 0 12px;padding-left:16px;border-left:3px solid var(--lec);overflow-wrap:anywhere}
 .hn-aside strong{color:var(--lec);font-size:14px}
 .hn-aside>div:first-child span{font-size:12px;color:var(--ink2);margin-left:6px}
@@ -48,6 +40,39 @@
 .hn-sources>span{max-width:100%}
 .hn-nav{gap:5px}
 .hn-nav a{font-size:12px}
-.hn-sheet{max-height:80svh}
 }
-@media print{.hn-tools,.hn-menu,.hn-links,.hn-nav{display:none}.hn-sheet{max-height:none}}
+
+.hn-part{font-size:16px;line-height:1.93;color:var(--ink);overflow-wrap:anywhere}
+.hn-part p{margin:12px 0;line-height:1.93}
+.hn-part h6{font:700 17px/1.5 var(--sans);color:var(--brand);margin:26px 0 10px;letter-spacing:-.02em;text-transform:none}
+.hn-part .hn-aside{padding:14px 18px;background:var(--lc);border-radius:0 10px 10px 0;margin:19px 0}
+.hn-aside p{margin:4px 0 9px}
+.hn-part figure{margin:20px 0;max-width:100%;overflow-x:auto}
+.hn-part img{width:100%;height:auto;display:block;cursor:zoom-in;background:white;border-radius:6px}
+.hn-part figure.zoomed img{width:1350px;max-width:none;cursor:zoom-out}
+.hn-part figcaption{position:sticky;left:0;color:var(--ink2);font:14px/1.7 var(--sans);padding-top:8px}
+.hn-part figcaption b{color:var(--brand);padding-right:5px}
+.nh-note{border-block:1px solid var(--line);padding:13px 0;margin:18px 0;color:var(--ink)}
+.nh-note b{color:var(--gold);font:700 14px/1.6 var(--mono);margin-right:8px;white-space:nowrap}
+.nh-table{overflow:auto;margin:20px 0}
+.nh-table table{width:100%;font-size:14px;border-collapse:collapse}
+.nh-table caption{text-align:left;color:var(--brand);font-weight:700;margin-bottom:8px}
+.nh-table :is(td,th){text-align:left;white-space:nowrap;border:1px solid var(--line);padding:8px 13px}
+.nh-table th{background:var(--fx)}
+.nh-equation{display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid transparent;border-radius:8px;font-size:1.02em;margin:8px 0;scroll-margin-top:140px}
+.nh-equation[data-eq]{background:var(--rail)}
+.nh-equation.hn-selected{border-color:var(--gold);background:var(--fx)}
+.nh-scroll.hn-pan::after{content:'↔  좌우로 밀어 보기';position:sticky;left:0;color:var(--ink3);display:block;width:max-content;font:11px/1.5 var(--sans)}
+.nh-scroll{overflow:auto;flex:1;min-width:0;overscroll-behavior-x:contain;scrollbar-width:thin}
+.page .nh-scroll mjx-container[display="true"]{margin:4px 0;max-width:none;overflow:visible;display:block;width:max-content;min-width:100%;text-align:center!important;padding:5px}
+.nh-equation a{font:600 12px/1.6 var(--mono);white-space:nowrap;color:var(--brand)}
+.hn-nav{margin-top:18px}
+@media(max-width:640px){
+ .hn-part{font-size:15px}
+ .hn-part h6{font-size:16px}
+ .nh-equation{font-size:14px;display:block;padding:5px 9px}
+ .nh-equation a{display:block;width:max-content;margin-left:auto;font-size:11px}
+ .hn-aside p{font-size:14px}
+ .hn-part .hn-aside{padding:10px 12px}
+ .hn-menu input{font-size:16px;width:145px}
+}

@@ -28,6 +28,8 @@ export function createTex() {
     if (!el || el.dataset.tex || !window.MathJax || !MathJax.typesetPromise) return Promise.resolve();
     el.dataset.tex = '1';
     return MathJax.typesetPromise([el]).catch(() => {}).then(() => {
+      el.dataset.mathReady = '1';
+      el.dispatchEvent(new Event('math-ready'));
       doneN++;
       texEl().textContent = doneN >= total ? '' : '수식 ' + Math.min(99, Math.round((100 * doneN) / total)) + '%';
     });

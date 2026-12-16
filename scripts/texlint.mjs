@@ -33,7 +33,7 @@ for (const c of site.courses) {
   const doc = mathjax.document('', { InputJax: tex, OutputJax: new SVG({ fontCache: 'none' }) });
   const chunks = [
     ...D.units.map((u) => [u.id, u.body || '']),
-    ...(D.handout?.pages || []).map(p => [p.tag + ' p.' + p.page, p.help]),
+    ...(D.handout?.pages || []).map(p => [p.tag + ' p.' + p.page, p.body + p.help]),
     ...D.examples.map((e) => ['ex ' + e.num, (e.body || '') + e.title + e.summary]),
     ...D.lectures.map((L) => ['lecture ' + L.id, strings(L).join(' ')]),
     ...D.hw.flatMap((S) => S.probs.map((P) => ['hw ' + P.num, P.stmt + (P.sol || '')])),

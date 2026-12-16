@@ -49,10 +49,18 @@ export function initRouter(ctx, lab) {
       }
     } else if (h === 'study') { showView('study'); showUnit(ctx.activeId); }
     else { showView('study'); showUnit(h || ids[0]); }
-    if (ctx.D.handout && ctx.activeView === 'study' && qs) {
-      const target = new URLSearchParams(qs).get('note');
-      const el = document.getElementById(ctx.activeId + '-note-' + target);
-      if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
+    if (ctx.D.handout) {
+      document.querySelector('.hn-selected')?.classList.remove('hn-selected');
+      if (ctx.activeView !== 'study' || !qs) return;
+      const params=new URLSearchParams(qs), eq=params.get('eq');
+      const el=document.getElementById(eq ? 'eq-'+eq : ctx.activeId+'-note-'+params.get('note'));
+      if (!el || !document.getElementById(ctx.activeId).contains(el)) return;
+      if (eq) el.classList.add('hn-selected');
+      const hash=location.hash;
+      const focus=()=>{ if (hash===location.hash) el.scrollIntoView({block:eq?'center':'start'}); };
+      requestAnimationFrame(focus);
+      const unit=document.getElementById(ctx.activeId);
+      if (!unit.dataset.mathReady) unit.addEventListener('math-ready',focus,{once:true});
     }
   }
 
@@ -66,7 +74,7 @@ export function initRouter(ctx, lab) {
   // 키보드: / 검색, 1–7 모드, ←→ 단원 이동
   document.addEventListener('keydown', (e) => {
     const t = e.target.tagName;
-    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || e.target.closest('.hn-sheet') || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || e.target.closest('.nh-scroll,.nh-table') || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === '/') {
       e.preventDefault();
       if (ctx.activeView !== 'study') location.hash = '#/' + ctx.activeId;

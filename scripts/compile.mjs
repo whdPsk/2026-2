@@ -107,14 +107,22 @@ export function compileCourse(slug, { today = todayKST(), log = console.log } = 
   const handout = readJson(path.join(R, 'handout.json'));
   if (handout) {
     handout.pages = C.deep(handout.pages, 'handout');
-    for (const [tag, edition] of Object.entries(handout.editions)) {
-      if (!/^\d{4}$/.test(tag) || !fs.existsSync(path.join(SITE, 'public', slug + '-notes', tag + '.pdf')))
-        throw new Error('Missing lecture PDF ' + tag);
-      const pages = handout.pages.filter(p => p.tag === tag);
-      if (pages.length && (pages.length !== edition.count || pages.some((p,i) =>
-        p.page !== i+1 || p.ch !== edition.ch || p.first !== (i ? pages[i-1].last+1 : 1)
-        || p.last < p.first || !order.includes(p.unit) || !p.help || !p.links.length)))
-        throw new Error('Incomplete handout pages ' + tag);
+    for (const [ch,count,end,notes,figs] of [[12,19,102,20,5],[13,14,65,10,3],[14,15,75,11,1]]) {
+      const pages = handout.pages.filter(p => p.ch === ch);
+      let eq = 1, note = 1, fig = 1;
+      for (const [i,p] of pages.entries()) {
+        if (p.page !== i+1 || p.first !== eq || !order.includes(p.unit) || !p.help || !p.links.length ||
+            p.body.split('<!--class-note-->').length !== 2) throw Error('Incomplete note ' + ch + '/' + p.page);
+        for (const [,n] of p.body.matchAll(/data-eq="([\d.]+)"/g))
+          if (n !== ch + '.' + eq++) throw Error('Unexpected equation ' + n);
+        for (const [,n] of p.body.matchAll(/<b>Note (\d+)<\/b>/g))
+          if (+n !== note++) throw Error('Unexpected Note ' + n);
+        for (const [,name,n] of p.body.matchAll(/data-fig="([\d-]+\.png)".*?<b>그림 (\d+)<\/b>/g))
+          if (+n !== fig++ || !fs.existsSync(path.join(SITE,'public','am-figures',name))) throw Error('Missing figure ' + name);
+        if (eq-1 !== p.last) throw Error('Equation range ' + ch + '/' + p.page);
+      }
+      if (pages.length !== count || eq-1 !== end || note-1 !== notes || fig-1 !== figs)
+        throw Error('Check lecture coverage ' + ch);
     }
   }
   const ledger = C.report();
