@@ -1,3 +1,5 @@
+<section class="am-map"><b>기말 공부 순서</b><p>12/17(목) 19:00–22:00 · 28동 101호. 공지 범위는 12장부터 마지막 수업까지다. 마지막 보충 영상은 §14.11 동질량 산란까지 이어진다. [[MN1207.1,SR32.8]]</p><ol><li><a href="#/u26">결합 진동</a>　자유도를 정하고 정상좌표로 초기조건을 풀어낸다. <a href="#/hw?p=12.1">HW3 1–7</a></li><li><a href="#/u33">연속 줄과 파동</a>　질점의 합을 적분으로 바꾸고 경계와 분산을 다룬다. <a href="#/hw?p=HW4-1">HW4 1–3</a></li><li><a href="#/u39">특수상대론</a>　사건을 고른 다음 변환식과 보존량을 쓴다. <a href="#/hw?p=HW4-4">HW4 4–6</a></li></ol><p>12/7 수업에서는 세 장의 강의노트와 숙제, 이를 응용하는 심화 문제를 언급했다. [[DM1207.1]] 각 단원에서 유도를 손으로 따라 쓴 뒤 체크포인트를 풀고 관련 과제와 예제로 넘어간다. 영상은 <a href="#/lecture?l=w2">W2</a> · <a href="#/lecture?l=w3">W3</a> · <a href="#/lecture?l=sr31">SR31</a> · <a href="#/lecture?l=sr32">SR32</a> 순서다.</p></section>
+<div class="am-goal"><b>기말 1 / 21</b> 두 물체가 함께 움직일 때와 반대로 움직일 때, 가운데 용수철이 늘어나는 양부터 그린다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=12.1">HW3 1번</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 같은 질량 두 개를 벽–용수철(\(\kappa\))–질량–용수철(\(\kappa_{12}\))–질량–용수철(\(\kappa\))–벽으로 연결했다. 두 질량이 <b>같이</b>(같은 위상으로) 움직이면 가운데 용수철은 늘거나 줄지 않는다 — 그 진동수는? <b>반대로</b> 움직이면 가운데 용수철이 두 배로 일한다 — 진동수가 올라갈까 내려갈까? 두 진동수를 유도 없이 먼저 적어 보라.</div>
 
 <h4>12.1–12.2 두 결합 조화진동자 <span class="en">two coupled harmonic oscillators</span></h4>
@@ -27,10 +29,23 @@
 <div class="formula"><div class="ftitle">암기 — 두 결합 진동자 (같은 질량, 같은 벽 용수철)</div>
 \[ \omega_{\rm 반대칭}=\sqrt{\frac{\kappa+2\kappa_{12}}{M}},\quad \omega_{\rm 대칭}=\sqrt{\frac\kappa M},\qquad \eta_{1,2}=x_1\mp x_2 \]</div>
 
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>초기조건 네 개를 빠짐없이 쓰기</div>
+두 질점의 양의 방향을 모두 오른쪽으로 잡는다. 왼쪽 질점에 작용하는 중앙 용수철의 힘은 \(\kappa_{12}(x_2-x_1)\)이다. 오른쪽 질점에는 정확히 그 반대 힘이 작용한다. 두 운동방정식을 더하면 중앙 용수철이 사라지고, 빼면 두 배가 된다. [[B1104.1,B1109.1]]
+<p>\(x_j(0)=d_j,\ \dot x_j(0)=v_j\)이면 판서의 순서대로 차를 1번, 합을 2번에 둔다. 정규모드는 공간의 방향이고 정규좌표는 그 방향으로 얼마나 움직였는지 나타내는 시간 함수다.</p>
+\[\begin{aligned}
+\eta_1(t)&=(d_1-d_2)\cos\omega_1t+\frac{v_1-v_2}{\omega_1}\sin\omega_1t,\\
+\eta_2(t)&=(d_1+d_2)\cos\omega_2t+\frac{v_1+v_2}{\omega_2}\sin\omega_2t.
+\end{aligned}\]
+\[x_1=\tfrac12(\eta_2+\eta_1),\qquad x_2=\tfrac12(\eta_2-\eta_1).\]
+예를 들어 두 질점을 같은 위치 \(D\)만큼 옮겨도 \(v_1=-v_2=v\ne0\)로 출발시키면 \(\eta_1=2v\sin(\omega_1t)/\omega_1\)도 남는다. 순수한 동상 운동을 만들려면 두 초기속도도 같아야 한다.
+</div>
+
 <h4>체크포인트</h4>
+<div class="qz" data-q="u26-review"><div class="qq">두 질점의 변위가 모두 0일 때 왼쪽만 속도 \(v\)로 밀면 어떤 모드가 들뜨는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>둘 다 들뜬다. 합과 차의 초기속도가 모두 \(v\)이므로 \(\eta_r=v\sin(\omega_rt)/\omega_r\). 되돌렸을 때 두 번째 질점의 초기속도는 \((v-v)/2=0\)이다.</p></div></div>
 
 <div class="qz" data-q="u26-1"><div class="qq">두 결합 진동자의 영년방정식을 세우고 두 진동수와 모드 모양을 구하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1. 흔한 실수: 대각 성분에 \(\kappa_{12}\)를 빼먹는 것 — 자기 쪽 결합 용수철도 복원력을 준다.</p></div></div>
 
 <div class="qz" data-q="u26-2"><div class="qq">벽 용수철이 없는 경우(\(\kappa=0\), 두 질량이 용수철 하나로만 연결)의 진동수는? 0 진동수 모드의 의미는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\omega_1=\sqrt{2\kappa_{12}/M}\) (= \(\sqrt{\kappa_{12}/\mu}\), \(\mu=M/2\)), \(\omega_2=0\). 0 진동수 = 복원력 없는 <b>병진</b>(CM 등속운동). 분자 진동(U30)에서 이런 0 모드를 제거하는 이유.</p></div></div>
 
 <div class="qz" data-q="u26-3"><div class="qq">질량이 다르면(\(m_1\ne m_2\)), \(\kappa_{12}\)만 있고 벽 용수철이 없을 때 진동수를 구하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\det\begin{pmatrix}\kappa_{12}-m_1\omega^2&-\kappa_{12}\\-\kappa_{12}&\kappa_{12}-m_2\omega^2\end{pmatrix}=0\) → \(\omega^2[m_1m_2\omega^2-\kappa_{12}(m_1+m_2)]=0\) → \(\omega=0\), \(\omega=\sqrt{\kappa_{12}/\mu}\). 이원자 분자 진동.</p></div></div>
+<div class="am-links am-nav"> <a href="#/hw?p=12.1">HW3 1번</a> <a href="#/u27">다음 · 약한 결합과 맥놀이 →</a> </div>

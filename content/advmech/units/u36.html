@@ -1,4 +1,4 @@
-<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
+<div class="am-goal"><b>기말 11 / 21</b> 초기값에는 진행파, 유한 구간에는 정상파, 접합 문제에는 입사·반사·투과파를 택한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=HW4-2">HW4 2번</a> <a href="#/examples?e=13.3">예제 13.3</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 파동방정식 \(\Psi''=\ddot\Psi/v^2\)의 해로 \(f(x-vt)\)를 넣어 보면, 함수 \(f\)의 모양과 무관하게 해가 되는가? 그렇다면 가장 일반적인 해는 무엇일까? 그리고 끝이 고정된 줄에서 펄스가 반사되면 뒤집힐까? 밀도가 다른 두 줄의 이음매에서는 얼마나 반사될까?</div>
 
 <h4>13.6 파동방정식의 일반해 <span class="en">general solutions — d'Alembert</span></h4>
@@ -14,6 +14,8 @@
 <li><b>고정단 반사</b>: \(x=0\)에서 \(\Psi=0\) 항상 → 왼쪽으로 가는 \(f(x+vt)\)에 "거울상" \(-f(-x+vt)\)을 더하면 경계조건 만족. 반사파는 <b>뒤집혀</b> 돌아온다. 양 끝 고정이면 주기 \(2L/v\)로 왕복 — \(\omega_1=\pi v/L\)과 일치.</li>
 </ol></div>
 
+<figure style="margin:1em auto;max-width:620px"><svg viewBox="0 0 540 223" role="img" aria-label="왼쪽 끝에서 반사된 비대칭 펄스. 가장 가파른 변은 두 경우 모두 오른쪽으로 옮겨 간다." style="width:100%;display:block" fill="currentColor" font-size="14" xmlns="http://www.w3.org/2000/svg"><g font-size="17"><text x="48" y="23">반사 전</text><text x="313" y="23">고정단 반사 후</text><text x="313" y="140">자유단 반사 후</text></g><path d="M29 45V164 M29 123H241 M292 40V109 M292 59H516 M292 146V213 M292 198H516" stroke="currentColor" stroke-width="1.7" fill="none"/><g stroke-width="3.3" fill="none"><path d="M30 123H90L107 77L201 123H240 M149 56H78l10 -7 M78 56l10 7" stroke="#087d89"/><path d="M293 59H332L426 105L443 59H515 M457 85H506l-10 -7 M506 85l-10 7" stroke="#c86d33"/><path d="M293 198H332L426 152L443 198H515 M457 171H506l-10 -7 M506 171l-10 7" stroke="#087d89"/></g><text x="37" y="150">x = 0</text><text x="47" y="189" font-size="16">← 입사파</text></svg><figcaption class="note">왼쪽 끝에서 반사된 비대칭 펄스. 가장 가파른 변은 두 경우 모두 오른쪽으로 옮겨 간다.</figcaption></figure>
+<p>손으로 그릴 때에는 먼저 펄스가 벽을 그대로 지나갔다고 상상한 다음, 벽 너머 부분을 원점의 수직선에 대칭시킨다. 자유단은 이 모양을 그대로 더하고 고정단은 상하도 뒤집어 더한다. 두 파가 겹치는 동안 고정단의 변위는 0, 자유단의 변위는 입사 변위의 두 배다. [[W2.9, TM5.4]]</p>
 <h4>13.7 변수분리와 정상파 <span class="en">separation of the wave equation</span></h4>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 2</span>\(\Psi=\psi(x)\chi(t)\) → Helmholtz 방정식</div>
@@ -45,10 +47,24 @@
 <p>줄의 에너지 전달률은 \(P=-\tau q_tq_x\). 오른쪽 단색파의 시간평균은 \(\langle P\rangle=\tau\omega k|A|^2/2\)이므로 진폭제곱비에 파수비가 추가된다.</p>
 \[\left|\frac CA\right|^2=\frac{4k_1^2}{(k_1+k_2)^2},\qquad T=\frac{k_2}{k_1}\left|\frac CA\right|^2.\]
 <p>예를 들어 \(\rho_2=4\rho_1\)이면 \(k_2=2k_1\), \(B/A=-1/3\), \(C/A=2/3\). 진폭제곱비는 1/9·4/9, 에너지 비는 \(R=1/9,T=8/9\)이며 합이 1이다. 원문 문제의 ‘진폭제곱비’와 풀이의 R,T를 혼동하지 않는다. 경계에 질량이나 별도 힘이 있다면 기울기 연속 조건부터 바뀐다. [[M1130.p9a]]</p></div>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>같은 파동방정식을 조건에 따라 풀기</div>
+<ol><li><b>무한 줄.</b> \(\Psi=f(x+vt)+g(x-vt)\). \(t=0\)에서 \(f+g=F,\ v(f'-g')=G\)를 더하고 빼서 적분한다.
+\[\Psi(x,t)=\frac{F(x-vt)+F(x+vt)}2+\frac1{2v}\int_{x-vt}^{x+vt}G(s)\,ds.\]
+정지 출발이라면 원래 펄스의 절반씩이 좌우로 간다. [[W2.7,W2.8]]</li>
+<li><b>끝점.</b> 오른쪽에서 원점으로 들어오는 \(f(x+vt)\)에 대해 고정단은 \(-f(vt-x)\), 자유단은 \(+f(vt-x)\)를 더한다. 첫째는 변위, 둘째는 기울기가 0이 된다. [[W2.9]]</li>
+<li><b>양끝 고정.</b> \(X(0)=X(L)=0\)에서 사인 기저를 얻는다. 마디는 \(x=jL/n\), 이웃 마디 간격은 \(\lambda/2\). 양방향 동일 진폭의 합 \(2A\cos kx\cos\omega t\)은 원점이 배이므로 고정 끝 모양에는 공간 위상 이동이 필요하다. [[W3.3,W3.4]]</li>
+<li><b>분리해를 합해도 될까?</b> 한 곱 \(X(x)T(t)\)은 출발점이다. 예를 들어 \(\sin(kx-\omega t)=\sin kx\cos\omega t-\cos kx\sin\omega t\)는 두 곱의 합이다. 선형성은 합도 해임을 보장한다. 허용된 모든 초기조건을 이 기저로 나타낼 수 있다는 성질은 <b>완비성</b>이고, 정칙한 고정 끝 문제는 슈투름–리우빌 이론을 적용할 수 있다. [[W3.4]]</li>
+<li><b>해가 유일한 이유.</b> 같은 경계·초기조건을 만족하는 두 해의 차 \(w\)는 양끝과 초기 변위·속도가 0이다. \(E_w=\int_0^L(\rho w_t^2+\tau w_x^2)\,dx/2\)는 고정단에서 보존되고 처음에 0이므로 계속 0이다. 따라서 \(w_x=w_t=0\), 끝 조건으로 \(w=0\). 경계만 주면 모드 진폭은 여전히 자유다.</li>
+<li><b>이음매.</b> 왼쪽에서만 입사하면 오른쪽에 왼쪽 진행파를 쓰지 않는다. 질량 없는 접합점과 점질량 접합점은 힘 조건이 다르다. 후자의 기울기 차는 \(M\ddot q(0,t)/\tau\)이다. [[W3.5,TM5.2]]</li></ol>
+</div>
+
 <h4>체크포인트</h4>
+<div class="qz" data-q="u36-review"><div class="qq">오른쪽 선밀도가 왼쪽의 4배이고 장력이 같다. 진폭비와 에너지 비를 구하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(k_2=2k_1\)이므로 \(B/A=-1/3,\ C/A=2/3\). \(R=1/9,\ T=2(2/3)^2=8/9\). 변위 연속과 \(R+T=1\)을 모두 확인한다.</p></div></div>
 
 <div class="qz" data-q="u36-1"><div class="qq">(시험형) \(\xi=x+vt\), \(\eta=x-vt\) 치환으로 파동방정식의 일반해를 유도하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1. 교차항 \(\pm2\Psi_{\xi\eta}\)의 부호가 공간·시간 미분에서 반대인 것이 핵심 — 차가 \(4\Psi_{\xi\eta}=0\).</p></div></div>
 
 <div class="qz" data-q="u36-2"><div class="qq">Example 13.3의 \(B/A\), \(C/A\)를 경계조건으로 유도하고 \(R+T=1\)을 확인하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 3. \(R+T=\frac{(k_1-k_2)^2+4k_1k_2}{(k_1+k_2)^2}=1\) ✓.</p></div></div>
 
 <div class="qz" data-q="u36-3"><div class="qq">줄의 오른쪽 끝이 수직 방향으로 자유롭게 미끄러지는 질량 없는 고리에 연결되어 있다(자유단). 경계조건과 반사파의 부호는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>질량 없는 고리에 알짜 힘 0 → \(\tau\,\partial\Psi/\partial x=0\) (기울기 0). 거울상은 \(+f\) — 반사파가 <b>뒤집히지 않는다</b>. Example 13.3에서 \(\rho_2\to0\) (\(k_2\to0\)): \(B/A\to+1\) ✓.</p></div></div>
+<div class="am-links am-nav"><a href="#/u35">← 이전 단원</a> <a href="#/hw?p=HW4-2">HW4 2번</a> <a href="#/u37">다음 · 위상속도, 분산, 감쇠 →</a> </div>

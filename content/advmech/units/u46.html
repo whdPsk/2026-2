@@ -1,10 +1,11 @@
+<div class="am-goal"><b>기말 21 / 21</b> 운동량중심계로 옮겨 산란 후 두 운동량을 그리고 실험실계로 되돌린다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 9장에서 같은 질량 두 공의 탄성 충돌(하나는 정지)은 항상 직각으로 흩어졌다(U09). 입사 입자가 광속에 가까우면 끼인각은 90°보다 클까 작을까? 그리고 가속기에서 새 입자를 만들려면 고정 표적에 쏘는 것과 두 빔을 정면 충돌시키는 것 중 어느 쪽이 유리할까?</div>
 
 <h4>14.11 상대론적 운동학 <span class="en">relativistic kinematics</span></h4>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 1</span>질량중심계 → <b>운동량중심계</b> — 교재 식 (14.116)–(14.122)</div>
 <ol>
-<li>질량과 에너지가 섞이므로 "질량중심"은 의미를 잃는다. 대신 총 운동량이 0인 <b>운동량중심계(CM)</b> \(K'\)을 쓴다: \(p_1'=p_2'\) (크기).</li>
+<li>에너지와 운동량이 함께 변환되므로 총 운동량이 0인 <b>운동량중심계(CM)</b> \(K'\)을 쓴다: \(p_1'=p_2'\) (크기).</li>
 <li>실험실계 \(K\): \(m_1\)이 \(u_1\)(\(\gamma_1\))로, \(m_2\)는 정지. \(K'\)은 \(K\)에 대해 \(u_2'\)로 움직인다(\(m_2\)가 CM계에서 \(-u_2'\)로 움직이므로).</li>
 <li>가장 빠른 길은 <b>불변량</b>(U44):
 \[ s\equiv E_{\rm tot}^2-p_{\rm tot}^2c^2=(m_1^2+m_2^2+2m_1m_2\gamma_1)c^4 = (E_1'+E_2')^2 . \]</li>
@@ -25,12 +26,12 @@
 <div class="derive"><div class="dtitle"><span class="tag">유도 3</span>같은 질량: 끼인각은 90°보다 작다 — 교재 식 (14.127)–(14.131) <b>(필수)</b></div>
 <ol>
 <li>\(m_1=m_2\): \(\beta_1'=\beta_2'\), \(\gamma'=\sqrt{(1+\gamma_1)/2}\) →
-\[ \tan\psi=\frac1{\gamma'}\frac{\sin\theta}{1+\cos\theta},\qquad \tan\zeta=\frac1{\gamma'}\frac{\sin\theta}{1-\cos\theta} . \]</li>
-<li>곱: \(\dfrac{\sin^2\theta}{\gamma'^2(1-\cos^2\theta)}=\dfrac1{\gamma'^2}\):
-\[ \boxed{\ \tan\psi\tan\zeta=\frac{2}{1+\gamma_1}\ } \]
-(부호는 방향 규약). \(\gamma_1\to1\): 곱 = 1 → \(\psi+\zeta=\pi/2\) ✓(9장). \(\gamma_1>1\): 곱 &lt; 1 → \(\psi+\zeta&lt;\pi/2\).</li>
-<li>대칭 산란(\(\psi=\zeta\)): 끼인각 \(\phi=2\tan^{-1}\sqrt{2/(1+\gamma_1)}\). \(\gamma_1=10\)(\(\beta\approx0.995\)): \(\tan\psi=\sqrt{2/11}=0.426\) → \(\phi\approx46^\circ\).</li>
-<li>기하학적 그림: CM계의 원형 운동량 분포가 실험실계에서 앞쪽으로 \(\gamma'\)배 눌린 <b>타원</b>이 된다. 거품 상자 사진에서 끼인각이 90°보다 작으면 상대론적 충돌의 증거.</li>
+\[ \tan\psi=\frac1{\gamma'}\frac{\sin\theta}{1+\cos\theta},\qquad \tan\zeta=-\frac1{\gamma'}\frac{\sin\theta}{1-\cos\theta} . \]</li>
+<li>곱: \(-\dfrac{\sin^2\theta}{\gamma'^2(1-\cos^2\theta)}=-\dfrac1{\gamma'^2}\):
+\[ \boxed{\ \tan\psi\tan\zeta=-\frac{2}{1+\gamma_1}\ } \]
+따라서 \(\cos(\psi-\zeta)=\cos\psi\cos\zeta[1-2/(1+\gamma_1)]\). 저속 극한에서는 0, \(\gamma_1>1\)이면 양수다. 끼인각은 각각 직각, 예각이다.</li>
+<li>대칭 산란(\(\psi=-\zeta\)): 끼인각 \(\phi=2\tan^{-1}\sqrt{2/(1+\gamma_1)}\). \(\gamma_1=10\)(\(\beta\approx0.995\)): \(\tan\psi=\sqrt{2/11}=0.426\) → \(\phi\approx46^\circ\).</li>
+<li>기하학적 그림: CM계의 원형 운동량 분포가 실험실계에서 이동하고 종축이 \(\gamma'\)배 늘어난 <b>타원</b>이 된다. 거품 상자 사진에서 끼인각이 90°보다 작으면 상대론적 충돌의 증거.</li>
 </ol></div>
 
 <div class="derive"><div class="dtitle"><span class="tag">유도 4</span>불변 질량과 문턱 에너지 (+α, 교재 문제 유형)</div>
@@ -45,15 +46,30 @@
 
 <div class="formula"><div class="ftitle">암기 — 상대론적 운동학</div>
 \[ s=\Big(\sum E\Big)^2-\Big(\sum\vb p\Big)^2c^2\ \text{(불변)},\qquad \gamma'_{\rm cm}=\sqrt{\tfrac{1+\gamma_1}2}\ (m_1=m_2) \]
-\[ \tan\psi\tan\zeta=\frac2{1+\gamma_1},\qquad T^{\rm th}=\frac{(M_f^2-(m_a+m_b)^2)c^2}{2m_b} \]
-<p class="note">요령: 계를 오가며 성분을 변환하는 대신 <b>불변량을 두 계에서 각각 계산해 등치</b>하라. 대부분의 시험 문제가 3줄로 끝난다.</p></div>
+\[ \tan\psi\tan\zeta=-\frac2{1+\gamma_1},\qquad T^{\rm th}=\frac{(M_f^2-(m_a+m_b)^2)c^2}{2m_b} \]
+<p class="note">요령: 계를 오가며 성분을 변환하는 대신 <b>불변량을 두 계에서 각각 계산해 등치</b>하라. 마지막에는 각도와 에너지가 어느 계의 값인지 적는다.</p></div>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>마지막 판서 · 두 입자의 에너지와 각도를 한 번에 구하기</div>
+입사 입자의 실험실계 인자를 \(\gamma_1\), 정지 표적 질량을 \(m_2\)로 둔다. \(\Delta=\sqrt{m_1^2+m_2^2+2m_1m_2\gamma_1}\)는 두 입자 계의 불변질량이다. \(p'_{\rm tot}=0\) 조건으로
+\[V=\frac{c^2p_1}{E_1+m_2c^2},\qquad
+\gamma'_2=\gamma_V=\frac{m_1\gamma_1+m_2}{\Delta},\quad
+\gamma'_1=\frac{m_1+m_2\gamma_1}{\Delta}.\]
+마지막 식은 \(E'_1=\Delta c^2-E'_2\)를 \(m_1c^2\)로 나누면 나온다. 프라임 계의 두 운동량은 크기가 같고 방향은 반대다. 속력까지 같으려면 두 질량이 같아야 한다. [[SR32.6,SR32.7,M1214.5]]
+<p><b>각도 규약.</b> 입사 방향을 \(+x\)로 놓고 위쪽으로 나간 1번의 각은 \(\psi>0\), 아래쪽 2번은 \(\zeta&lt;0\)로 둔다. 끼인각은 \(\phi=\psi-\zeta\). \(0&lt;\theta&lt;\pi\)에서 동질량이면 두 입자의 \(p_x\)가 모두 양수다. 수직 성분은 반대 부호다. [[SR32.8]]</p>
+<p><b>최종 강의안 p.15 보충.</b> 동질량 탄성 충돌에서 \(E'=\gamma_Vmc^2,\ p'=\gamma_VmV\). 두 에너지를 역변환하면 \(E_{1,2}=\gamma_V(E'\pm Vp'\cos\theta)\). \(\gamma_V^2=(1+\gamma_1)/2\)로 정리하고 각각 \(mc^2\)를 빼면</p>
+\[\frac{T_1}{T_0}=\frac{1+\cos\theta}{2},\qquad
+\frac{T_2}{T_0}=\frac{1-\cos\theta}{2}.\]
+\(T_0=(\gamma_1-1)mc^2\)이고 \(\theta\)는 중심계 산란각이다. 합은 1이며 \(\theta=\pi/2\)이면 똑같이 나눈다. [[M1214.6,TM5.3]]
+</div>
 
 <h4>체크포인트</h4>
+<div class="qz" data-q="u46-review"><div class="qq">동질량, \(\gamma_1=3,\ \theta=60^\circ\)이다. 두 운동에너지 비와 각도의 부호를 구하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(T_1:T_2=3:1\). \(\gamma_V=\sqrt2\)이므로 \(\tan\psi=1/\sqrt6,\ \tan\zeta=-\sqrt{3/2}\). 곱은 \(-1/2\), 끼인각은 \(90^\circ\)보다 작다.</p></div></div>
 
-<div class="qz" data-q="u46-1"><div class="qq">(시험형) 같은 질량의 탄성 충돌에서 \(\tan\psi\tan\zeta=2/(1+\gamma_1)\)을 유도하고, 끼인각이 \(\pi/2\)보다 작음을 보여라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1(\(\gamma'=\sqrt{(1+\gamma_1)/2}\), 불변량 \(s\)로)과 유도 3. \(\tan\psi\tan\zeta=1/\gamma'^2&lt;1\)이면 \(\tan\psi&lt;\cot\zeta=\tan(\pi/2-\zeta)\) → \(\psi+\zeta&lt;\pi/2\).</p></div></div>
+<div class="qz" data-q="u46-1"><div class="qq">(시험형) 같은 질량의 탄성 충돌에서 \(\tan\psi\tan\zeta=-2/(1+\gamma_1)\)을 유도하고, 끼인각이 \(\pi/2\)보다 작음을 보여라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1(\(\gamma'=\sqrt{(1+\gamma_1)/2}\), 불변량 \(s\)로)과 유도 3. \(\tan\psi\tan\zeta=-1/\gamma'^2\)이므로 \(\cos(\psi-\zeta)=\cos\psi\cos\zeta(1-1/\gamma'^2)>0\). 두 궤적은 예각을 이룬다.</p></div></div>
 
-<div class="qz" data-q="u46-2"><div class="qq">\(\gamma_1=3\)인 양성자가 정지한 양성자와 대칭 탄성 산란(\(\psi=\zeta\))한다. 끼인각은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\tan^2\psi=2/4=1/2\) → \(\tan\psi=0.707\), \(\psi=35.3^\circ\), 끼인각 \(70.5^\circ\).</p></div></div>
+<div class="qz" data-q="u46-2"><div class="qq">\(\gamma_1=3\)인 양성자가 정지한 양성자와 대칭 탄성 산란(\(\psi=-\zeta\))한다. 끼인각은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\tan^2\psi=2/4=1/2\) → \(\tan\psi=0.707\), \(\psi=35.3^\circ\), 끼인각 \(70.5^\circ\).</p></div></div>
 
 <div class="qz" data-q="u46-3"><div class="qq">\(\gamma+p\to p+\pi^0\) (\(m_\pi c^2=135\,\)MeV, \(m_pc^2=938\,\)MeV, 양성자 정지)의 문턱 광자 에너지는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>광자 질량 0: \(E_\gamma^{\rm th}=\frac{(m_p+m_\pi)^2-m_p^2}{2m_p}c^2=\frac{m_\pi(2m_p+m_\pi)}{2m_p}c^2=\frac{135\times2011}{1876}\approx145\,\)MeV.</p></div></div>
 
 <div class="qz" data-q="u46-4"><div class="qq">정지한 \(\pi^+\)(139.6 MeV)가 \(\mu^+\)(105.7 MeV)와 질량 없는 중성미자로 붕괴한다. 뮤온의 운동에너지는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(E_\mu=\frac{M^2+m_\mu^2}{2M}c^2=\frac{139.6^2+105.7^2}{279.2}=\frac{19488+11172}{279.2}\approx109.8\,\)MeV → \(T_\mu\approx4.1\,\)MeV. (중성미자는 29.8 MeV.)</p></div></div>
+<div class="am-links am-nav"><a href="#/u45">← 이전 단원</a> <a href="#/u26">기말 처음으로</a> <a href="#/status">오답 복습</a></div>

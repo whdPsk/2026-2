@@ -1,4 +1,4 @@
-<div class="callout"><b>11/30 강의안 반영.</b> eTL의 11/30 Ch.13 강의안 14쪽을 대조했다. 11/30·12/2 수업은 녹화 강의로 대체된다는 공지가 있다. 아래는 <b>강의안에서 확인한 내용</b>이며, 이번 녹화 영상의 실제 종료 진도는 아직 대조하지 않았다.</div>
+<div class="am-goal"><b>기말 9 / 21</b> 공간 직교성으로 모드 간 교차항을 지우는 과정과 시간평균을 구별한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 진동하는 줄의 총에너지를 정규 모드로 쓰면 모드끼리의 교차항은 사라질까? 또 한 주기 평균으로 운동에너지와 퍼텐셜 에너지를 비교하면 어느 쪽이 클까? (조화진동자에서 알던 사실을 떠올려라.) 줄의 퍼텐셜 에너지 밀도는 \(q\)에 비례할까, \(\partial q/\partial x\)에 비례할까?</div>
 
 <h4>13.3 진동하는 줄의 에너지 <span class="en">energy of a vibrating string</span></h4>
@@ -26,7 +26,19 @@
 \[ T=\frac\rho2\int\dot q^2\dd x,\quad U=\frac\tau2\int q'^2\dd x,\quad E=\frac{\rho L}4\sum_r\omega_r^2|\beta_r|^2,\quad \langle T\rangle=\langle U\rangle \]</div>
 
 <p>11/30 강의안의 식13.9–13.14에서도 공간 적분의 직교성으로 모드 간 교차항을 없앤 뒤, 각 모드의 주기 평균을 취한다. 양끝 고정 이상 줄은 \(\omega_r=r\omega_1\)이므로 기본주기 하나가 모든 모드에 대해 정수 개의 주기를 포함한다. 순간적으로 T=U라고 결론내리지는 않는다. 모드 에너지는 실제 실수 좌표로 계산하며, 복소 시간함수의 제곱 자체를 물리적 에너지로 쓰지 않는다. [[M1130.p2c, M1130.p3a, M1130.p3b]]</p>
+<h4>11/25 실제 강의의 끝 · 에너지와 시간평균</h4><div class="formula">\[T=\frac\rho2\int_0^Lq_t^2dx=\frac{\rho L}4\sum_r\dot\eta_r^2,\quad U=\frac\tau2\int_0^Lq_x^2dx=\frac{\rho L}4\sum_r\omega_r^2\eta_r^2\]\[E=\frac{\rho L}4\sum_r\omega_r^2(A_r^2+B_r^2),\qquad\langle T\rangle=\langle U\rangle=E/2.\]</div><p>교차항 소거는 공간 직교성, T·U가 각각 E/2가 되는 것은 시간평균이다. 두 단계를 섞지 않는다. 11/25 녹음은 13.3까지다. 파동방정식 유도는 다음 단원의 Wave 2에서 이어진다. [[DM1125.3, DM1125.4, DM1125.5, M1125.3]]</p>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>시간평균 없이 보존되는 양부터 찾기</div>
+한 모드 \(q=Q\sin(k_rx)\cos\omega_rt\)를 줄 전체에 넣어 본다. \(q_t\)는 공간 사인, \(q_x\)는 공간 코사인이다. 두 함수의 제곱 적분은 각각 \(L/2\), 또 \(\tau k_r^2=\rho\omega_r^2\)이다.
+\[T=E_r\sin^2\omega_rt,\quad U=E_r\cos^2\omega_rt,\quad E_r=\frac{\rho L}{4}Q^2\omega_r^2.\]
+\(t=0\)에서 \(T=0\)이고 \(U=E_r\)이다. 두 에너지가 같아지는 것은 주기 평균에서다. 여러 모드라면 기본주기 \(2L/v\)에 걸쳐 평균하면 모든 배음이 정수 번 진동한다. [[B1125.2,W2.2]]
+<p><b>반사·투과로 이어지는 에너지 흐름.</b> \(\rho q_{tt}=\tau q_{xx}\)에 \(q_t\)를 곱하고 곱의 미분을 쓰면</p>
+\[\partial_t\underbrace{\left(\tfrac12\rho q_t^2+\tfrac12\tau q_x^2\right)}_{\text{단위 길이당 에너지}}+\partial_x\underbrace{(-\tau q_x q_t)}_{\mathcal P}=0.\]
+오른쪽 진행파 \(A\cos(\omega t-kx)\)는 \(\langle\mathcal P\rangle=\tau k\omega A^2/2\)다. 왼쪽 파는 부호가 반대다. 정상파에서는 서로 상쇄되어 평균 순수송량이 0이다.
+</div>
+
 <h4>체크포인트</h4>
+<div class="qz" data-q="u34-review"><div class="qq">\(q=A\cos(\omega t-kx)\)와 \(q=A\cos(\omega t+kx)\)는 에너지 밀도와 에너지 흐름이 어떻게 다른가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>시간평균 에너지 밀도는 둘 다 \(\rho\omega^2A^2/2\)다. \(-\tau q_tq_x\)의 평균은 차례로 \(+\tau\omega k A^2/2,\ -\tau\omega k A^2/2\). 진행 방향이 흐름의 부호를 결정한다.</p></div></div>
 
 <div class="qz" data-q="u34-1"><div class="qq">\(E=\frac{\rho L}4\sum\omega_r^2(\mu_r^2+\nu_r^2)\)를 유도하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2. \(T\propto\omega_r^2(\mu_r\sin+\nu_r\cos)^2\), \(U\propto\omega_r^2(\mu_r\cos-\nu_r\sin)^2\) — 합의 교차항 \(2\mu_r\nu_r\sin\cos\)이 부호 반대로 상쇄.</p></div></div>
 
@@ -34,5 +46,4 @@
 <p>(b) \(E=\frac{\rho L}4\sum_{\rm odd}\frac{r^2\pi^2\tau}{\rho L^2}\cdot\frac{64h^2}{r^4\pi^4}=\frac{16\tau h^2}{\pi^2L}\sum_{\rm odd}\frac1{r^2}=\frac{16\tau h^2}{\pi^2L}\cdot\frac{\pi^2}8=\frac{2\tau h^2}{L}\) ✓.</p></div></div>
 
 <div class="qz" data-q="u34-3"><div class="qq">뜯은 줄에서 기본음 에너지가 전체의 몇 %인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>모드 에너지 \(\propto1/r^2\) (홀수), 합 \(\pi^2/8\). 기본음 비율 \(=\frac{1}{\pi^2/8}=\frac8{\pi^2}\approx81\%\).</p></div></div>
-
-<h4>11/25 실제 강의의 끝 · 에너지와 시간평균</h4><div class="formula">\[T=\frac\rho2\int_0^Lq_t^2dx=\frac{\rho L}4\sum_r\dot\eta_r^2,\quad U=\frac\tau2\int_0^Lq_x^2dx=\frac{\rho L}4\sum_r\omega_r^2\eta_r^2\]\[E=\frac{\rho L}4\sum_r\omega_r^2(A_r^2+B_r^2),\qquad\langle T\rangle=\langle U\rangle=E/2.\]</div><p>교차항 소거는 공간 직교성, T·U가 각각 E/2가 되는 것은 시간평균이다. 두 단계를 섞지 않는다. 11/25 녹음은 13.3까지다. 이후 절은 11/30 강의안에서 확인했으며, 새 녹화 영상의 실제 진행 범위와는 구분한다. [[DM1125.3, DM1125.4, DM1125.5, M1125.3]]</p>
+<div class="am-links am-nav"><a href="#/u33">← 이전 단원</a> <a href="#/u35">다음 · 파동방정식과 강제·감쇠 운동 →</a> </div>

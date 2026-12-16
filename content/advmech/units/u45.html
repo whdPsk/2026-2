@@ -1,3 +1,4 @@
+<div class="am-goal"><b>기말 20 / 21</b> 정준운동량을 적분해 L을 만들고 에너지 보존을 이용해 속도를 위치의 함수로 바꾼다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=HW4-5">HW4 5번</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 비상대론에서 \(L=T-U\)이고 \(\partial L/\partial\dot x=p\)이다. 상대론에서도 \(\partial L/\partial u\)가 \(\gamma mu\)가 되어야 한다면, \(L\)의 속도 부분은 상대론적 운동에너지 \((\gamma-1)mc^2\)일까? 한번 미분해 보고 추측해 보라.</div>
 
 <h4>14.10 특수상대론의 Lagrangian <span class="en">relativistic Lagrangian</span></h4>
@@ -31,10 +32,21 @@
 \[ L=-\frac{mc^2}\gamma-U,\qquad H=\sqrt{p^2c^2+m^2c^4}+U=E+U,\qquad S_{\rm free}=-mc^2\!\int\!\dd\tau \]
 <p class="note">\(L\ne T-U\), \(H\)는 정지 에너지 포함. 검산 습관: \(\partial L/\partial\vb u=\gamma m\vb u\)인가?</p></div>
 
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>보충 3-2 · 상수항까지 추적하기</div>
+\(\partial L/\partial u_i=m\gamma_u u_i\)에서 나머지 두 속도 성분을 고정한다. \(s=1-\sum_j u_j^2/c^2\)로 치환하면 \(u_i\,du_i=-c^2ds/2\). 적분상수는 나머지 속도 성분에 의존할 수 있지만 세 성분의 조건을 모두 만족시키면 위치와 시간에만 의존한다. 속도와 무관한 퍼텐셜인 경우 그 항은 \(-U\)다. [[SR32.4]]
+\[\begin{aligned}
+L&=-mc^2+\tfrac12mu^2+\tfrac18mu^4/c^2-U+\cdots,\\
+H&=+mc^2+\tfrac12mu^2+\tfrac38mu^4/c^2+U+\cdots.
+\end{aligned}\]
+같은 속도를 대입했을 때 고차항 계수가 다르다. 르장드르 변환에서는 \(\mathbf p\cdot\mathbf u\)에도 보정항이 있다. \(L\to L+C\)이면 \(p\)와 운동방정식은 유지되고 \(H\to H-C\). HW4의 진동자는 \(C=mc^2\)다. [[SR32.5,M1214.4]]
+</div>
+
 <h4>체크포인트</h4>
+<div class="qz" data-q="u45-review"><div class="qq">시간에 무관한 퍼텐셜에서 총에너지 \(E\)와 위치 \(x\)를 안다. 속력과 회귀점 조건은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(\gamma=(E-U)/mc^2\)이므로 \(|u|=c\sqrt{1-[mc^2/(E-U)]^2}\). 허용 영역은 \(E-U\ge mc^2\), 회귀점에서는 등호다.</p></div></div>
 
 <div class="qz" data-q="u45-1"><div class="qq">(시험형) 상대론적 Lagrangian을 구성하고, 그로부터 Hamiltonian이 \(E+U\)임을 보여라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1(요구 조건 \(\partial L/\partial u_j=\gamma mu_j\) → \(T^*=-mc^2/\gamma\))과 유도 2(\(H=\gamma mu^2+mc^2/\gamma+U=\gamma mc^2+U\)).</p></div></div>
 
 <div class="qz" data-q="u45-2"><div class="qq">\(L=-mc^2/\gamma-U\)가 \(v\ll c\)에서 비상대론 \(L\)과 같은 운동방정식을 주는 이유는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(-mc^2/\gamma=-mc^2+\tfrac12mu^2+\tfrac18mu^4/c^2+\cdots\). 상수 \(-mc^2\)은 Lagrange 방정식에 기여하지 않고, 고차항은 무시할 만하다 → \(L\approx\tfrac12mu^2-U\).</p></div></div>
 
 <div class="qz" data-q="u45-3"><div class="qq">상대론적 1차원 조화진동자 \(U=\tfrac12kx^2\). 에너지 보존식을 쓰고, 진폭이 매우 클 때 운동이 어떻게 되는지(주기 경향)를 말하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\gamma mc^2+\tfrac12kx^2=mc^2+\tfrac12kA^2\). 진폭이 크면 대부분 구간에서 \(u\approx c\)로 이동 → 한 주기 \(\approx4A/c\), 진폭에 비례해 길어진다(비상대론 조화진동자의 등시성이 깨진다).</p></div></div>
+<div class="am-links am-nav"><a href="#/u44">← 이전 단원</a> <a href="#/hw?p=HW4-5">HW4 5번</a> <a href="#/u46">다음 · 상대론적 운동학 →</a> </div>

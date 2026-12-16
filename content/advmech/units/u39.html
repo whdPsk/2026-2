@@ -1,3 +1,4 @@
+<div class="am-goal"><b>기말 14 / 21</b> 어떤 값이 그대로인지, 어떤 법칙이 같은 형태를 유지하는지 구분한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 기차(속도 \(v\)) 안에서 앞쪽으로 공을 속도 \(u'\)로 던지면, 지면에서 본 속도는 \(u'+v\)이다 — 너무 당연하다. 그런데 공 대신 빛을 쏘면? 지면에서 \(c+v\)로 보인다면 Maxwell 방정식은 "기차 안"과 "지면"에서 모양이 달라야 한다. 어느 쪽을 버려야 할까: 속도 합의 규칙, 아니면 "물리 법칙은 모든 관성계에서 같다"?</div>
 
 <p class="note"><b>12/7 업로드 자료 대조:</b> Ch14 강의안 p.1의 §14.1–14.2를 반영했다. 자료가 올라온 범위이며, 오늘 실제 강의가 여기까지 진행되었다는 확인은 아니다. [[M1207.p1]]</p>
@@ -37,13 +38,23 @@ Maxwell 방정식이 기본 법칙이라고 받아들이면 가정 II는 가정 
 <div class="formula"><div class="ftitle">암기 — Galilei</div>
 \[ x'=x-vt,\quad t'=t,\qquad u'=u-v,\qquad \ddot x'=\ddot x \]
 <p class="note">Newton 역학은 공변, Maxwell/파동방정식은 공변이 아니다 → 새 변환(U40) 필요.</p></div>
+<h3>12/7–9 실제 진도 · 불변과 공변을 구분하기</h3><p>불변은 변환 뒤 물리량의 값이 같은 것, 공변은 법칙이 같은 형태를 유지하는 것이다. Galilei 변환에서 \(t'=t,x'=x-vt\)이면 \(\partial_t=\partial_{t'}-v\partial_{x'}\), \(\partial_x=\partial_{x'}\). 따라서 \(\partial_x^2-c^{-2}\partial_t^2\)에는 혼합미분과 \(v^2\)항이 남아 진공 파동방정식의 형태가 보존되지 않는다. 반면 \(x'=\gamma(x-vt),t'=\gamma(t-vx/c^2)\)의 연쇄법칙을 넣으면 혼합항이 상쇄되고 \(\gamma^2(1-\beta^2)=1\)로 같은 파동연산자가 된다. [[DM1207.5, DM1209.2, DM1209.3, DM1209.4, M1209.p1, M1209.p2, M1209.p4]]</p><p>검산 과제: Maxwell에서 진공 파동식을 얻기 → 두 좌표변환의 미분 연산자 쓰기 → 제곱항을 전개해 공변 여부 판정하기. 12/9 강의안 식14.19의 시간항은 \(c^{-2}\partial^2/\partial t^2\)인 이계 연산자로 읽는다.</p>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>판서의 출발점 · 빛의 속도는 왜 갈릴레이 변환과 맞지 않는가</div>
+\(K'\)가 \(K\)에서 \(+x\) 방향으로 속력 \(v\)로 움직인다. 부스트는 축을 돌리지 않고 상대속도만 바꾸는 기준계 변환이다. 갈릴레이 변환에서 \(\Delta t\)와 가속도는 불변이고 속도는 \(u'_x=u_x-v\)로 바뀐다. 벡터의 성분이 회전해도 \(\mathbf F=m\mathbf a\) 꼴은 같다. 이것이 공변성이다. [[B1207.2]]
+<p>전하와 전류가 없는 진공에서 \(\nabla\times\mathbf E=-\partial_t\mathbf B\)에 회전을 한 번 더 취한다. \(\nabla\cdot\mathbf E=0\), \(\nabla\times\mathbf B=\mu_0\epsilon_0\partial_t\mathbf E\)를 쓰면</p>
+\[-\nabla^2\mathbf E=-\mu_0\epsilon_0\partial_t^2\mathbf E,\qquad c^{-2}=\mu_0\epsilon_0.\]
+갈릴레이 변환에서 \(\partial_t=\partial_{t'}-v\partial_{x'}\)이므로
+\[\nabla^2-c^{-2}\partial_t^2=\nabla'^2-c^{-2}\partial_{t'}^2+\frac{2v}{c^2}\partial_{x'}\partial_{t'}-\frac{v^2}{c^2}\partial_{x'}^2.\]
+마지막 두 항이 남는다. 로런츠 변환에서는 공간 미분 자체에도 시간 미분이 섞여 이 항이 상쇄된다. [[B1209.1]]
+</div>
 
 <h4>체크포인트</h4>
+<div class="qz" data-q="u39-review"><div class="qq">\(F(x-ct)\)를 갈릴레이 변환하면 \(K'\)에서 파면 속도는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(F(x'-(c-v)t')\)가 되어 \(c-v\)이다. 진공 광속이 모든 관성계에서 같다는 가정과 충돌한다.</p></div></div>
 
 <div class="qz" data-q="u39-1"><div class="qq">Galilei 변환에서 불변인 양 세 가지와 불변이 아닌 양 두 가지를 들어라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>불변: 가속도 \(\ddot{\vb x}\), 동시각 거리 \(\dd s\), 시간 간격 \(\dd t\) (그리고 질량, 두 입자 사이 힘). 불변 아님: 위치 \(\vb x\), 속도 \(\dot{\vb x}\), 운동에너지·운동량(값이 계마다 다름 — 다만 보존 법칙의 꼴은 유지).</p></div></div>
 
 <div class="qz" data-q="u39-2"><div class="qq">(시험형) \(\Psi(x,t)\)가 \(\partial_x^2\Psi=c^{-2}\partial_t^2\Psi\)를 만족할 때, Galilei 변환으로 바꾼 식이 원래 꼴이 아님을 보여라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 2의 연쇄법칙: \(\partial_t=\partial_{t'}-v\partial_{x'}\)이므로 \(\partial_t^2=\partial_{t'}^2-2v\partial_{x'}\partial_{t'}+v^2\partial_{x'}^2\). 대입하면 \((1-v^2/c^2)\partial_{x'}^2\Psi+\frac{2v}{c^2}\partial_{x'}\partial_{t'}\Psi-\frac1{c^2}\partial_{t'}^2\Psi=0\) — 교차항이 남는다. (Lorentz 변환에서는 이 항들이 정확히 상쇄된다: 문제 14-3.)</p></div></div>
 
 <div class="qz" data-q="u39-3"><div class="qq">소리의 Doppler 효과는 "음원이 움직일 때"와 "관측자가 움직일 때" 공식이 다르다. 이것은 상대성 원리 위반인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>아니다. 소리에는 <b>매질(공기)</b>이라는 물리적으로 특별한 계가 있어서, 음원/관측자의 운동은 매질에 대한 운동으로 구별된다. 빛에는 매질이 없으므로 상대 속도만 의미가 있고, 상대론적 Doppler 공식은 하나다(U41).</p></div></div>
-
-<h3>12/7–9 실제 진도 · 불변과 공변을 구분하기</h3><p>불변은 변환 뒤 물리량의 값이 같은 것, 공변은 법칙이 같은 형태를 유지하는 것이다. Galilei 변환에서 \(t'=t,x'=x-vt\)이면 \(\partial_t=\partial_{t'}-v\partial_{x'}\), \(\partial_x=\partial_{x'}\). 따라서 \(\partial_x^2-c^{-2}\partial_t^2\)에는 혼합미분과 \(v^2\)항이 남아 진공 파동방정식의 형태가 보존되지 않는다. 반면 \(x'=\gamma(x-vt),t'=\gamma(t-vx/c^2)\)의 연쇄법칙을 넣으면 혼합항이 상쇄되고 \(\gamma^2(1-\beta^2)=1\)로 같은 파동연산자가 된다. [[DM1207.5, DM1209.2, DM1209.3, DM1209.4, M1209.p1, M1209.p2, M1209.p4]]</p><p>검산 과제: Maxwell에서 진공 파동식을 얻기 → 두 좌표변환의 미분 연산자 쓰기 → 제곱항을 전개해 공변 여부 판정하기. 12/9 강의안 식14.19의 시간항은 \(c^{-2}\partial^2/\partial t^2\)인 이계 연산자로 읽는다.</p>
+<div class="am-links am-nav"><a href="#/u38">← 이전 단원</a> <a href="#/u40">다음 · Lorentz 변환 →</a> </div>

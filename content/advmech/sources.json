@@ -116,7 +116,7 @@
     "short": "DM1116",
     "kind": "transcript",
     "date": "2026-11-16",
-    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/4699i5wqUmOxOy6n?fileMetaId=b80ed726-3657-420c-91c8-70f13b3ae21c"
+    "url": "https://drive.google.com/file/d/1E640tZ-rbOs4R4CNP8VYHhF1Ur-EuB0u/view"
   },
   "ABS1118": {
     "title": "11/18 결석 · 녹음 없음",
@@ -137,14 +137,14 @@
     "short": "DM1123",
     "kind": "transcript",
     "date": "2026-11-23",
-    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/23BYxuMwyzJgmJja?fileMetaId=5839de13-d42f-4643-b450-4f4e6a6762c3"
+    "url": "https://drive.google.com/file/d/1ssXroTwmKs5VTlNATQZpsHyafaCE2NU2/view"
   },
   "DM1125": {
     "title": "11/25 실제 강의 · 연속 줄과 에너지 (13.3까지)",
     "short": "DM1125",
     "kind": "transcript",
     "date": "2026-11-25",
-    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/M4ABO0zKxZ5P6ZMe?fileMetaId=c9343a0f-40e0-4380-868a-46f41fa32a02"
+    "url": "https://drive.google.com/file/d/1lf0dgJBMiN4X-e1Yv0akspIpoUFk4F8z/view"
   },
   "M1125": {
     "title": "Ch.13 강의안 · 연속 줄·에너지·파동방정식",
@@ -207,7 +207,7 @@
     "short": "DM1207",
     "kind": "transcript",
     "date": "2026-12-07",
-    "url": "https://daglo.ai/workspace/ws-edac7bd799b3e351/board/LQwOync32sprCluD?fileMetaId=be3741fe-669b-43ea-814f-27b5ed1c30c5"
+    "url": "https://drive.google.com/file/d/1Z7PAuO_ANvKRcD24r6dXf3iJ7T-KsugU/view"
   },
   "DM1209": {
     "title": "12/9 실제 강의 · 공변성·속도 변환·쌍둥이·Doppler",
@@ -229,5 +229,117 @@
     "kind": "notice",
     "date": "2026-12-07",
     "url": "https://myetl.snu.ac.kr/courses/305140/discussion_topics/410610"
+  },
+  "MHW4": {
+    "title": "HW4 · 파동과 특수상대론",
+    "short": "HW4",
+    "kind": "hw",
+    "date": "2026-12-09",
+    "url": "https://drive.google.com/file/d/14IPY8lzHaOAseGriByxqvah1Qtu_yC7B/view"
+  },
+  "B1104": {
+    "title": "고급역학 기말 판서 · 1104",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-11-04",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "DM1104": {
+    "title": "수업 속기 · 1104",
+    "short": "속기",
+    "kind": "transcript",
+    "date": "2026-11-04",
+    "url": "https://drive.google.com/file/d/1rfnLflfxypECkN2mZ0VxRWknh263krw3/view"
+  },
+  "B1109": {
+    "title": "고급역학 기말 판서 · 1109",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-11-09",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "DM1109": {
+    "title": "수업 속기 · 1109",
+    "short": "속기",
+    "kind": "transcript",
+    "date": "2026-11-09",
+    "url": "https://drive.google.com/file/d/17RqkN_Zcdre7vPvzT47FYhrNAPIlPqh9/view"
+  },
+  "B1116": {
+    "title": "고급역학 기말 판서 · 1116",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-11-16",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "B1123": {
+    "title": "고급역학 기말 판서 · 1123",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-11-23",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "B1125": {
+    "title": "고급역학 기말 판서 · 1125",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-11-25",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "B1207": {
+    "title": "고급역학 기말 판서 · 1207",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-12-07",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "B1209": {
+    "title": "고급역학 기말 판서 · 1209",
+    "short": "판서",
+    "kind": "note",
+    "date": "2026-12-09",
+    "url": "https://drive.google.com/drive/folders/1DIdtYxIs_s2SQFtUg9yGccEcecBvuPMM"
+  },
+  "W2": {
+    "title": "2026-11-30 Wave 2.mp4",
+    "short": "W2",
+    "kind": "video",
+    "date": "2026-11-30",
+    "url": "https://drive.google.com/file/d/150menjcw7Z_oKaXR9MkKG6PgT54YiZgs/view"
+  },
+  "W3": {
+    "title": "2026-11-30 Wave 3.mp4",
+    "short": "W3",
+    "kind": "video",
+    "date": "2026-11-30",
+    "url": "https://drive.google.com/file/d/1BcM_UPYzn50PuirEnCKulxfDQmATyGBs/view"
+  },
+  "SR31": {
+    "title": "2026-12-14 Special Relativity 3-1.mp4",
+    "short": "SR31",
+    "kind": "video",
+    "date": "2026-12-14",
+    "url": "https://drive.google.com/file/d/1xtXWmLDgVUMg90e6THGj3-VEL5NPRo8O/view"
+  },
+  "SR32": {
+    "title": "2026-12-14 Special Relativity 3-2.mp4",
+    "short": "SR32",
+    "kind": "video",
+    "date": "2026-12-14",
+    "url": "https://drive.google.com/file/d/1O43rgQ4zsNaay-umD-NRT9ERpYKb7zUs/view"
+  },
+  "M1214": {
+    "title": "최종 강의안 · Chapter 14",
+    "short": "12/14",
+    "kind": "pdf",
+    "date": "2026-12-14",
+    "url": "https://drive.google.com/file/d/1Wexoz9JvPBQkPS5bYG85HM-delXfMQCW/view"
+  },
+  "TM5": {
+    "title": "Thornton & Marion · Classical Dynamics, 5판",
+    "short": "교재",
+    "kind": "book",
+    "date": "2026-12-16",
+    "url": "https://drive.google.com/file/d/1-KGsd24uenfSFLuVs7lcD8g-5Kk42l7I/view"
   }
 }

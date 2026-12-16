@@ -186,5 +186,56 @@
         "title": "고정 끝 이산 사인 모드의 직교성 합을 증명한다. r=s와 r≠s를 나누어 계수를 확인한다. [[MHW3.7]]"
       }
     ]
+  },
+  {
+    "id": "HW4",
+    "kind": "hw",
+    "title": "HW4 · 파동과 특수상대론 6문항",
+    "due": "2026-12-17",
+    "meta": "12/17(목) 19:00 마감 · <a href=\"https://drive.google.com/file/d/14IPY8lzHaOAseGriByxqvah1Qtu_yC7B/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener\">HW4 원문</a> [[MHW4.due]]",
+    "probs": [
+      {
+        "num": "HW4-1",
+        "ch": 13,
+        "unit": "u35",
+        "tag": "req",
+        "title": "한 가지 배음만 만드는 외력"
+      },
+      {
+        "num": "HW4-2",
+        "ch": 13,
+        "unit": "u36",
+        "tag": "req",
+        "title": "점질량에서 반사율·투과율과 위상"
+      },
+      {
+        "num": "HW4-3",
+        "ch": 13,
+        "unit": "u38",
+        "tag": "req",
+        "title": "가우스 파동묶음의 이동과 퍼짐"
+      },
+      {
+        "num": "HW4-4",
+        "ch": 14,
+        "unit": "u41",
+        "tag": "req",
+        "title": "망원경에 보이는 움직이는 시계"
+      },
+      {
+        "num": "HW4-5",
+        "ch": 14,
+        "unit": "u45",
+        "tag": "req",
+        "title": "상대론적 조화진동자의 주기"
+      },
+      {
+        "num": "HW4-6",
+        "ch": 14,
+        "unit": "u44",
+        "tag": "req",
+        "title": "4-운동량으로 푸는 Compton 산란"
+      }
+    ]
   }
 ]

@@ -1,3 +1,4 @@
+<div class="am-goal"><b>기말 3 / 21</b> 평형점에서 에너지를 2차까지 남긴 뒤 두 행렬의 교차항을 읽는다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/hw?p=12.3">HW3 2번</a> <a href="#/examples?e=12.1">예제 12.1</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 자유도 \(n\)인 보존계가 안정 평형 근처에서 흔들린다. 퍼텐셜을 평형점에서 Taylor 전개하면 1차 항은 왜 사라질까? 운동에너지의 계수 \(m_{jk}(q)\)는 좌표에 의존할 수 있는데, 작은 진동에서는 어디서 평가해야 할까? 그리고 그렇게 얻은 문제가 강체의 주축 문제(U18)와 수학적으로 무엇이 같고 무엇이 다를지 먼저 비교해 보라.</div>
 
 <h4>12.4 결합 진동의 일반 이론 <span class="en">general problem of coupled oscillations</span></h4>
@@ -42,10 +43,21 @@
 \[\eta_r(t)=C_+e^{\gamma_rt}+C_-e^{-\gamma_rt}.\]
 <p>일반 초기조건에는 성장항이 있으므로 이 방향은 불안정하다. 예를 들어 \(L=(\dot\eta^2+\gamma^2\eta^2)/2\)인 역조화진동자도 \(E=(\dot\eta^2-\gamma^2\eta^2)/2\)를 보존하지만 변위는 성장할 수 있다. 운동에너지 증가를 음의 퍼텐셜 감소가 상쇄하기 때문이다. 영모드는 복원력이 없다는 뜻이며, 고차항을 보지 않고 비선형 안정성까지 확정하지 않는다.</p></div>
 
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>작은 진동에서 2차까지 남긴다는 뜻</div>
+평형점 \(q^{(0)}\)에서 잰 변위를 \(y=q-q^{(0)}\)라 하자. \(y,\dot y\)를 모두 작은 양으로 센다. 좌표변환 \(\mathbf r_\alpha(q)\)에 시간 의존성이 없으면
+\[M_{ij}=\left.\sum_\alpha m_\alpha\frac{\partial\mathbf r_\alpha}{\partial q_i}\cdot\frac{\partial\mathbf r_\alpha}{\partial q_j}\right|_0,\quad A_{ij}=\left.\frac{\partial^2U}{\partial q_i\partial q_j}\right|_0.\]
+\(M(q)\)에서 \(y\)에 비례하는 변화는 \(y\dot y^2\)로 3차다. \(U\)의 상수항은 힘에 영향을 주지 않고 1차항은 평형 조건으로 사라진다. 따라서 \(M\ddot y+Ay=0\). [[B1109.3]]
+<p><b>실제 계산.</b> \(2T=m(\dot x^2+2\dot y^2),\ 2U=k[2x^2-2xy+2y^2]\)라 하자. \(z=m\omega^2/k\)로 단위를 떼면</p>
+\[(2-z)(2-2z)-1=0,\quad z_\pm=(3\pm\sqrt3)/2,\quad a_\pm=(1,2-z_\pm)^T.\]
+여기서는 \(a_+^Ta_-=1/2\)이지만 \(a_+^TMa_-=0\)이다. 서로 다른 두 질량 때문에 직교성을 검사하는 내적도 달라진다.
+</div>
+
 <h4>체크포인트</h4>
+<div class="qz" data-q="u28-review"><div class="qq">\(U=k(x^2-xy+y^2)\)일 때 \(A_{12}\)는 \(-k\)인가 \(-2k\)인가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(-k\). 대칭행렬에서는 \((A_{12}xy+A_{21}yx)/2=A_{12}xy\)다. 대각은 \(A_{11}=A_{22}=2k\)다.</p></div></div>
 
 <div class="qz" data-q="u28-1"><div class="qq">작은 진동 근사에서 \(U\)의 1차 항이 사라지는 이유와 \(m_{jk}\)를 평형에서 평가하는 이유를 각각 한 문장으로.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>평형점에서 일반화 힘 \(-\partial U/\partial q_k=0\)이기 때문(평형의 정의). \(T\)는 이미 속도의 2차이므로 \(m_{jk}(q)\)의 \(q\) 의존성은 3차 이상의 항만 만든다 — \(U\)를 2차까지 자른 것과 같은 차수를 유지하려면 상수만 남긴다.</p></div></div>
 
 <div class="qz" data-q="u28-2"><div class="qq">\(U=\tfrac12\kappa x_1^2+\tfrac12\kappa(x_2-x_1)^2\) (벽–\(m\)–\(m\), 오른쪽 끝 자유), \(T=\tfrac12m(\dot x_1^2+\dot x_2^2)\). 고유진동수를 구하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(A=\kappa\begin{pmatrix}2&-1\\-1&1\end{pmatrix}\). \(\lambda=m\omega^2/\kappa\): \((2-\lambda)(1-\lambda)-1=0\) → \(\lambda^2-3\lambda+1=0\) → \(\lambda=\frac{3\mp\sqrt5}{2}\). \(\omega^2=\frac{\kappa}{m}\cdot\frac{3\mp\sqrt5}2\) (≈0.382, 2.618 — 황금비!).</p></div></div>
 
 <div class="qz" data-q="u28-3"><div class="qq">(개념) 이중 진자처럼 \(m_{jk}\)가 비대각인 계에서 "동적 결합"이란 무엇인가? 좌표를 바꿔 없앨 수 있는가?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>한 좌표의 가속도가 다른 좌표의 방정식에 나타나는 결합(\(m_{12}\ddot q_2\) 항). 정규 좌표로 가면 \(m\)과 \(A\)가 <b>동시에</b> 대각화되므로 둘 다 사라진다(U29). Example 12.5(CO₂)에서는 먼저 좌표 변환으로 동적 결합을 없앤 뒤 푼다.</p></div></div>
+<div class="am-links am-nav"><a href="#/u27">← 이전 단원</a> <a href="#/hw?p=12.3">HW3 2번</a> <a href="#/u29">다음 · 고유벡터의 직교성과 정규 좌표 →</a> </div>

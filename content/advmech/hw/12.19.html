@@ -1,0 +1,7 @@
+<div class="stmt"><b>HW3 5번</b> · \(2T=\sum_i\dot\theta_i^2,\ 2U=\sum_i\theta_i^2-2(a\theta_1\theta_2+b\theta_1\theta_3+c\theta_2\theta_3)\)이다. 양의 결합상수에서 축퇴가 가능한 조건을 증명하라. [[MHW3.5]]</div><!--/stmt-->
+<div class="sol"><div class="alabel">풀이 · 세 결합상수와 축퇴 조건</div>
+\(z=1-\omega^2\)를 쓰면 행렬의 대각은 \(z\), 비대각은 \(-a,-b,-c\). 행렬식은
+\[f(z)=z^3-Sz-2abc,\qquad S=a^2+b^2+c^2.\]
+중근 \(r\)에서는 \(f(r)=f'(r)=0\). 두 번째 식이 \(3r^2=S\), 첫 식이 \(r^3=-abc\)를 주므로 \(S^3=27a^2b^2c^2\).
+<p>산술평균과 기하평균의 부등식으로 \((S/3)^3\ge a^2b^2c^2\)이고, 등호는 \(a^2=b^2=c^2\)일 때만 성립한다. 따라서 양의 결합에서는 세 값이 모두 같아야 한다. 역으로 모두 \(\epsilon\)이면 \(f=(z-2\epsilon)(z+\epsilon)^2\)이므로 \(\omega^2=1+\epsilon\)이 이중근이다.</p>
+<div class="trap"><b>검산</b> · 부호를 자유롭게 허용하면 절댓값이 같아야 한다는 결론만 남는다. 예를 들어 \(a=b=-c\ne0\)도 축퇴한다. 모두 0이면 삼중근이다.</div><p><a href="#/u31">관련 단원 U31로 돌아가기</a></p></div><!--/sol-->

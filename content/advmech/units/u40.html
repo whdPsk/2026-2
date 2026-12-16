@@ -1,3 +1,4 @@
+<div class="am-goal"><b>기말 15 / 21</b> 무엇을 측정하는지 먼저 적고 어떤 계에서 시간차 또는 위치차가 0인지 정한다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/examples?e=14.1">예제 14.1</a> <a href="#/examples?e=14.2">예제 14.2</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> \(t=0\)에 두 원점이 겹친 순간 섬광이 터진다. \(K\)의 관측자는 자기 원점을 중심으로 퍼지는 구면파를 보고, \(K'\)의 관측자도 <i>자기</i> 원점을 중심으로 퍼지는 구면파를 본다(가정 II). 두 원점은 서로 멀어지는데 어떻게 둘 다 중심일 수 있을까? 무엇을 포기해야 하는가 — 절대 시간? 절대 길이?</div>
 
 <p class="note"><b>12/7 업로드 자료 대조:</b> Ch14 강의안 pp.2–3의 §14.3을 반영했다. 아래 rapidity는 기존 교재 심화 내용이며 이번 4쪽 강의안에는 없다. 업로드 범위와 실제 수업 진행 범위는 구분한다. [[M1207.p2, M1207.p3]]</p>
@@ -71,8 +72,18 @@
 \[ u'_\parallel=\frac{u_\parallel-v}{1-u_\parallel v/c^2},\quad u'_\perp=\frac{u_\perp}{\gamma(1-u_\parallel v/c^2)},\quad \Delta t'_{\rm sim}=-\gamma\frac{v\Delta x}{c^2} \]
 \[ l=l_0/\gamma,\qquad \Delta t=\gamma\Delta\tau \]
 <p class="note">함정: \(l_0\)과 \(\Delta\tau\)는 <b>물체·시계가 정지한 계</b>의 값. "누가 두 사건에 다 있는가?"를 먼저 물어라.</p></div>
+<h3>12/9 표기 정정과 측정 조건</h3><p>12/7 설명의 K/K′ 호칭 혼동을 12/9에 정정했다. 여기서는 K′가 K에 대해 +v로 움직인다고 고정한다. K에서 동시인 두 사건은 \(\Delta t=0\)이므로 \(\Delta t'=-\gamma v\Delta x/c^2\). 이는 사건 위치의 동기화한 현지 시계 비교이며 빛을 눈으로 받는 시각차가 아니다. [[DM1207.6, DM1207.7, DM1209.1, M1209.p3]]</p>
+<p>속도는 좌표차/시간차를 함께 바꾼 비다: \(u'_x=(u_x-v)/(1-u_xv/c^2)\), \(u'_{y,z}=u_{y,z}/[\gamma(1-u_xv/c^2)]\). 광속 보존·저속 극한을 검산한다. 길이 측정은 측정계에서 양 끝을 동시에 읽어야 하고, 고유시간은 동일 시계가 만나는 두 사건을 따라 재야 한다. 사진의 겉모습(Terrell 효과)은 이 동시 측정 길이와 다르다. [[DM1209.5, DM1209.6, M1209.p5]]</p>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>빛의 경로와 역변환으로 시간 성분 복원하기</div>
+판서에서는 처음부터 \(t'\)를 가정하지 않는다. 시공간이 균질하고 원점이 \(t=0\)에서 만나는 표준 배치에서 \(x'=a(x-vt)\). 역변환도 상대속도 부호만 바꾸면 \(x=a(x'+vt')\). [[B1207.3]]
+\[t'=at+\frac{1-a^2}{av}x.\]
+오른쪽 광선 \(x=ct,\ x'=ct'\)를 두 공간 변환에 넣어 곱하면 \(c^2=a^2(c-v)(c+v)\). \(v\to0\)에서 \(a\to1\)이므로 \(a=\gamma_v\), 위 시간식의 \(x\) 계수는 \(-\gamma_v v/c^2\)다.
+<ul><li><b>막대가 K′에 정지.</b> K에서 양 끝을 동시에 잡으면 \(\Delta t=0,\ L_0=\Delta x'=\gamma_v L\).</li><li><b>시계가 K′에 정지.</b> 같은 시계의 두 눈금은 \(\Delta x'=0\). 역변환에서 \(\Delta t=\gamma_v\Delta\tau\).</li><li><b>사진·망원경.</b> 같은 수신 시각이 주어진다. 방출 사건마다 광행시간을 따로 구한다. [[B1209.2,M1214.1]]</li></ul>
+</div>
 
 <h4>체크포인트</h4>
+<div class="qz" data-q="u40-review"><div class="qq">운동 방향과 평행한 막대의 양 끝에서 동시에 불이 켜진 두 사건을 \(K\)에서 기록했다. 간격이 3 m이고 막대가 \(K'\)에 정지한다. \(v=0.6c\)이면 고유길이와 \(K'\)의 점등 시차는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>\(\Delta t=0\)이고 \(\gamma=1.25\)이다. 막대가 운동 방향과 평행하면 \(L_0=\gamma\Delta x=3.75\) m. 앞쪽에서 뒤쪽 사건의 시각을 뺀 값은 \(\Delta t'=-\gamma v\Delta x/c^2=-7.5\) ns다.</p></div></div>
 
 <div class="qz" data-q="u40-1"><div class="qq">(시험형) \(x_1'=\gamma(x_1-vt)\), \(x_1=\gamma(x_1'+vt')\)와 광펄스 조건만으로 \(\gamma\)와 \(t'\)의 변환식을 유도하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 1의 3–5단계. 핵심: \(x=ct\), \(x'=ct'\) 대입 → \(ct'=\gamma(c-v)t\), \(ct=\gamma(c+v)t'\) → 곱해서 \(\gamma^2=1/(1-\beta^2)\). 그다음 \(t'=\gamma t+\frac{1-\gamma^2}{\gamma v}x\)에서 \(1-\gamma^2=-\gamma^2\beta^2\) → \(t'=\gamma(t-vx/c^2)\).</p></div></div>
 
@@ -81,6 +92,4 @@
 <div class="qz" data-q="u40-3"><div class="qq">\(K'\)에서 \(x_2'\) 방향으로 \(c\)로 가는 빛은 \(K\)에서 어떤 속도 벡터를 갖는가? 크기가 \(c\)인지 확인하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>역변환: \(u_1=\frac{u_1'+v}{1+u_1'v/c^2}=v\), \(u_2=\frac{u_2'}{\gamma(1+u_1'v/c^2)}=c/\gamma\). \(u_1^2+u_2^2=v^2+c^2(1-v^2/c^2)=c^2\) ✓. 방향이 기울어 보이는 것 = 광행차(aberration): \(\sin\alpha=v/c\).</p></div></div>
 
 <div class="qz" data-q="u40-4"><div class="qq">길이 수축은 "실제로" 일어나는가, 아니면 측정의 착시인가? 한 문장으로 답하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>동시각의 정의가 계마다 다르다는 사실의 실제 결과이다 — 물질이 압축되는 것은 아니지만 관측계의 동시각 길이를 구하는 일관된 측정 결과는 \(l_0/\gamma\)이다(예: 막대가 고정점을 지나는 시간 × \(v\), 문제 14-4). 반면 "눈에 보이는 모양"은 빛의 전파 시간이 더해져 달라진다(Terrell 회전).</p></div></div>
-
-<h3>12/9 표기 정정과 측정 조건</h3><p>12/7 설명의 K/K′ 호칭 혼동을 12/9에 정정했다. 여기서는 K′가 K에 대해 +v로 움직인다고 고정한다. K에서 동시인 두 사건은 \(\Delta t=0\)이므로 \(\Delta t'=-\gamma v\Delta x/c^2\). 이는 사건 위치의 동기화한 현지 시계 비교이며 빛을 눈으로 받는 시각차가 아니다. [[DM1207.6, DM1207.7, DM1209.1, M1209.p3]]</p>
-<p>속도는 좌표차/시간차를 함께 바꾼 비다: \(u'_x=(u_x-v)/(1-u_xv/c^2)\), \(u'_{y,z}=u_{y,z}/[\gamma(1-u_xv/c^2)]\). 광속 보존·저속 극한을 검산한다. 길이 측정은 측정계에서 양 끝을 동시에 읽어야 하고, 고유시간은 동일 시계가 만나는 두 사건을 따라 재야 한다. 사진의 겉모습(Terrell 효과)은 이 동시 측정 길이와 다르다. [[DM1209.5, DM1209.6, M1209.p5]]</p>
+<div class="am-links am-nav"><a href="#/u39">← 이전 단원</a> <a href="#/u41">다음 · 상대론적 도플러 효과와 빛의 도달 시간 →</a> </div>

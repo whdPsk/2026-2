@@ -1,3 +1,4 @@
+<div class="am-goal"><b>기말 18 / 21</b> 기준계 속도 v와 각 입자의 속력 u에 서로 다른 로런츠 인자를 붙인다.<div class="am-links"><a href="#/u26">12장 시작</a> <a href="#/u33">13장 시작</a> <a href="#/u39">14장 시작</a> <a href="#/examples?e=14.6">예제 14.6</a> <a href="#/examples?e=14.7">예제 14.7</a> <a href="#/examples?e=14.8">예제 14.8</a></div></div>
 <div class="predict"><b>◈ 먼저 예측하기.</b> 정지한 공에 일정한 힘을 계속 주면 Newton 역학에서는 속도가 한없이 커져 결국 \(c\)를 넘는다. 상대론에서는 \(c\)를 넘을 수 없으니 \(F=\dd\vb p/\dd t\)를 버려야 할까, 아니면 \(\vb p=m\vb u\)를 고쳐야 할까? 그리고 고친 운동량으로 계산한 운동에너지는 \(\tfrac12mu^2\)가 될까?</div>
 
 <h4>14.7 상대론적 운동량 <span class="en">relativistic momentum</span></h4>
@@ -51,8 +52,21 @@
 \[ \vb p=\gamma m\vb u,\quad E=\gamma mc^2,\quad T=(\gamma-1)mc^2,\quad E^2=p^2c^2+m^2c^4 \]
 \[ \beta=\frac{pc}E,\quad \gamma=\frac E{mc^2},\quad 1\,{\rm u}\cdot c^2=931.5\,{\rm MeV},\quad m_ec^2=0.511\,{\rm MeV},\quad m_pc^2=938.3\,{\rm MeV} \]
 <p class="note">결합 에너지 = (구성 입자 질량 합 − 결합 상태 질량)\(\times c^2\). 원자 질량을 쓰면 전자 질량이 상쇄된다(Example 14.8).</p></div>
+<h3>12/9 강의안에서 12/14 보충으로</h3><p>PDF p.8–9에 §14.7 상대론적 운동량, §14.8 에너지가 추가됐다. 대칭적인 횡방향 충돌에서 고전적 \(m\mathbf u\)가 다른 계의 운동량 보존을 만족하지 못하는 점을 비교하고 \(\mathbf p=\gamma m\mathbf u\)를 도입한다. 일 적분 \(T=\int\mathbf u\cdot d\mathbf p\)는 \((\gamma-1)mc^2\), 정지에너지는 \(E_0=mc^2\), 총에너지는 \(E=\gamma mc^2\)다. PDF 식14.42의 \(E=mc^2\)는 문맥상 정지에너지 \(E_0\)로 읽어 총에너지와 혼동하지 않는다. [[M1209.p8, M1209.p9]]</p><p>\(E^2-p^2c^2=m^2c^4\)에서 무질량 입자는 \(E=pc\). 고립계의 불변질량은 구성 입자의 정지질량 합만이 아니라 내부 운동·결합 에너지도 포함한다. 12/9 수업에서 예고한 4-벡터와 운동량의 관계는 12/14 보충에서 다룬다. [[DM1209.11]]</p>
+
+<div class="derive am-practice"><div class="dtitle"><span class="tag">풀이 연습</span>보충 3-1 · 횡운동량의 빠진 인자 찾기</div>
+관성계 \(K\)에서 공 A의 횡속도는 \(u_0\), B의 횡속도는 \(-u_0/\gamma_v\)다. B가 가진 종속도 \(v\)도 포함해야 한다.
+\[1-\frac{u_B^2}{c^2}=1-\frac{v^2}{c^2}-\frac{u_0^2}{\gamma_v^2c^2}
+=\frac1{\gamma_v^2\gamma_{u_0}^2}.\]
+따라서 \(\gamma_{u_B}=\gamma_v\gamma_{u_0}\). 충돌에서 횡속도의 부호만 반전하면 \(\Delta p_{By}=2m\gamma_{u_0}u_0=-\Delta p_{Ay}\). 횡운동량을 계산할 때도 \(\gamma\)는 전체 속력으로 구한다. [[SR31.1,SR31.2]]
+<p><b>영상의 부분적분을 재현한다.</b> 속력 \(u\)가 0에서 증가할 때 \(\mathbf u\cdot d\mathbf p=d(\mathbf u\cdot\mathbf p)-\mathbf p\cdot d\mathbf u\)이고 \(\mathbf u\cdot d\mathbf u=u\,du\)다.</p>
+\[T=m\gamma_u u^2-m\int_0^u\frac{w\,dw}{\sqrt{1-w^2/c^2}}
+=m\gamma_u u^2-mc^2(1-1/\gamma_u).\]
+\(u^2/c^2=1-\gamma_u^{-2}\)를 대입하면 \(T=(\gamma_u-1)mc^2\)이다. [[SR31.3,M1214.2]]<p>비탄성 충돌에서도 닫힌 계의 총에너지와 총운동량은 보존된다. 운동에너지가 줄면 그 차이가 내부에너지 등으로 옮겨 갈 수 있으므로, 초기와 최종의 운동에너지를 곧바로 같게 놓지 않는다.</p>
+</div>
 
 <h4>체크포인트</h4>
+<div class="qz" data-q="u43-review"><div class="qq">같은 에너지 \(E\)의 광자 두 개가 반대 방향으로 간다. 각 광자의 질량과 계의 불변질량은?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">풀이</div><p>각 광자는 질량이 0이다. 두 광자 계는 총운동량이 0이고 \(Mc^2=2E\). 같은 방향으로 보냈다면 \(p_{\rm tot}=2E/c\)라서 불변질량은 0이다.</p></div></div>
 
 <div class="qz" data-q="u43-1"><div class="qq">(시험형) 일–에너지 정리와 \(F=\dd p/\dd t\), \(p=\gamma mu\)로부터 \(T=(\gamma-1)mc^2\)를 유도하고, 저속 극한을 확인하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>유도 3. \(T=\int_0^u u\,\dd(\gamma mu)\) → 부분적분 → \(\gamma mu^2+mc^2/\gamma-mc^2=\gamma mc^2-mc^2\). 저속: \(\gamma\approx1+\beta^2/2\) → \(T\approx\tfrac12mu^2\).</p></div></div>
 
@@ -61,5 +75,4 @@
 <div class="qz" data-q="u43-3"><div class="qq">\(\tfrac12\gamma mu^2\)도 \(\tfrac12mu^2\)도 상대론적 운동에너지가 아니다. \(\beta=0.9\)에서 세 값을 \(mc^2\) 단위로 비교하라.</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(\gamma=2.294\). 정답 \(T=(\gamma-1)=1.294\). \(\tfrac12\beta^2=0.405\), \(\tfrac12\gamma\beta^2=0.929\). 둘 다 크게 작다.</p></div></div>
 
 <div class="qz" data-q="u43-4"><div class="qq">\(^4\)He 원자 질량 4.002603 u, \(^1\)H 1.007825 u, 중성자 1.008665 u. \(^4\)He의 결합 에너지는?</div><div class="qbar"><button class="rv">답 확인</button><span class="vd"><span>스스로 채점:</span><button data-v="1">맞음</button><button data-v="0">더 볼 것</button></span></div><div class="qa"><div class="alabel">Answer</div><p>\(2(1.007825)+2(1.008665)=4.032980\,\)u. 차 \(0.030377\,\)u \(\times931.5=28.3\,\)MeV (핵자당 약 7.1 MeV).</p></div></div>
-
-<h3>12/9 개정 강의안 추가 · 실제 강의와 구별</h3><p>PDF p.8–9에 §14.7 상대론적 운동량, §14.8 에너지가 추가됐다. 대칭적인 횡방향 충돌에서 고전적 \(m\mathbf u\)가 다른 계의 운동량 보존을 만족하지 못하는 점을 비교하고 \(\mathbf p=\gamma m\mathbf u\)를 도입한다. 일 적분 \(T=\int\mathbf u\cdot d\mathbf p\)는 \((\gamma-1)mc^2\), 정지에너지는 \(E_0=mc^2\), 총에너지는 \(E=\gamma mc^2\)다. PDF 식14.42의 \(E=mc^2\)는 문맥상 정지에너지 \(E_0\)로 읽어 총에너지와 혼동하지 않는다. [[M1209.p8, M1209.p9]]</p><p>\(E^2-p^2c^2=m^2c^4\)에서 무질량 입자는 \(E=pc\). 고립계의 불변질량은 구성 입자의 정지질량 합만이 아니라 내부 운동·결합 에너지도 포함한다. 이 자료는 읽을 수 있지만 12/9 실제 녹음은 Doppler까지이며, 다음 4벡터 강의를 예고했다. 이 단원 전체를 실제 강의 완료로 표시하지 않는다. [[DM1209.11]]</p>
+<div class="am-links am-nav"><a href="#/u42">← 이전 단원</a> <a href="#/u44">다음 · 시공간과 4-벡터 →</a> </div>
