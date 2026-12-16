@@ -104,6 +104,19 @@ export function compileCourse(slug, { today = todayKST(), log = console.log } = 
     lab = { label: cfg.lab.label, html: readText(path.join(labDir, 'lab.html')), js: fs.existsSync(path.join(labDir, 'lab.js')), css: fs.existsSync(path.join(labDir, 'lab.css')) };
   }
 
+  const handout = readJson(path.join(R, 'handout.json'));
+  if (handout) {
+    handout.pages = C.deep(handout.pages, 'handout');
+    for (const [tag, edition] of Object.entries(handout.editions)) {
+      if (!/^\d{4}$/.test(tag) || !fs.existsSync(path.join(SITE, 'public', slug + '-notes', tag + '.pdf')))
+        throw new Error('Missing lecture PDF ' + tag);
+      const pages = handout.pages.filter(p => p.tag === tag);
+      if (pages.length && (pages.length !== edition.count || pages.some((p,i) =>
+        p.page !== i+1 || p.ch !== edition.ch || p.first !== (i ? pages[i-1].last+1 : 1)
+        || p.last < p.first || !order.includes(p.unit) || !p.help || !p.links.length)))
+        throw new Error('Incomplete handout pages ' + tag);
+    }
+  }
   const ledger = C.report();
   const nmid = meta.units.filter((u) => meta.chapters[String(u.ch)].range === 1).length;
   const data = {
@@ -117,6 +130,7 @@ export function compileCourse(slug, { today = todayKST(), log = console.log } = 
     course: meta.course || {}, exams: meta.exams || [], rangeLabel: meta.rangeLabel, rangeShort: meta.rangeShort,
     drive: meta.drive || {}, chapters: meta.chapters,
     units, examples, lectures, hw: hwSets, probmap, frontier, covered,
+    ...(handout ? { handout } : {}),
     counts: { mid: nmid, fin: meta.units.length - nmid, units: meta.units.length, lectures: lects.filter((L) => !['cancel', 'notice', 'materials'].includes(L.kind)).length },
     ledger: { rows: ledger.rows, hasLedger: Object.keys(C.sources).length > 0 },
     lab,

@@ -49,6 +49,11 @@ export function initRouter(ctx, lab) {
       }
     } else if (h === 'study') { showView('study'); showUnit(ctx.activeId); }
     else { showView('study'); showUnit(h || ids[0]); }
+    if (ctx.D.handout && ctx.activeView === 'study' && qs) {
+      const target = new URLSearchParams(qs).get('note');
+      const el = document.getElementById(ctx.activeId + '-note-' + target);
+      if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
+    }
   }
 
   window.addEventListener('hashchange', route);
@@ -61,7 +66,7 @@ export function initRouter(ctx, lab) {
   // 키보드: / 검색, 1–7 모드, ←→ 단원 이동
   document.addEventListener('keydown', (e) => {
     const t = e.target.tagName;
-    if (t === 'INPUT' || t === 'TEXTAREA' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT' || e.target.closest('.hn-sheet') || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === '/') {
       e.preventDefault();
       if (ctx.activeView !== 'study') location.hash = '#/' + ctx.activeId;

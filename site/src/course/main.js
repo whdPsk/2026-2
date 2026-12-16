@@ -20,6 +20,7 @@ import { createLab } from './features/lab.js';
 import { initRouter } from './features/router.js';
 import { initMobileNavigation } from './features/mobile.js';
 import { initOffline } from '../offline/client.js';
+import { initHandout } from './features/handout.js';
 
 const slug = document.querySelector('meta[name="course"]').content;
 
@@ -33,6 +34,7 @@ async function boot() {
 
   const app = $('app');
   app.outerHTML = renderShell(D);
+  if (D.handout) initHandout(D);
   initMobileNavigation();
   initOffline();
 
